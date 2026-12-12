@@ -1,0 +1,50 @@
+{
+ "iran": {
+  "name": "伊朗专题",
+  "date": "2026-05-26",
+  "num": 5,
+  "segs": 2688,
+  "minutes": 116.0,
+  "chars": 35394
+ },
+ "japan": {
+  "name": "日本专题",
+  "date": "2026-06-30",
+  "num": 10,
+  "segs": 2681,
+  "minutes": 110.0,
+  "chars": 33691
+ },
+ "rusukr": {
+  "name": "俄乌专题",
+  "date": "2026-08-04",
+  "num": 15,
+  "segs": 3341,
+  "minutes": 141.0,
+  "chars": 41082
+ },
+ "immigration": {
+  "name": "移民及白人专题",
+  "date": "2026-09-08",
+  "num": 20,
+  "segs": 2605,
+  "minutes": 124.1,
+  "chars": 35653
+ },
+ "midterm": {
+  "name": "中期选举专题",
+  "date": "2026-10-13",
+  "num": 24,
+  "segs": 3174,
+  "minutes": 127.1,
+  "chars": 39164
+ },
+ "france": {
+  "name": "法国专题",
+  "date": "2026-11-03",
+  "num": 27,
+  "segs": 3123,
+  "minutes": 122.7,
+  "chars": 38474
+ }
+}

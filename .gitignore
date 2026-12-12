@@ -1,0 +1,32 @@
+# ---------- 视频源文件（体积大，不入库）----------
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wmv
+*.flv
+*.m4v
+*.ts
+*.webm
+
+# ---------- 工具与缓存 ----------
+.box-agent/
+.box-agent-scratch/
+.workbuddy/
+**/.box-agent/
+**/.box-agent-scratch/
+**/.workbuddy/
+
+# ---------- 构建中间产物 ----------
+# 抽帧普查图、裁切预览、原图备份：体积大且可从视频重新生成
+_work/qa/
+_work/recrop_preview/
+_work/figs_orig/
+_work/probe_frames/
+
+# ---------- 系统与编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
