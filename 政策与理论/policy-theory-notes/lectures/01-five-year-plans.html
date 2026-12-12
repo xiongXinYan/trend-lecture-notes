@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 · 从十五计划到十五规划：一份文件背后的国家方法论 · Policy &amp; Theory Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>01 从十五计划到十五规划</span>
+  <span class="nav"><a class="off" href="#">← 上一讲</a><a href="02-state-owned-economy.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="01-five-year-plans-1">01 · 从十五计划到十五规划：一份文件背后的国家方法论</h1>
+<blockquote>日期：2026-05-19　|　时长：约 145 分钟　|　讲者：张子彤（北京大学新结构经济学研究院博士后，博士论文《技术遏制、技术合作与科技自立自强》） 系列位置：本册开篇。讲者自述这是&quot;小司给的命题作文&quot;，也是他理解中国政策的第一块地基——先教&quot;怎么读文件&quot;，再谈具体政策。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#01-five-year-plans-2">一、讲座定位：不是讲十五五，是讲&quot;如何看政策&quot;</a></li><li><a href="#01-five-year-plans-3">二、核心命题</a></li><li><a href="#01-five-year-plans-4">三、论证主线（带时间戳）</a></li><li><a href="#01-five-year-plans-19">四、关键概念与自创说法</a></li><li><a href="#01-five-year-plans-20">五、讲者的判断与预测</a></li><li><a href="#01-five-year-plans-21">六、未展开与留白</a></li><li><a href="#01-five-year-plans-22">七、与其他讲次的接点</a></li><li><a href="#01-five-year-plans-23">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="01-five-year-plans-2">一、讲座定位：不是讲十五五，是讲&quot;如何看政策&quot;</h2>
+<p>讲者开宗明义地把题目从&quot;十五五规划解读&quot;改成&quot;<strong>从十五计划到十五规划</strong>&quot;，理由是：把一个宏大课题和普通人挂钩很难，不如<strong>从更宏大的视角切入</strong>——先看这份文件七十年的演化，再看它和另外两份文件的关系，最后才落到具体条文。</p>
+<p>全讲的落点只有一句：<strong>&quot;今天最重要的不是论述了一五到十五，而是论述了如何来看政策。&quot;</strong>（约 02:14）</p>
+<hr>
+<h2 id="01-five-year-plans-3">二、核心命题</h2>
+<ol><li><strong>五年规划的七十年，是一部&quot;从数字到方向&quot;的退化史，也是一部治理能力的进化史</strong>——指标从&quot;每头牲畜多少头&quot;退到&quot;因地制宜&quot;，恰恰因为经济体量已经复杂到中央无法逐项把握。</li><li><strong>三份文件构成一个完整的决策闭环</strong>：党代会报告定&quot;去哪里&quot;，五年规划定&quot;怎么去&quot;，政府工作报告定&quot;去年走得怎么样、今年怎么走&quot;。</li><li><strong>读政策要读&quot;变化&quot;，不要读&quot;不变&quot;</strong>。反复出现的是基本盘（两个毫不动摇），新出现、消失、升级、降级的表述才是风向标。</li><li><strong>中国政策表面自上而下，实际是先自下而上、再自上而下</strong>——安徽加入长三角就是最典型的自证。</li><li><strong>一切方法论收束于&quot;实事求是&quot;四个字</strong>，学理表述即&quot;经济基础决定上层建筑&quot;。</li></ol>
+<hr>
+<h2 id="01-five-year-plans-4">三、论证主线（带时间戳）</h2>
+<h3 id="01-five-year-plans-5">3.1 源头：五年规划不是中国发明（00:11–00:15）</h3>
+<ul><li>1929 年 4 月，苏联在联共（布）十六大上制定 <strong>1928–1932 年第一个国民经济五年计划</strong>，&quot;社会主义是按计划进行的&quot;是斯大林的原话。</li><li>中国第一个五年计划始于 <strong>1953 年</strong>；此前有两段断档：<strong>1950–1952</strong>（国民经济恢复期）、<strong>1963–1965</strong>（经济困难后的调整期）。</li><li>至今完整实施 <strong>14 个</strong>五年规划，2026 年是第 <strong>15</strong> 个。全称已长达&quot;中华人民共和国国民经济和社会发展第十五个五年规划&quot;。</li></ul>
+<p>讲者用一张一五计划的原图说明&quot;计划&quot;的原义：<strong>细化到每一吨钢、每一度电、甚至马牛骡驴在 1952 年有多少头、1957 年要达到多少头</strong>，数字精确到四位数。</p>
+<h3 id="01-five-year-plans-6">3.2 名称三段论：计划 → 规划（00:16–00:19）</h3>
+<div class="tw"><table><thead><tr><th>阶段</th><th>全称</th><th>含义</th></tr></thead><tbody><tr><td>一五 ~ 五五</td><td>国民经济<strong>五年计划</strong></td><td>改革开放前的指令性计划</td></tr><tr><td>六五 ~ 十五</td><td>国民经济<strong>和社会发展</strong>五年计划</td><td>工作重心从阶级斗争转向经济建设，预示计划经济→有计划的商品经济</td></tr><tr><td>十一五 起</td><td>国民经济和社会发展<strong>五年规划</strong></td><td>市场经济改革见效，政府角色从&quot;直接执行&quot;转为&quot;引导&quot;</td></tr><tr><td>十四五</td><td>第十四个五年规划<strong>和 2035 远景目标</strong></td><td>提前布局高端产业竞争</td></tr></tbody></table></div>
+<blockquote>讲者的解读：<strong>&quot;计划&quot;改&quot;规划&quot;，反映的是国家治理思路的转变</strong>——国家发挥的作用是引导，而不是苏联式解释的直接执行。（约 00:26）</blockquote>
+<h3 id="01-five-year-plans-7">3.3 十四轮规划速览：每一轮都在解决上一轮留下的问题（00:20–00:30）</h3>
+<div class="tw"><table><thead><tr><th>规划</th><th>年份</th><th>关键词</th></tr></thead><tbody><tr><td>一五</td><td>1953–57</td><td>全面模仿苏联，苏联专家参与制定；鞍钢、长春一汽即此期产物</td></tr><tr><td>二五</td><td>1958–62</td><td>大跃进，&quot;超英赶美&quot;，国民经济严重困难</td></tr><tr><td>调整期</td><td>1963–65</td><td>恢复</td></tr><tr><td>三五 ~ 四五</td><td>1966–75</td><td>三线建设：把沿海工业搬进西南西北的山里</td></tr><tr><td>五五</td><td>1976–80</td><td>横跨改革开放的转折点</td></tr><tr><td>六五</td><td>1981–85</td><td>家庭联产承包责任制、沿海经济特区</td></tr><tr><td>七五 ~ 八五</td><td>1986–95</td><td>1992 年十四大确立社会主义市场经济体制</td></tr><tr><td>九五</td><td>1996–2000</td><td>国企改革，&quot;大量工人下岗&quot;&quot;承担了剧痛&quot;</td></tr><tr><td>十五</td><td>2001–05</td><td>加入 WTO，深度融入全球化</td></tr><tr><td>十一五</td><td>2006–10</td><td>计划改规划，增设中期评估</td></tr><tr><td>十二五</td><td>2011–15</td><td>高速增长 → 高质量发展</td></tr><tr><td>十三五</td><td>2016–20</td><td>全面建成小康社会、消除绝对贫困</td></tr><tr><td>十四五</td><td>2021–25</td><td>2035 远景目标</td></tr><tr><td>十五五</td><td>2026–30</td><td>新质生产力、因地制宜</td></tr></tbody></table></div>
+<figure class="fig"><img src="../figs/p01-14-rounds.jpg" alt="图｜从九五到十五五（1996—2030）" loading="lazy"><figcaption>图｜从九五到十五五（1996—2030）</figcaption></figure>
+<h3 id="01-five-year-plans-8">3.4 文本的语气：从&quot;朴实&quot;到&quot;有底气&quot;（00:30–00:37）</h3>
+<ul><li><strong>一五原文</strong>：&quot;集中主要力量发展重工业，建立国家工业化和国防现代化的初步基础&quot;——平铺直叙，几乎没有图表，因为&quot;没有足够的能力，也没有足够深的理解&quot;。</li><li><strong>八五原文</strong>（1991）：&quot;初步建立社会主义市场经济体制&quot;——经过 1978 到 1991 十三年摸索，&quot;说话更有底气了&quot;。</li><li><strong>十一五</strong>：排比句开始增多、引入中期评估。讲者的判断很锋利：<strong>排比句不是卖弄文笔，而是有余力把规划做好</strong>。</li><li><strong>十五五</strong>：可读性极高，用专栏、图表把方向具体化，同时能对目标做动态监测与预算平衡。</li></ul>
+<p>一句话总结这条演化线：<strong>从控制走向引导，从刚性走向弹性，从指令走向协商。</strong></p>
+<h3 id="01-five-year-plans-9">3.5 三份文件的逻辑：战略会 / 执行方案 / 经营分析会（00:42–00:48）</h3>
+<div class="tw"><table><thead><tr><th>文件</th><th>周期</th><th>性质</th><th>企业类比</th></tr></thead><tbody><tr><td>党代会报告</td><td>五年</td><td>目标性，宏观定调、宏观把关，不写具体产业怎么做</td><td>公司战略大会：往哪走、要不要上市</td></tr><tr><td>五年规划</td><td>五年（人大审议）</td><td>把目标细化成可执行、可操作的路线图，含量化指标、专栏案例</td><td>战略落地执行方案：研发投多少、销售投多少</td></tr><tr><td>政府工作报告</td><td>每年（两会）</td><td>现实性：总结 + 部署，是对规划指标的年度执行汇报</td><td>季度经营分析会</td></tr></tbody></table></div>
+<blockquote>&quot;党代会报告定的是方向，五年规划定的是方法，政府工作报告是抓落实。&quot;（约 00:47）</blockquote>
+<figure class="fig"><img src="../figs/p01-three-docs.jpg" alt="图｜三份重磅文件：党代会报告、五年规划、政府工作报告" loading="lazy"><figcaption>图｜三份重磅文件：党代会报告、五年规划、政府工作报告</figcaption></figure>
+<h3 id="01-five-year-plans-10">3.6 读文件的方法：只读&quot;变化&quot;（00:48–01:01）★</h3>
+<p>讲者的核心方法论：</p>
+<ul><li><strong>不变的部分是基本盘</strong>，比如&quot;两个毫不动摇&quot;（毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济发展）——年年一样，与日常生活关联度低，不必花精力。</li><li><strong>变化的部分才是新风向标</strong>，分四类：</li></ul>
+<ol><li><strong>新增概念</strong>：新质生产力被写入十五五，普通人选产业、做投资都要结合这个概念理解；</li><li><strong>消失的表述</strong>：往往意味着任务已完成，不再是重点；</li><li><strong>表述升级/降级</strong>：新发展理念从独立原则降为&quot;高质量发展&quot;的子内容；&quot;以人民为中心&quot;升级为&quot;人民至上&quot;；</li><li><strong>动词的讲究</strong>：<strong>&quot;推进&quot;= 已经做了，中央继续支持；&quot;推动&quot;= 还没做，从零开始</strong>；<strong>&quot;鼓励&quot;≈ 没有政策，自己探索；&quot;支持&quot;= 有补贴、有基础供给、有规划安排</strong>。</li></ol>
+<blockquote>&quot;中国政府的每一个政策文件在用词上是非常讲究的……你可以把十五五规划、二十大报告当作一本书来读。&quot;（约 00:59）</blockquote>
+<h3 id="01-five-year-plans-11">3.7 十四五 → 二十大：两处最关键的表述修正（00:52–00:59）</h3>
+<div class="tw"><table><thead><tr><th>十四五纲要</th><th>二十大报告</th><th>讲者的解释</th></tr></thead><tbody><tr><td>经济总量和城乡居民人均收入迈上新的大台阶</td><td>只讲<strong>人均国内生产总值</strong>迈上大台阶</td><td>①更强调以人为本；②<strong>总量突破才会触动美国霸权</strong>，人均表述可降低招致更严苛遏制的风险</td></tr><tr><td>关键核心技术实现重大突破</td><td><strong>高水平科技自立自强</strong></td><td>&quot;自立自强&quot;≠&quot;独立自主&quot;：别人打压时我有底气自己干，别人合作时我有能力合作；过份强调独立自主会关闭与英、日等无霸权发达国家的技术合作空间</td></tr></tbody></table></div>
+<p>讲者补了一组对照数据：<strong>新加坡人均富裕程度是美国的 1.6 倍，美国从未对其技术或经济制裁</strong>；中国彼时人均 GDP 不到美国五分之一，却已承受&quot;历史上最严苛的制裁&quot;——因为制裁标的是<strong>总量</strong>，不是人均。</p>
+<h3 id="01-five-year-plans-12">3.8 规划是怎么写出来的：先自下而上，再自上而下（01:03–01:11）★</h3>
+<p>标准流程（写在国家相关法规里）：</p>
+<ol><li><strong>上一轮中期评估</strong>：发改委带队下地方，摸清十四五完成情况；</li><li><strong>前期研究</strong>：中央向地方、向学界派课题（如要求贵州某个县提交本县前期研究）；</li><li>中央发改委形成<strong>建议稿</strong>（《中共中央关于制定…第十五个五年规划的建议（草案）》）；</li><li>两会审议通过建议；</li><li><strong>专家论证</strong>（多为北大、清华学者）+ <strong>向全社会征求意见</strong>：2025 年 5 月 20 日至 6 月 20 日征集网民建议 <strong>311.3 万条</strong>，整理出 <strong>1500 多条</strong>有建设性意见；</li><li>向政协收集意见，组织人大专题调研；</li><li>修改草案 → 再论证 → 中央政治局会议讨论。</li></ol>
+<p><strong>安徽案例（最生动的自证）</strong>：</p>
+<ul><li>安徽此前的文件表述是&quot;<strong>我</strong>与长三角&quot;——把自己放在长三角之外；</li><li>加入长三角一体化规划纲要后，表述变成&quot;<strong>我们</strong>长三角&quot;；</li><li>路径完全自下而上：安徽发改委先实事求是评估自身产业联系与比较优势 → 形成报告 → 到中央发改委游说（不只讲对安徽的好处，还讲对长三角、对长江流域的好处）→ 中央派调研团核实 → 纲要发布时正式纳入。</li></ul>
+<blockquote>&quot;如果完全是一个中央拍脑袋想出来的规划纲要，它的落地性不会那么好。&quot;（约 01:10）</blockquote>
+<h3 id="01-five-year-plans-13">3.9 十五五的六条原则：与十四五逐条对照（01:11–01:22）</h3>
+<div class="tw"><table><thead><tr><th>十四五（五条）</th><th>十五五（六条）</th><th>变化性质</th></tr></thead><tbody><tr><td>坚持党的全面领导</td><td>同</td><td>不变（基本盘）</td></tr><tr><td>坚持以人民为中心</td><td>坚持<strong>人民至上</strong></td><td>升级</td></tr><tr><td>坚持新发展理念</td><td>并入&quot;高质量发展&quot;</td><td>降为子内容</td></tr><tr><td>——</td><td><strong>有效市场 + 有为政府相结合</strong></td><td>新增</td></tr><tr><td>其余</td><td>同</td><td>——</td></tr></tbody></table></div>
+<p><strong>新增的第六条最值得注意</strong>：&quot;有效市场和有为政府相结合&quot;最早由<strong>林毅夫与新结构经济学</strong>提出，2019 年十九届五中全会首次写入官方文件，到十五五单列为原则之一。讲者的解读：过去争论&quot;政府要不要管&quot;本身是一刀切表述，真正要讨论的是<strong>&quot;政府怎么管才能管得好&quot;</strong>。</p>
+<figure class="fig"><img src="../figs/p01-principles.jpg" alt="图｜十五五规划是怎么制定出来的：先自下而上，再自上而下" loading="lazy"><figcaption>图｜十五五规划是怎么制定出来的：先自下而上，再自上而下</figcaption></figure>
+<h3 id="01-five-year-plans-14">3.10 五个具体变化：从&quot;人工智能+&quot;到&quot;整治内卷&quot;（01:22–01:32）</h3>
+<ol><li><strong>新质生产力</strong>：因地制宜发展，写进规划；</li><li><strong>&quot;人工智能+&quot;行动</strong>：对照当年的&quot;互联网+&quot;——从&quot;数字产业化&quot;走向&quot;产业数字化&quot;，让 AI 与各产业深度绑定；</li><li><strong>首次提出&quot;未来产业&quot;</strong>（而非只提战略性新兴产业）：因为方向不确定。<strong>日本汽车业选氢能而非电能</strong>是最贵的反面教材——&quot;路径选错，可能导致未来二三十年经济发展的失败&quot;；</li><li><strong>居民消费率明显提高</strong>：讲者明确反对&quot;投资驱动转消费驱动&quot;的说法——&quot;发动机没变，只是遇到的路况不同，需要不同的润滑油&quot;；当前消费成为瓶颈（外部打压 + 信心不足 → 储蓄），所以政策鼓励消费是应有之义；</li><li><strong>综合整治内卷式竞争</strong>：中央从未想让年轻人内卷。&quot;内卷带来的增长绝不是我们想要的增长&quot;。他举贵州榕江（2020 年最后脱贫的九个贫困县之一）为例——抓住数字化机遇，靠村超带动产业，&quot;最好的中国式现代化衡量指标，是每一个中国人脸上都能露出幸福的笑容&quot;（约 01:31）。</li></ol>
+<h3 id="01-five-year-plans-15">3.11 产业清单：7 + 6（01:33–01:36）</h3>
+<ul><li><strong>七大战略性新兴产业</strong>：新一代信息技术（AI、集成电路）、新能源（&quot;新能源汽车&quot;改称&quot;<strong>智能网联</strong>新能源汽车&quot;）、生物医药、高端装备制造、航空航天、低空经济等；</li><li><strong>六大未来产业</strong>（首次部署）：量子科技、生物制造、氢能和核聚变能、脑机接口、<strong>具身智能</strong>、6G 通信。</li></ul>
+<p>讲者强调：路线不确定仍要写进规划，目的是<strong>在国内形成共识</strong>，再借新型举国体制集中资源，靠一代代企业家的探索把路径试出来。</p>
+<h3 id="01-five-year-plans-16">3.12 系统性：为什么突然强调&quot;宏观政策取向一致性&quot;（01:40–01:45）</h3>
+<ul><li>该提法 <strong>2023 年底中央经济工作会议</strong>首次出现，此后每次中央重要会议重申；</li><li>原因：经济体量变大 → 内部结构复杂 → <strong>任何一个小问题都变成系统性问题</strong>（他给民政部做老龄化课题时的原话：老龄化是民政部的任务，但民政部自己绝对解决不了老龄化）；</li><li>反面案例：<strong>环保部门不背经济发展 KPI</strong>，为完成环保指标关停企业，不考虑对增长的冲击——这就是&quot;合成谬误&quot;：A 的政策与 B 的政策互相抵消，两边都不生效。</li></ul>
+<h3 id="01-five-year-plans-17">3.13 回答开场埋的两个问题（01:46–01:52）</h3>
+<p><strong>Q1 五年规划适用于别的国家吗？</strong> 适用于发展中国家，不太适用于发达国家。原因是<strong>后发优势</strong>：发达国家既提供技术可供借鉴，也提供产业升级的方向指引；五年规划正好是把这种&quot;方向&quot;制度化的工具，所以它在中国特别有效。</p>
+<p><strong>Q2 为什么中国做了七十年，近年才被世界关注？</strong> &quot;你会向优等生请教学习方法，还是向倒数第一请教？&quot;——过去中国增速快但体量小，像&quot;进步到中游就停下的学生&quot;；如今按购买力平价是第一大经济体、按市场汇率是第二大，<strong>方法才被承认</strong>。去年 9 月起，光讲者了解的前来学习五年规划的非洲、东南亚高访团就不下五个。</p>
+<h3 id="01-five-year-plans-18">3.14 收束：实事求是（01:53–02:14）</h3>
+<ul><li>源头是邓小平 1985 年会见加纳总统杰里·罗林斯时的回答：&quot;不要照搬中国的做法……如果有，那就是<strong>实事求是</strong>的原则。&quot;</li><li>学理表述：<strong>经济基础决定上层建筑</strong>。所以判断政策好坏不能一刀切：</li><li>&quot;政策连续性好还是不好&quot;是伪问题，要看连续的利弊；</li><li>他正在写文章反驳<strong>新制度经济学</strong>&quot;发展中国家发展不好是因为政策没有延续性&quot;的观点：<strong>政策应随比较优势变化而变化</strong>，比较优势不变，政策才该不变；</li><li>&quot;大学要不要开放&quot;同理——应就事论事讨论&quot;北大该怎么开放、清华该怎么开放&quot;。</li><li>AI 时代的课堂意义：<strong>&quot;AI 可以告诉大家什么是真的，但没办法告诉大家什么是对的。&quot;</strong> 课堂传递的是世界观、价值观与信念。</li><li>他给听众的信念：坚持实事求是，&quot;第二个百年目标一定会实现&quot;。</li></ul>
+<hr>
+<h2 id="01-five-year-plans-19">四、关键概念与自创说法</h2>
+<div class="tw"><table><thead><tr><th>概念</th><th>含义</th></tr></thead><tbody><tr><td><strong>计划 → 规划</strong></td><td>国家角色从&quot;直接执行&quot;转为&quot;引导&quot;，是治理思路的分水岭</td></tr><tr><td><strong>三份文件闭环</strong></td><td>党代会定方向、规划定方法、政府工作报告抓落实</td></tr><tr><td><strong>读变化不读不变</strong></td><td>新增/消失/升级/降级/动词差异，才是政策风向标</td></tr><tr><td><strong>推进 vs 推动</strong></td><td>推进=已在做、中央继续支持；推动=还没做、从零开始</td></tr><tr><td><strong>鼓励 vs 支持</strong></td><td>鼓励≈无实质政策；支持=补贴、规划、基础供给跟上</td></tr><tr><td><strong>自立自强 ≠ 独立自主</strong></td><td>保留&quot;打压时能自己干、合作时能合作&quot;的双向能力</td></tr><tr><td><strong>未来产业的&quot;畅想&quot;属性</strong></td><td>正因为路径不确定，才不定死路线，鼓励多路径探索</td></tr><tr><td><strong>合成谬误</strong></td><td>各部门政策出发点都好，但互相抵消（环保关停企业）</td></tr><tr><td><strong>优等生隐喻</strong></td><td>只有做得足够好，你的方法才会被承认</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-five-year-plans-20">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>判断</th><th>依据</th></tr></thead><tbody><tr><td>五年规划会继续&quot;从数字指标转向方向性指引&quot;</td><td>经济体量越大、结构越复杂，中央越只能给方向、把执行交给地方</td></tr><tr><td>中国不会走&quot;消费驱动替代投资驱动&quot;的路</td><td>&quot;发动机没变&quot;，投资与消费取决于哪个成为瓶颈</td></tr><tr><td>美国会在中国经济体量达到一定阶段后<strong>自然放弃制裁</strong></td><td>制裁效果递减、成本指数级上升；美国是理性的</td></tr><tr><td>未来产业不会指定单一技术路线</td><td>日本氢能/电能之选证明&quot;押错赛道&quot;的代价</td></tr><tr><td>十五五之后，&quot;有效市场+有为政府&quot;的表述会继续加码</td><td>从十九届五中全会到单列原则，一路升级</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-five-year-plans-21">六、未展开与留白</h2>
+<ul><li>新质生产力&quot;值得专门开一个专题课&quot;，本讲只点到；</li><li>七大战略性新兴产业的具体产业数据不讲（讲者自认非其专长，让给产业组的老师）；</li><li>中美遏制的完整逻辑&quot;可以讲三到四节课&quot;，本讲只给结论；</li><li>讲者预告下一节课讲&quot;国有经济&quot;（国进民退还是国退民进）。</li></ul>
+<hr>
+<h2 id="01-five-year-plans-22">七、与其他讲次的接点</h2>
+<div class="tw"><table><thead><tr><th>接点</th><th>内容</th></tr></thead><tbody><tr><td>→ 本册 02 国有经济</td><td>十五五提到&quot;两个毫不动摇&quot;，下一讲直接把国企与民企的关系摊开算账</td></tr><tr><td>→ 本册 03 百年大变局</td><td>本讲留下&quot;美国为何只针对中国&quot;的问题，下一讲用经济学框架完整回答</td></tr><tr><td>→ 本册 04/05 有为+有效市场</td><td>本讲把&quot;有效市场+有为政府&quot;作为新增原则提出，后两讲专门做思想溯源与案例</td></tr><tr><td>→ 本册 06 中国崩溃论</td><td>讲者预告&quot;西方对我们的说法层出不穷&quot;，第六讲系统反驳</td></tr><tr><td>→ 历史专题（轩逸）</td><td>本讲结尾预告&quot;下周北大国关的轩逸来讲伊朗&quot;，两册由此接上</td></tr><tr><td>→ 宏观与市场（陈鹏）</td><td>现场讨论&quot;下周讲日本还是讲通胀&quot;，最终定日本——即宏观册的《知兴替，明得失》</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-five-year-plans-23">八、一句话记住这一讲</h2>
+<blockquote><strong>五年规划真正的变化不在数字，而在&quot;谁来定数字&quot;——当中央不再替每个省定产量，而是说&quot;因地制宜&quot;，这份文件就从命令变成了契约。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

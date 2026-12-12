@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>总纲 · Tech &amp; Industry Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="index.html">总图</a><span class="sep">/</span><a href="README.html">总纲</a>
+  <span class="sep">/</span><span>总纲</span>
+  <span class="nav"></span>
+</div></div>
+<main>
+<h1 id="doc-1">Tech &amp; Industry Notes · 新技术新产业系列讲义笔记</h1>
+<blockquote>伊凡（主持 / 框架）× 王志总、尹路等（一线产业视角）· 2026 年 5 月 — 11 月 · 六讲 由本地视频离线语音转写整理，保留讲者论证结构与时间戳。</blockquote>
+<h2 id="doc-2">目录</h2>
+<ol><li>[这是什么](#这是什么)</li><li>[方法论底座：四条判断轴](#方法论底座四条判断轴)</li><li>[系列骨架：从算法到物理世界](#系列骨架从算法到物理世界)</li><li>[各讲之间如何呼应](#各讲之间如何呼应)</li><li>[如何阅读](#如何阅读)</li><li>[仓库结构](#仓库结构)</li><li>[来源与可信度说明](#来源与可信度说明)</li><li>[更新日志](#更新日志)</li></ol>
+<hr>
+<nav class="toc"><div class="t">目录</div><ol><li><a href="#doc-2">目录</a></li><li><a href="#doc-3">这是什么</a></li><li><a href="#doc-4">方法论底座：四条判断轴</a></li><li><a href="#doc-9">系列骨架：从算法到物理世界</a></li><li><a href="#doc-10">各讲之间如何呼应</a></li><li><a href="#doc-16">如何阅读</a></li><li><a href="#doc-17">仓库结构</a></li><li><a href="#doc-18">来源与可信度说明</a></li><li><a href="#doc-19">更新日志</a></li></ol></nav>
+
+<h2 id="doc-3">这是什么</h2>
+<p>这是三册里<strong>唯一由&quot;提问者 + 产业一线&quot;两人对谈构成</strong>的一册。伊凡（科技记者出身）负责搭框架、给数据、追问；王志总（一级市场投资人）负责&quot;一线到底什么样&quot;。</p>
+<p>六讲连起来是一条完整的落地路径：</p>
+<pre><code>模型形态（01）→ 制造底座（02）→ 发射与入轨（03）→ 场景与展台（04）→ 算力与电力（05）→ 手与传感器（06）</code></pre>
+<p>换句话说：<strong>从&quot;智能在屏幕上&quot;走到&quot;智能在物理世界里&quot;</strong>。每一讲都把上一讲的抽象结论，压到一张具体的成本表上——多少张卡、多少千瓦、多少吨推力、多少小时数据。</p>
+<hr>
+<h2 id="doc-4">方法论底座：四条判断轴</h2>
+<h3 id="doc-5">轴一：场景决定浪潮生死</h3>
+<p>算法突破牵引，算力与数据跟上，最后仍受制于场景；<strong>场景打不开，浪潮必熄火</strong>。第一讲用 AI 七十年三次寒冬证明这条轴；第六讲是它的第四次验证——技术（大模型 + 本体）都到位了，场景（工业容错度、家庭安全性）还没到位。</p>
+<h3 id="doc-6">轴二：系统性能而非单点性能</h3>
+<p>算力时代比的不是单卡参数，而是<strong>整系统的 token 性价比</strong>。第二讲（华为系统级定律）、第五讲（万卡集群当一卡用、单卡不足系统来补）是同一判断的两次应用。</p>
+<h3 id="doc-7">轴三：不断变大的木桶</h3>
+<p>短板一轮轮上移：<strong>GPU → 存储 → 互联 → 散热 → 供电 → 基板</strong>。第五讲把这条轴推到机柜里（120kW、液冷、光通信），第六讲把它推到机器人身上（高精度传感器、微米级电机）。</p>
+<h3 id="doc-8">轴四：中国的场景与供应链</h3>
+<p>算力总量不占优，但<strong>算力利用率、工程化能力、端侧与工业场景、量产供应链</strong>是优势。第六讲给这条轴加了一个限定词：<strong>&quot;全，大而全，能用但不一定好用&quot;</strong>——高精度传感器与电机仍是短板，窗口约十年。</p>
+<p><strong>加上第六讲，还有半条</strong>：判断一个环节有没有泡沫，先问<strong>门槛</strong>——&quot;只要新人敢砸钱就能把产能做上去&quot;的领域（光伏、光模块二线），要小心；&quot;份额扩张而毛利不下行&quot;的领域，才是高门槛。</p>
+<hr>
+<h2 id="doc-9">系列骨架：从算法到物理世界</h2>
+<div class="tw"><table><thead><tr><th>讲</th><th>标题</th><th>落点</th><th>一句话</th></tr></thead><tbody><tr><td>01</td><td>AI 进化论</td><td>算法</td><td>七十年三次倒在场景，第四次拼图终于齐了</td></tr><tr><td>02</td><td>重建与引领：半导体</td><td>制造</td><td>从补链到并跑：设备、系统级定律与推理大年</td></tr><tr><td>03</td><td>商业航天：雄心与软肋</td><td>发射</td><td>饭桌上打听到的航天产业链真相</td></tr><tr><td>04</td><td>十万平米 WAIC 背后</td><td>场景</td><td>两年看 AI，最关键的变化是什么</td></tr><tr><td>05</td><td>AIDC 万亿新基建何时休</td><td>算力与电</td><td>全球建、谁在建、还能建多久</td></tr><tr><td>06</td><td>具身智能：火与冰</td><td>物理世界</td><td>火从哪来，冰在哪一层</td></tr></tbody></table></div>
+<p>第 01–04 讲是&quot;向上看&quot;（技术能做什么），第 05–06 讲是&quot;向下看&quot;（做这些事要付什么代价）。</p>
+<hr>
+<h2 id="doc-10">各讲之间如何呼应</h2>
+<h3 id="doc-11">① 01 → 02：从&quot;卡脖子在算力&quot;到&quot;卡不住了&quot;</h3>
+<p>第一讲把算力定为最大瓶颈；第二讲给出产业答案——全链条覆盖 + 系统级绕行，结论是&quot;<strong>会慢一点，但卡不住</strong>&quot;。</p>
+<h3 id="doc-12">② 02 → 05：木桶理论落到 AIDC 账本</h3>
+<p>半导体一讲的&quot;木桶短板上移&quot;，在 AIDC 一讲变成具体的电力、机柜、光模块与利用率账本。<strong>同一个判断，一个讲器件，一个讲电费。</strong></p>
+<h3 id="doc-13">③ 05 ↔ 06：算力的胃口 vs 具身的胃口</h3>
+<p>两讲是同一枚硬币的两面：AIDC 讲&quot;智能对<strong>电与机柜</strong>的胃口&quot;，具身讲&quot;智能对<strong>手与传感器</strong>的胃口&quot;。而王志总在 05 讲批评的&quot;上架率不及格、使用率更低&quot;，在 06 讲换了个形式出现——<strong>数据采集中心的&quot;上架率&quot;（采了多少有用数据）同样不及格</strong>。方法论是同一个：先拆定义，再谈量级。</p>
+<h3 id="doc-14">④ 03 ↔ 06：两条硬科技的不同成熟度</h3>
+<p>商业航天是&quot;雄心与软肋&quot;，具身智能是&quot;火与冰&quot;——一个受制于发射与成本，一个受制于数据与场景，但都卡在&quot;<strong>能不能量产、能不能算过账</strong>&quot;。</p>
+<h3 id="doc-15">⑤ 04：把两年变化收成一个判断</h3>
+<p>WAIC 一讲不复述展品，而是回答&quot;这两年看 AI 最关键的变化是什么&quot;，是整册的期中总结。第六讲则是期末考：<strong>当智能真的走出屏幕，前面五讲的所有乐观都要重新过一遍容错度这一关。</strong></p>
+<hr>
+<h2 id="doc-16">如何阅读</h2>
+<ul><li><strong>第一次读</strong>：按 01 → 06 顺序。05 与 06 都偏长（约 128–145 分钟），建议分两次读。</li><li><strong>只关心产业机会</strong>：直接读 05 的「三个过剩的先行信号」与 06 的「最被低估的环节」。</li><li><strong>只关心中国位置</strong>：读 02 的「系统级绕行」、05 的「中美 2–2.5 倍」、06 的「全但不精」。</li><li><strong>术语看不懂</strong>：05、06 的术语密度最高（H100 当量、上架率、PUE、System 0/1/2、VLA），先看各讲第四节订正表。</li><li><strong>想核对原话</strong>：正文引用都带 <code>[时:分]</code> 时间戳。</li></ul>
+<hr>
+<h2 id="doc-17">仓库结构</h2>
+<pre><code>tech-industry-notes/
+├── index.html                 系列总图（深色）：时间线、四条判断轴、接线图、结论
+├── README.html                本页（总纲）
+├── notebook.json              站点配置
+├── lectures/
+│   ├── 01-ai-evolution.md/.html        AI 进化论
+│   ├── 02-semiconductors.md/.html      重建与引领：半导体
+│   ├── 03-commercial-space.md/.html    商业航天：雄心与软肋
+│   ├── 04-waic-ai.md/.html             十万平米 WAIC 背后
+│   ├── 05-aidc.md/.html                AIDC 万亿新基建何时休
+│   └── 06-embodied-ai.md/.html         具身智能：火与冰
+└── _work/（在工作区根目录，不随本册分发）
+    ├── transcribe/            离线转写与时间码文本
+    └── build/notebook.py      Markdown → HTML 渲染与站点生成</code></pre>
+<p><strong>两种格式</strong>：<code>.md</code> 便于检索修改，<code>.html</code> 为单文件成品（自带样式、无外部依赖、可离线打开）。</p>
+<hr>
+<h2 id="doc-18">来源与可信度说明</h2>
+<ol><li><strong>来源</strong>：本地视频离线转写（<code>faster-whisper large-v3</code>，GPU 本地推理），未上传任何音视频到第三方服务。</li><li><strong>转写误差</strong>：本册术语密度最高，同音异形错误集中（如&quot;巨声→具身&quot;&quot;语述→宇树&quot;&quot;传染器→传感器&quot;&quot;权占→全栈&quot;&quot;夜冷→液冷&quot;&quot;CMX384→CM384&quot;&quot;乌兰茶铺→乌兰察布&quot;）。可确定者已校正并列入每讲第四节；<strong>不可确定的公司名、模型名（如 06 讲的&quot;Astral&quot;&quot;Fable 5.2&quot;）一律不补全，只记情节。</strong></li><li><strong>数据</strong>：讲者现场口述的数字（融资额、算力当量、capex、市占率）多为记忆或估算，部分标注了&quot;如果我没记错&quot;。引用前请核实原始出处。</li><li><strong>立场</strong>：本笔记记录讲者观点与论证结构，不代表整理者立场；涉及具体公司（英伟达、宇树、智元、华为等）的部分<strong>均为教学案例，不构成任何投资建议</strong>。</li><li><strong>缺口</strong>：每讲「未展开与留白」列出讲者跳过或证据不足之处，引用时应避开。</li></ol>
+<hr>
+<h2 id="doc-19">更新日志</h2>
+<ul><li><strong>2026-12-12</strong>：建册。六讲正文与站点完成。转写语料：<code>Ai进化.</code> / <code>7.</code> / <code>12.</code> / <code>17.</code> / <code>22.</code> / <code>29.</code>。</li><li><strong>2026-12-12</strong>：06 讲（具身智能）来自 <code>29.</code>（11 月 17 日，约 128 分钟），含宇树财报、数据工厂、GPT 时刻判据与&quot;最被低估的环节&quot;四段重点。</li></ul>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

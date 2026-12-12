@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 · 百年未有之大变局的经济学解释：是什么、为什么、怎么办 · Policy &amp; Theory Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>03 百年未有之大变局的经济学解释</span>
+  <span class="nav"><a href="02-state-owned-economy.html">← 上一讲</a><a href="04-effective-market-1.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="03-century-change-1">03 · 百年未有之大变局的经济学解释：是什么、为什么、怎么办</h1>
+<blockquote>日期：2026-07-28　|　时长：约 144 分钟　|　讲者：张子彤（北大新结构经济学博士后） 系列位置：第 02 讲讲的是&quot;国内那本账&quot;（国企的功能与定位），这一讲把镜头拉到百年尺度。讲者自述这个题目&quot;很早就想讲&quot;，但因为先被安排讲十五规划，一直拖到现在——而<strong>第 02 讲里&quot;长周期高风险战略性投资&quot;那一段，其实是本讲的预演</strong>。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#03-century-change-2">一、讲座定位：用经济基础解释上层建筑</a></li><li><a href="#03-century-change-3">二、核心命题</a></li><li><a href="#03-century-change-4">三、论证主线（带时间戳）</a></li><li><a href="#03-century-change-14">四、关键数据与术语订正</a></li><li><a href="#03-century-change-15">五、讲者的判断与预测</a></li><li><a href="#03-century-change-16">六、未展开与留白</a></li><li><a href="#03-century-change-17">七、与其他讲次的接点</a></li><li><a href="#03-century-change-18">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="03-century-change-2">一、讲座定位：用经济基础解释上层建筑</h2>
+<p>讲者开篇就把方法论摆出来了，毫不含糊：</p>
+<blockquote>&quot;坚持唯物的世界观就意味着我们强调<strong>经济基础决定上层建筑</strong>。那么我们去分析百年未有之大变局的时候，如果想要更深刻地理解它的内涵，我还是觉得应该从经济基础的角度去进行分析。&quot;（约 10:23–10:44）</blockquote>
+<p>他先否掉了一种流行的解释（08:31–09:56）：有国际政治学者说，2010 年之后世界上有 150 多个国家元首发生更替，这就是大变局的表现。讲者的反驳很平民：</p>
+<blockquote>&quot;这一百多个国家更换了元首，对于我们一个普通人来说，我们从来都没有听说过……这个事情和我们的生活关联性也不大。一个和我们生活关联性不大的事情，怎么能够称作是百年未有之大变局的成因呢？&quot;</blockquote>
+<p>他要回答的是四个问题：</p>
+<ol><li>为什么总书记要在 <strong>2018 年</strong>提出这个判断？</li><li>美国的<strong>霸权</strong>，本质到底是什么？什么原因产生了它？怎么才能终结它？</li><li>美国为什么<strong>只针对中国</strong>，不针对新加坡、韩国？</li><li>中国对大变局的应对，能给<strong>全球南方</strong>什么启示？</li></ol>
+<hr>
+<h2 id="03-century-change-3">二、核心命题</h2>
+<ol><li><strong>&quot;百年未有之大变局&quot;是一个经济占比事件，不是政治事件</strong>。20 世纪一百年里，主导世界的八个国家没变、占世界 GDP 的比重只降了不到 3 个百分点；而 2000–2018 的 18 年里降了 13 个百分点。<strong>变局等于这个断裂。</strong></li><li><strong>13 个百分点里，绝大部分是中国一国贡献的</strong>。中国按 PPP 占世界 GDP 从 2000 年的 7% 升到 2018 年的 18%，正好 11 个百分点。</li><li><strong>金融、军事、科技、话语都只是霸权的表现形式，不是本质</strong>。本质是&quot;<strong>无条件、甚至无意识的服从</strong>&quot;；而服从的根源是<strong>经济实力</strong>——你能施加影响力，别人才服从。</li><li><strong>美国只遏制大国、不遏制小国，可以用&quot;霸权税&quot;解释</strong>：霸权收益 = 税率 × 税基。小国的增长只增税基、不动税率，所以美国乐见；大国的增长会压低税率，因此一旦越过倒 U 型顶点，遏制就成了理性选择。</li><li><strong>技术遏制是一个四阶段过程，不是单调升级</strong>。不遏制 → 加剧 → 衰退 → 得不偿失。今天大约在顶点附近，&quot;能使得着的牌已经用得差不多了&quot;。</li><li><strong>美国可以接受双输</strong>。因为它关心的不是本国福利，而是自己占世界 GDP 的比重——共赢（美 1%、中 2%）会让它的占比下降，双输（各降 1%）反而保住了占比。</li><li><strong>结束遏制的唯一办法是继续发展</strong>。日本和苏联是两条失败路径：一个没有自主国防（被无条件接受条款），一个国防自主但军工不溢出到民用。</li></ol>
+<hr>
+<h2 id="03-century-change-4">三、论证主线（带时间戳）</h2>
+<h3 id="03-century-change-5">3.1 先把&quot;变局&quot;的基准定在 1900 年（11:10–19:10）★</h3>
+<p>讲者把时间线拉到 100 年前，用一件屈辱史做坐标：</p>
+<blockquote>1900 年八国联军侵华，攻入北京，第二次火烧圆明园，逼签《辛丑条约》，赔款 <strong>4.5 亿两白银</strong>——&quot;因为那个时候中国的人口估算大概是 4.5 亿人，他们就是说，你们中国每一个人都应该背负一两白银&quot;。（11:10–14:35）</blockquote>
+<p><strong>这八个国家是谁</strong>：英、美、法、德、俄、日、意、奥匈。</p>
+<p><strong>它们凭什么能提这个数</strong>（12:35–15:00）：</p>
+<div class="tw"><table><thead><tr><th>口径</th><th>八国占世界 GDP</th></tr></thead><tbody><tr><td>按购买力平价（PPP）</td><td>约 <strong>50%</strong>（讲者说明：PPP 会低估富国占比）</td></tr><tr><td>按当时实际汇率</td><td>&quot;肯定远远超过 50%&quot;，大概 <strong>60%–70%</strong></td></tr></tbody></table></div>
+<blockquote>&quot;全世界的一半的财富、一半的生产能力全部掌握在这八个国家手中，那么谁掌握了这些资源，谁就能制定规则。&quot;（约 13:42）</blockquote>
+<p>而 4.5 亿两之所以敢提，是因为&quot;这八个国家加在一起已经形成了对世界上所有权力的绝对意义上的占有&quot;——<strong>只要他们内部分赃明确，外面没有人会提反对意见，提了也没有意义。</strong></p>
+<p><strong>跳到 2000 年：G8</strong>（15:28–17:18）</p>
+<div class="tw"><table><thead><tr><th></th><th>1900 八国联军</th><th>2000 G8</th></tr></thead><tbody><tr><td>成员</td><td>英美法德俄日意奥匈</td><td>美英法德日意<strong>加</strong>俄</td></tr><tr><td>差异</td><td>—</td><td><strong>7 个国家完全相同</strong>；奥匈帝国分裂为奥地利与匈牙利，经济体量下滑退出；加拿大取而代之</td></tr></tbody></table></div>
+<p>占比呢？<strong>PPP 约 47%，按实际汇率约 70%。</strong></p>
+<blockquote>&quot;从 1900 年到 2000 年，总共 100 年过去，占世界主导地位的 8 个国家：第一，这 8 个国家没有变化；第二，这些国家占世界 GDP 的比重，仅仅下降了不到 3 个百分点。&quot;（约 16:48–17:18）</blockquote>
+<p>由此得到一个很硬的判断（17:46–19:43）：</p>
+<blockquote>&quot;整个 20 世纪它的世界政治经济格局是非常稳定的。20 世纪的时候，无论是战争还是和平，基本上取决于这八个国家之间的关系，而不取决于其他国家和这八个国家之间的关系。如果这八个国家在谈判桌上能够谈拢，那整个世界就处于和平时期；如果谈不拢，或者内部有利益冲突，那就发生战争。<strong>一旦这八个国家之间发生战争，这些国家之间的战争就会演变成世界级的战争。</strong>&quot;</blockquote>
+<figure class="fig"><img src="../figs/p03-1900.jpg" alt="图｜一百年过去了，半壁江山还在吗？1900 年 50% vs 2000 年 47%" loading="lazy"><figcaption>图｜一百年过去了，半壁江山还在吗？1900 年 50% vs 2000 年 47%</figcaption></figure>
+<hr>
+<h3 id="03-century-change-6">3.2 断裂：18 年降了 13 个百分点（19:57–27:22）★</h3>
+<p><strong>2000 → 2018：47% → 34%。</strong></p>
+<p>讲者特意把两个数字并排放：</p>
+<blockquote>&quot;在过去 100 年的时间里面，这些国家 GDP 的占比仅仅下降了不到 3 个百分点。而在 21 世纪过去的短短 18 年里面，从 47% 下降到了 34%，下降了 <strong>13 个百分点</strong>。&quot;（约 20:28）</blockquote>
+<p><strong>这 13 个百分点是谁贡献的？</strong>（27:55–28:46）</p>
+<blockquote>中国按 PPP 占世界 GDP：<strong>2000 年 7% → 2018 年 18%</strong>，涨 <strong>11 个百分点</strong>。 &quot;也就是说八国集团下降的 13 个百分点里面，<strong>绝大部分是中国经济所贡献的</strong>。……也就是说这些国家 GDP 占比的下降，和这些国家本身其实关系并不是特别大——因为这些国家本来就是发达国家，它的 GDP 增速相对稳定，一年差不多也就是 2% 到 3%。在世界 GDP 的比重下降，是因为有其他一些国家经济增长的速度比他们要快，而这里边最重要的部分就是由中国经济增长所贡献的。&quot;</blockquote>
+<p><strong>主导能力下降的三个实证</strong>（20:58–25:00）：</p>
+<div class="tw"><table><thead><tr><th>事件</th><th>过去怎么做</th><th>2008 年之后</th></tr></thead><tbody><tr><td>金融危机</td><td>拉美债务危机、97 东亚危机，都是八国关起门来商量对策</td><td>2008 年&quot;他们自己内部讨论一些方案，没有办法解决这个问题了&quot; → 美国主导把 G8 扩成 <strong>G20</strong></td></tr><tr><td>G20 的时点</td><td>1999 年就提出，<strong>9 年没开过一次会</strong></td><td>2008 年才真正开会——&quot;因为 99 年的时候虽然提出要扩成 G20，但那时 G8 还能主导，并不需要 G20 真正参与&quot;</td></tr><tr><td>巴黎气候协定</td><td>发达国家内部一直谈不成</td><td>奥巴马访华与习近平发表气候变化宣言，访美期间形成共识，&quot;最后这个共识就形成了巴黎的气候协定&quot;</td></tr></tbody></table></div>
+<p><strong>&quot;34%&quot; 这个数字的分量</strong>（25:27–25:55），讲者用股权做比喻：</p>
+<blockquote>&quot;如果你的占比达到 51%，那就意味着你对整个公司未来的方向起到决定性的作用。但如果你的占比只是 34%，而且你有可能还是这个公司最大的股东，那就意味着你想推行任何事情的时候，必须去考虑其他股东的意见，<strong>你不再对这个公司拥有绝对意义上的把控权</strong>。所以这虽然只少了 13 个百分点，但这 13 个百分点是非常重要的。&quot;</blockquote>
+<p><strong>于是回到&quot;为什么从 G20 退回 G7&quot;</strong>（29:14–30:56）：</p>
+<p>不是因为 G7 恢复了主导力——&quot;现在 G7 大概的占比应该是在 30% 以下……按购买力平价计算大概也就是 26% 左右&quot;，而是因为：</p>
+<blockquote>&quot;G7 里有一个在过去一百年时间里面唯一绝对意义上有过全球霸权的国家，就是美国。而这样的一个国家希望通过 G7 的方式来遏制中国的增长。&quot;</blockquote>
+<p>讲者配了一张截图：特朗普在今年 G7 峰会迟到，落座前宣称 &quot;<strong>I&#x27;m the boss</strong>&quot;。</p>
+<figure class="fig"><img src="../figs/p03-break.jpg" alt="图｜进入 21 世纪：份额开始快速下滑" loading="lazy"><figcaption>图｜进入 21 世纪：份额开始快速下滑</figcaption></figure>
+<hr>
+<h3 id="03-century-change-7">3.3 霸权：表象与本质（36:34–46:51）★</h3>
+<p><strong>先列表象</strong>（37:03–38:16）：金融霸权（美元是全球结算与储备货币，可通过增发把通胀转嫁给全球）、军事霸权（全球军事基地与武力投射）、科技霸权、话语文化霸权（主导规则制定与全球舆论——&quot;我们这些年在一带一路上面遇到的很多地缘政治冲突，都是因为这个美国所主导的舆论&quot;）。</p>
+<p><strong>再拆本质</strong>。讲者用两个高中场景做对照（40:17–41:46）：</p>
+<div class="tw"><table><thead><tr><th>场景</th><th>是不是霸权</th></tr></thead><tbody><tr><td>班里瘦弱的人交保护费给最强壮的人，因为<strong>校外真的有人要打他</strong></td><td><strong>不是</strong>。这是交易、是合作</td></tr><tr><td>校外根本没人要打他，最壮的人说&quot;你不给我钱我就打你&quot;</td><td><strong>是</strong>。因为我没有因被打而受损，也没有动机交钱，但不交就要挨打</td></tr></tbody></table></div>
+<p>同理，美国在海外驻军如果是&quot;有协议、保障该国安全、该国分担部分军费&quot;，那是合作；而&quot;在韩国建军事基地并不是要保护韩国自己的国防安全……韩国并没有得到任何好处，但他没有办法拒绝&quot;——那才是霸权。</p>
+<blockquote>&quot;<strong>霸权真正的本质，是一种无条件、甚至是无意识的服从。</strong>&quot;（约 41:16）</blockquote>
+<p><strong>那霸权从哪来？</strong>（42:44–46:51）还是回到高中：谁能收保护费？①特别能打的；②能向老师打小报告的。两者的共同点是——<strong>都必须能对某个人施加影响力</strong>。而国际社会里，影响力最根本的决定因素是<strong>经济实力</strong>，不是军事实力（&quot;军事实力、科技实力本质上都是经济实力的一个体现&quot;）。</p>
+<p>数据支撑：美国二战以来 GDP 占世界常年 <strong>30% 以上</strong>；2025 年按 IMF 最新数据、按实际美元计仍达 <strong>26%</strong>。</p>
+<blockquote>&quot;当它的 GDP 占世界比重达到 30% 以上的时候，就意味着世界上几乎任何经济活动多多少少都有美国的参与，那么其他国家在做决策的时候就必须要考虑到美国对这个国家经济上的影响。所以一旦美国 GDP 比重下滑，也就意味着其他国家对于这个国家的无条件、无意识的服从开始动摇，<strong>也就意味着美国的霸权开始被动摇</strong>。&quot;（45:26–46:23）</blockquote>
+<p>这就解释了&quot;为什么二十大要加&#x27;加速演进&#x27;&quot;：2018 年的判断来自<strong>八国集团占比的快速下降</strong>；而&quot;加速演进&quot;来自<strong>中国的快速崛起直接冲击了美国一国的霸权地位</strong>——&quot;所以美国必须要想尽一切办法继续维护他的霸权地位，所以整个世界上的变局就开始更加快速地演进&quot;（46:51）。</p>
+<hr>
+<h3 id="03-century-change-8">3.4 霸权税：为什么只咬大国（47:07–52:55）★</h3>
+<p>这是讲者自称&quot;我和我的合作者提出的一个概念&quot;——用来回答那个一直没被好好回答的问题：<strong>美国为什么不遏制新加坡、韩国？</strong></p>
+<p>定义：<strong>一个领先国（霸权国）基于军事、经济、文化软实力、技术等各方面优势，在全球范围内所能得到的地缘政治好处，叫霸权税。</strong></p>
+<p>既然是&quot;税&quot;，就有两部分：<strong>税率 × 税基</strong>。</p>
+<div class="tw"><table><thead><tr><th></th><th>税率由什么决定</th><th>税基由什么决定</th><th>增长会怎样</th></tr></thead><tbody><tr><td><strong>小国</strong></td><td>美与小国的实力比极悬殊，但<strong>小国的增长撼动不了这个比值</strong></td><td>该国经济体量（约为美国的千分之一量级）</td><td>只增税基、不动税率 → <strong>霸权收益单调上升</strong> → 美国<strong>乐见</strong>小国增长</td></tr><tr><td><strong>大国</strong></td><td>大国增长会直接压低税率（实力比在缩小）</td><td>同上</td><td><strong>倒 U 型</strong>：早期税基涨得快、税率降得慢 → 收益上升；过顶点后税率降得更快 → 收益快速下滑</td></tr></tbody></table></div>
+<blockquote>&quot;所以对于小国来说，它的经济增长不会使得税率发生任何变化，但这个国家经济增长直接使得它所能征收的税基在不断上涨……所以美国对于这些小国的经济增长是乐于见到的。&quot;（50:22–50:48） &quot;一旦进入到这个倒 U 型的下半部分，也就是说这个国家再继续增长会威胁到霸权国家的地缘政治利益的时候，那么霸权国家就会选择经济、科技、政治、军事等各个方面来对这个国家进行遏制。&quot;（52:25）</blockquote>
+<figure class="fig"><img src="../figs/p03-hegemony-tax.jpg" alt="图｜先认识一个词：霸权税（Hegemony Tax）" loading="lazy"><figcaption>图｜先认识一个词：霸权税（Hegemony Tax）</figcaption></figure>
+<hr>
+<h3 id="03-century-change-9">3.5 技术遏制的四个阶段（52:55–59:51）★</h3>
+<p>抑制强度不是单调上升的，因为要平衡<strong>收益</strong>与<strong>成本</strong>：</p>
+<div class="tw"><table><thead><tr><th>阶段</th><th>特征</th><th>现实对应</th></tr></thead><tbody><tr><td><strong>① 不遏制</strong></td><td>差距极大，增长只增税基不动税率</td><td>中美 2008 年以前</td></tr><tr><td><strong>② 加剧</strong></td><td>体量快速逼近，威胁到税率；<strong>追赶越快，遏制强度越高</strong></td><td>2018 年之后</td></tr><tr><td><strong>③ 衰退</strong></td><td>差距缩小 → 遏制<strong>效果</strong>下降；同时遏制<strong>成本</strong>上升</td><td>进行中</td></tr><tr><td><strong>④ 得不偿失</strong></td><td>中国体量达美国两倍（人均为其一半）时，遏制无意义</td><td>未来 20 年左右</td></tr></tbody></table></div>
+<p><strong>成本为什么上升</strong>（55:47–57:26）：高新技术企业的研发需要大量投入，要支撑研发就必须有足够大的市场带来利润。如果遏制使它们无法在中国销售——</p>
+<blockquote>&quot;中国这个全球最大的市场对于他们来说相对来说是关闭的，那他就没有办法得到足够多的利润，没有办法进行下一轮研发，很有可能会被欧洲的一些国家超越掉，甚至被自己国内的竞争对手超越掉。这是为什么我们看到美国限制英伟达显卡进口到中国以后，他宁愿投入成本去做反向的研发、绕开美国的规制——因为对于他来说，在中国市场上所能获得的经济利益是他不愿意放弃的。&quot;</blockquote>
+<p><strong>为什么是&quot;两倍&quot;</strong>（57:43–59:07）：如果中国 GDP 总量约为美国两倍（人均为其一半），中国市场就是美国本土的两倍——&quot;英国、其他欧洲国家的公司跟我们合作，可以直接得到超过美国本土两倍的市场&quot;，它们就有更多资源研发、更快赶超美国；美国企业反而被甩下。贸易层面还有一条经典结论：<strong>大国与小国贸易，小国获利更多</strong>；当中国体量为美国两倍时，美国单方面切断贸易的损失更大。</p>
+<p><strong>一个反问，把&quot;外宣失误论&quot;彻底否掉</strong>（60:46–63:07）：</p>
+<blockquote>&quot;很多人，包括我接触到一些中央部委的官员，他们有时候也会有一些想法，说 18 大以后美国突然对中国有一系列针对措施……是不是因为我们在外宣工作上没有做好、表现得过于强硬，所以引发了技术遏制？实际上不是这个样子。&quot;</blockquote>
+<p>反例是日本：</p>
+<blockquote>&quot;没有人比日本和美国这边关系更亲近。但是当日本的 GDP 总量达到美国的 <strong>66%</strong>，大概达到美国的三分之二的时候，美国毫不犹豫地对日本发动了一系列科技、贸易等各方面的制裁。日本是和美国穿一条裤子，而且他们之间没有任何意识形态上的冲突，日本基本上是为美国马首是瞻。即使在这样的地位悬殊下，<strong>当日本威胁到了美国所能征收的霸权税率的时候，美国毫不犹豫</strong>。&quot;</blockquote>
+<p>结果：日本在达到 60% 之后&quot;无条件投降&quot;，现在约为美国的五分之一。而<strong>中国是二战以来唯一一个按市场汇率达到美国 70% 以上的国家</strong>，美国也差不多在中国达到三分之二左右时开始遏制——&quot;这个逻辑和我这里的分析逻辑是完全一致的&quot;。</p>
+<hr>
+<h3 id="03-century-change-10">3.6 为什么美国可以接受双输（63:07–65:48）★</h3>
+<p>讲者设了两个场景让人选：</p>
+<div class="tw"><table><thead><tr><th>场景</th><th>美国 GDP</th><th>中国 GDP</th><th>结果</th></tr></thead><tbody><tr><td>A 共赢</td><td>+1%</td><td>+2%</td><td>两国老百姓日子都变好，但美国占世界比重<strong>下降</strong></td></tr><tr><td>B 双输</td><td>−1%</td><td>−1%</td><td>所有人日子变差，但<strong>占比不变</strong></td></tr></tbody></table></div>
+<blockquote>&quot;美国更愿意接受的会是<strong>双输</strong>的场景。因为他所要的从来都不是自己本国老百姓的日子有没有过得更好，他关注的是自己在世界市场的霸权地位有没有受到威胁——<strong>因为这个是他统治阶级获得好处的一个最核心的因素</strong>。&quot;（63:30–63:57）</blockquote>
+<p>所以：</p>
+<blockquote>&quot;这就解释了为什么美国最近一直在搞一些损人不利己的事情。搞关税一定是双输——所有美国经济学家即使现在想尽方法去证明特朗普的关税有一定好处，但那些好处是微不足道的，而对于美国老百姓的实际影响一定是双输。脱钩也一定是双输……那为什么他要做这些损人不利己的事情？因为他要保住的是美国 GDP 占世界总 GDP 的比重，保住的是他的霸权，而不是他本国老百姓的福利。&quot;（64:53–65:48）</blockquote>
+<hr>
+<h3 id="03-century-change-11">3.7 怎么办：四条，加两个反面教材（65:48–71:38）★</h3>
+<p><strong>正面四条</strong>（66:09–68:36）：</p>
+<div class="tw"><table><thead><tr><th>措施</th><th>讲者的理由</th></tr></thead><tbody><tr><td><strong>自主创新</strong></td><td>&quot;不可能把经济上、科技上的命脉交在别人手里&quot;——这就是科技自立自强</td></tr><tr><td><strong>坚持产业政策</strong></td><td>&quot;我们在过去能发展好，很大程度上就依赖于我们坚持了有为政府加有效市场的有机融合。而产业政策自然是有为政府加有效市场融合的一个主要抓手&quot;</td></tr><tr><td><strong>保持战略定力</strong></td><td>美国找的冠冕堂皇理由（比如&quot;你十四五规划提了一系列产业政策，所以我遏制你&quot;）只是理由；真实原因是霸权税。&quot;我们不能因为美国给的短期压力而自己自废武功&quot;</td></tr><tr><td><strong>更加开放</strong></td><td>美国此时搞保护主义，&quot;那么我们这个时候就要由中国去主导一种新的全球开放形态&quot;——既要自立自强，又要与全球南方、其他发达国家深度合作</td></tr></tbody></table></div>
+<p>第四条还有一层博弈论：<strong>美国是唯一从这个遏制里&quot;得到好处&quot;的国家</strong>，其他国家既没得到好处，还要付出对华遏制的成本，&quot;所以他是有动机和中国进行更深层次的合作&quot;——</p>
+<blockquote>&quot;我们要做好的就是把一切能团结的力量都团结起来……不断地缩小中美在技术、军事、经济各个领域上的差距，<strong>让美国对于中国技术遏制的成本高于它的收益，那么美国自然就会结束对中国的技术遏制</strong>。&quot;（69:23）</blockquote>
+<p><strong>两个反面教材</strong>（69:50–71:38）：</p>
+<div class="tw"><table><thead><tr><th>国家</th><th>做对了什么</th><th>栽在哪</th></tr></thead><tbody><tr><td><strong>日本</strong></td><td>—</td><td><strong>国防工业受限于美国</strong> → 美国要求放弃产业政策就放弃、要求开放市场就开放、要求货币升值就升值，&quot;无条件地接受了美国对他的这些要求，整个经济一蹶不振&quot;。教训：<strong>不能没有自主的国防产业</strong></td></tr><tr><td><strong>苏联</strong></td><td>国防完全自主</td><td>但&quot;没有注意到国防工业和整个经济之间的关联性&quot;，长期在重工业与军事工业大量投入，&quot;而这些军事工业的投入很少能够溢出到民用，所以导致整个经济被拖垮&quot;</td></tr></tbody></table></div>
+<hr>
+<h3 id="03-century-change-12">3.8 对全球南方：生存权优先于数据主权（71:38–78:47）★</h3>
+<p>讲者给非洲、加纳官员讲这套东西时，对方提了一个诉求：<strong>绝对意义上的数据主权</strong>——因为 AI 快速发展，非洲的数据被大模型公司拿去训练，他们担心主权被侵犯。</p>
+<p>讲者的回答很直接（72:58–73:25）：</p>
+<blockquote>&quot;你们追求绝对意义上数据主权是没有意义的。现在除了中美两国之外，没有任何一个国家能够实现绝对意义上的数据主权。就算我把在你当地建了一个数据基地，你用不用我的模型？你只要用我的模型，我基于我自己模型的参数就可以实现对你主权的侵犯。&quot;</blockquote>
+<p>他给了一个替代标准：</p>
+<blockquote>&quot;与其你们去追求绝对意义上的主权，不如先去考虑<strong>和哪个国家合作能够真正保障你们每个人的生存权</strong>。……美国或者说现在这些西方国家一直在提人权，但他们所提的自由、民主等等这些人权，其实都是<strong>在人的生存权得到保障以后才有的东西</strong>。如果没有生存权，那你后面所谓的自由、民主都是空话。&quot;（73:52–74:34）</blockquote>
+<p>支撑这个说法的是两组事实：</p>
+<ul><li><strong>世界银行公开数据</strong>：中国在改革开放后真正实现了 <strong>8.2 亿人</strong>生存权的保障。</li><li><strong>他自己的田野</strong>（75:04–76:54）：2008 年高中时参加扶贫见过农户；2020 年总书记宣布全面脱贫时&quot;我自己也不是特别相信&quot;，于是今年春节期间专门跑了几个贫困县——&quot;我现在可以很自信地告诉大家，中国每一个人的基本生存权都能够得到保障。而且这还不是说你必须不生病，而是说即使你有重大疾病，导致家庭从原来小康的状态进入贫困状态，国家也可以通过现在的医疗保障等形式保障你的基本生存权&quot;。</li></ul>
+<p>再叠一条纵向对比：<strong>1978 年中国人均 GDP 是撒哈拉以南非洲的三分之一</strong>——比世界上最贫困的国家还要穷三分之二；现在人均已是美国的五分之一，&quot;即将迈入高收入国家行列&quot;。</p>
+<blockquote>&quot;中国一旦迈入高收入国家的行列，它对于整个世界的意义是完全不同的：世界上现在只有大概 10 亿人生活在高收入国家，而中国有 14 亿人。一旦我们迈入，就意味着世界处于高收入国家的人口数量<strong>翻倍</strong>。&quot;（77:23–77:51）</blockquote>
+<hr>
+<h3 id="03-century-change-13">3.9 问答：悲观情绪、遏制的顶点、政党差异（82:40–95:50）</h3>
+<p><strong>① 国内仍有很多人悲观，怎么扭转？</strong>（83:07–86:46）</p>
+<p>讲者的方法很特别——<strong>站到对面去想</strong>：</p>
+<blockquote>&quot;如果说中国注定能超过美国，如果我现在是一个美国人，尤其是一个美国的决策者，那我要怎么做呢？&quot;</blockquote>
+<p>他分层推演：</p>
+<ul><li><strong>老百姓</strong>：中国超越美国，对普通美国人&quot;好像没有什么负面影响，我能够买到更便宜的商品&quot;——毛绒玩具、手机、相机都更便宜。&quot;如果说我们都可以比较合理的分工、大家都发挥比较优势的话。&quot;</li><li><strong>统治阶层</strong>：&quot;真正担心中国崛起的那帮人实际上不是美国的老百姓，而是当前的统治阶层，真正能够攫取到地缘政治利益的那帮人。&quot;</li></ul>
+<p>于是对手的手段只有两类：</p>
+<div class="tw"><table><thead><tr><th>手段</th><th>逻辑</th><th>案例</th></tr></thead><tbody><tr><td><strong>舆论战</strong></td><td>&quot;只要中国老百姓对自己的经济增长没有信心，你这个国家的经济就不可能发展好。因为当老百姓对政府政策没有信心的时候，政府出台一项政策，老百姓不会支持，企业家也不会支持，那这个政策都是空谈&quot;</td><td><strong>日本</strong>：不仅政府接受了美国的措施，<strong>日本的经济学家还开始反思自己之前用对了的政策</strong>——&quot;产业政策这个概念传到中国是从日本传过来的……但日本这个学者提出产业政策，是为了在这本书里反对产业政策&quot;。70 年代日本系统性反思产业政策，是受了新自由主义舆论的冲击；学者反对、民众接受、政府不再推行 → &quot;日本的产业就一落千丈&quot;</td></tr><tr><td><strong>明面措施</strong></td><td>经济遏制、军事遏制等</td><td>—</td></tr></tbody></table></div>
+<p>对应两条应对：<strong>见招拆招</strong>（&quot;美国你遏制我哪个方面，我就通过政府来弥补这个方面因为遏制所带来的瓶颈&quot;）+ <strong>在意识形态与舆论上坚定</strong>（&quot;我们面临的现实困难并不是我们的政策失误导致的，而是因为美国无条件的遏制所导致的&quot;）。</p>
+<p><strong>② 遏制还会不会更强？</strong>（89:47–91:44）</p>
+<blockquote>&quot;我的判断现在大概就是在<strong>顶点</strong>左右的位置。我觉得未来不会有更强的遏制，而且美国能使得着的（牌）已经用得差不多了。&quot;</blockquote>
+<p>要分产业看：差距还很大的产业，遏制效果仍好，可以维持高强度；快追上的产业，会逐步放开。而&quot;下一阶段取决于美国自己的政治&quot;——<strong>美国从来不是铁板一块</strong>：</p>
+<div class="tw"><table><thead><tr><th>执政党</th><th>代表群体</th><th>遏制偏好</th></tr></thead><tbody><tr><td>民主党</td><td>高知识群体</td><td><strong>科技</strong>遏制多、经济遏制相对少</td></tr><tr><td>共和党</td><td>农民、工人群体（特朗普自述）</td><td><strong>经济</strong>遏制多、科技相对少</td></tr></tbody></table></div>
+<p><strong>③ 从《无尽的前沿》到&quot;新黄金时代&quot;，是不是方向性变化？</strong>（92:12–93:06）</p>
+<p>背景：二战后美国主导的科技文件是《无尽的前沿》，主张<strong>用政府力量支持基础科研</strong>；现在提的 &quot;New Golden Age&quot;（新黄金时代）则主张<strong>不再重点支持基础科研，而更关注科技与产业之间的转化</strong>。</p>
+<p>讲者的判断是&quot;<strong>未必</strong>&quot;是方向性变化：</p>
+<blockquote>&quot;为什么共和党要搞这个事情？我自己的判断是因为高校的这帮人是对于民主党支持的最主要的力量，就是做基础科研的这帮人，而且这帮人是坚定的蓝色阵营，他们不会滑到共和党里。那我把这帮人的经费给砍了……那民主党在下一阶段执政基础就会受到影响。所以他未必是说提出一个东西一定是针对中国，他还考虑到自己国内的政治利益群体之间的（博弈）。&quot;（92:40–93:06）</blockquote>
+<p><strong>④ 企业与政府的分歧为什么越来越大</strong>（93:37–95:12）</p>
+<p>主持人观察到：他熟悉的德国、法国、美国企业，&quot;在一些问题上跟政府的分歧现在是越来越大&quot;。讲者确认了这个感觉并给出机制：</p>
+<blockquote>&quot;技术遏制一定是有成本的，这个成本绝不可能由政府来承担……政府本身又不赚取利润，这个成本一定是由老百姓和企业来承担的。老百姓没有办法形成群体发声，那企业就会形成群体去发声。这是为什么特朗普包括芯片法案、包括对于中国的限售，都会在国内引发比较大的讨论。&quot;</blockquote>
+<p>而中国体量越大，这个成本就越不可承受：</p>
+<blockquote>&quot;中国占世界人口的五分之一，如果我们进入高收入国家，经济体量占世界也差不多是五分之一。对于一个企业来说，你要放弃你五分之一的潜在市场是什么概念？……放弃五分之一等于它整个研发的利润也就收不回来。真的是自杀。&quot;（94:52–95:12）</blockquote>
+<hr>
+<h2 id="03-century-change-14">四、关键数据与术语订正</h2>
+<div class="tw"><table><thead><tr><th>讲者口语</th><th>应为／说明</th></tr></thead><tbody><tr><td>新手条约</td><td><strong>《辛丑条约》</strong>（1901 年签，赔款 4.5 亿两白银）</td></tr><tr><td>八国联军&quot;清华&quot;</td><td><strong>侵华</strong></td></tr><tr><td>奥匈利帝国</td><td><strong>奥匈帝国</strong></td></tr><tr><td>道优型曲线</td><td><strong>倒 U 型曲线</strong></td></tr><tr><td>N 国 / S 国</td><td>讲者论文中的<strong>领先国／追赶国</strong>代号</td></tr><tr><td>林老师</td><td><strong>林毅夫</strong>（&quot;GDP 达美国两倍时放弃遏制&quot;这一观点的来源）</td></tr><tr><td>新制生产力 / 新质生产力</td><td><strong>新质生产力</strong></td></tr><tr><td>撒哈拉以南非洲</td><td>讲者引用的对照基准（1978 年中国人均 GDP 约为其 1/3）</td></tr></tbody></table></div>
+<p><strong>本讲引入的核心工具——霸权税</strong>：</p>
+<blockquote>霸权收益 = <strong>税率（由实力比决定）× 税基（由对方经济体量决定）</strong> - 小国：增长只动税基 → 收益单调上升 → 不遏制 - 大国：增长会压低税率 → 收益倒 U 型 → 越过顶点即遏制</blockquote>
+<p>其他关键数字，一页记住：</p>
+<div class="tw"><table><thead><tr><th>时点</th><th>八国（G8）占世界 GDP</th><th>中国占世界 GDP（PPP）</th></tr></thead><tbody><tr><td>1900</td><td>约 50%（汇率口径 60–70%）</td><td>—</td></tr><tr><td>2000</td><td>约 47%（汇率口径约 70%）</td><td><span class="nw">7%</span></td></tr><tr><td>2018</td><td><strong>34%</strong></td><td><strong>18%</strong></td></tr><tr><td>2025</td><td>G7 约 26%</td><td>—</td></tr><tr><td>美国自身</td><td>二战后常年 30%+，2025 年 26%</td><td>—</td></tr></tbody></table></div>
+<hr>
+<h2 id="03-century-change-15">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>遏制的顶点</td><td><strong>已经在顶点附近</strong>；&quot;能使得着的牌已经用得差不多了&quot;（90:39–91:14）</td></tr><tr><td>遏制何时结束</td><td>中国 GDP 达美国两倍（人均为其一半）时。按每年领先 3–4 个百分点，约 20 年，甚至不到 20 年（87:47–88:16）</td></tr><tr><td>时间表锚点</td><td>2035 年人均目标；<strong>2049 年一定实现</strong></td></tr><tr><td>中国成为中心后</td><td>不仅经济中心，也会成为政治与文化中心（89:23–89:47）</td></tr><tr><td>美国的政策转向</td><td>《无尽的前沿》→ 新黄金时代，<strong>未必</strong>是方向性变化，更多是国内党派博弈</td></tr><tr><td>双输</td><td>美国<strong>主动选择</strong>双输，因为它保的是占比不是福利</td></tr><tr><td>舆论战</td><td>会成为美西方&quot;成本低的首要选择&quot;，必须警惕</td></tr><tr><td>对南方国家</td><td>别追求绝对数据主权，先选能保障生存权的合作方</td></tr></tbody></table></div>
+<blockquote>注：本讲末尾主持人还补了一段现场观察——日本汇率已走到 163、164，&quot;也快撑不住了&quot;；以及他原本判断&quot;掰一下&quot;要到 2027 年前后，结果提前到 2026 年年中。这些属于主持人的时事判断，不属于讲者的论证，故不列入上表。</blockquote>
+<hr>
+<h2 id="03-century-change-16">六、未展开与留白</h2>
+<ol><li><strong>&quot;霸权税&quot;的模型细节没有讲</strong>。税率如何随实力比变化、倒 U 型的顶点如何确定、参数怎么估，全部跳过——只给了形状和直觉。</li><li><strong>&quot;两倍体量&quot;这个临界值是模型结论还是经验判断</strong>，没有说明推导。它依赖&quot;市场规模两倍 → 研发收益反转&quot;这个假设，但这也可能被技术封锁、盟友协同等因素推翻。</li><li><strong>G7 占比&quot;约 26%&quot;是讲者自己估的</strong>（&quot;我没有仔细去看数据，但是我猜&quot;），不是精确口径。</li><li><strong>&quot;顶点附近&quot;是判断不是测量</strong>。他没有给出可观测指标（比如某类许可证发放数、实体清单增速）来定位。</li><li><strong>舆论战部分只有诊断没有处方</strong>。他说要&quot;坚定&quot;，但没说怎么坚定、由谁来做。</li><li><strong>对南方国家的建议带有明显的立场预设</strong>。这一段是讲者自述&quot;站在中国立场上讲&quot;的，笔记如实记录，但读者应知道它是政策倡导而非中立分析。</li><li><strong>日本&quot;产业政策概念源自日本、提出者为反对产业政策&quot;这一段只讲了一半</strong>。书名、作者、年份都没有交代——这是他后续要单独讲的一讲（讲者在 97:02 预告了&quot;产业政策史&quot;专题）。</li></ol>
+<hr>
+<h2 id="03-century-change-17">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 01《从十五计划到十五规划》</strong>：那一讲给的是&quot;规划怎么写&quot;的文本史，这一讲给的是&quot;为什么必须自己写&quot;的外部约束。<strong>同一个&quot;有为政府&quot;，一个向内看，一个向外看。</strong></li><li><strong>↔ 02《国有经济的功能与定位》</strong>（尤其重要）：第 02 讲的&quot;霸权税&quot;其实已经预演——52:26 那段&quot;美国和我们之间的地缘政治博弈，使得我们被迫要在并不擅长的领域进行研发&quot;。本讲把它做成了一个正式模型。而第 02 讲的&quot;次优制度安排（second best）&quot;，在这里变成了&quot;不能照搬教科书&quot;的同一个方法论。</li><li><strong>↔ 04/05《有为＋有效市场》</strong>：本讲&quot;坚持产业政策&quot;那一条，正是那两讲的核心论点。讲者在 97:02 已经预告了产业政策史的讲法——&quot;产业政策被哪些国家在什么情况下提出、使用效果如何、为什么后来被所有经济学家认为是一件坏事情、又为什么近几年变成好事情&quot;。</li><li><strong>↔ 06《中国崩溃论的账本》</strong>：本讲第三节（霸权的表象与本质）与第六讲是同一套打法的两个战场——<strong>都是把对方的叙事拆回它的前提</strong>。</li><li><strong>↔ 历史专题（轩逸）</strong>：轩逸从国际关系与历史讲同一组事件（美国战略重心东移、贸易战、小院高墙），张子彤从经济占比讲。<strong>两册并读，能看到同一段历史的两种语法。</strong></li><li><strong>↔ 宏观与市场册（陈鹏）</strong>：陈鹏在 03 讲里说&quot;美国想保美股就保不住美元，核心是可支配资源不够&quot;；张子彤在这里给出了这个&quot;不够&quot;的结构性原因——<strong>税率在下滑，而维持霸权的成本在上升</strong>。</li></ul>
+<hr>
+<h2 id="03-century-change-18">八、一句话记住这一讲</h2>
+<blockquote><strong>所谓&quot;百年未有之大变局&quot;，就是一百年里只降了 3 个百分点的那个数字，在 18 年里降了 13 个点；而美国对中国的遏制不是意识形态问题，是一笔正在亏本的生意——它要保的不是自己国民的福利，是自己占世界的那一份比重。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

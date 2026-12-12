@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 · 有为＋有效市场（一）：思想溯源与案例实践 · Policy &amp; Theory Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>04 有为＋有效市场（上）</span>
+  <span class="nav"><a href="03-century-change.html">← 上一讲</a><a href="05-effective-market-2.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="04-effective-market-1-1">04 · 有为＋有效市场（一）：思想溯源与案例实践</h1>
+<blockquote>日期：2026-09-01　|　时长：约 145 分钟（正课约 116 分钟，其余为主持人对谈）　|　讲者：张子彤（北大新结构经济学博士后） 系列位置：这是&quot;有为政府＋有效市场&quot;两讲中的<strong>第一讲</strong>。讲者原本准备讲股市，中途放弃，改讲自己给博士生上过的一节课——<strong>政府与市场关系的思想史</strong>。他在 115:45 明确说「还有好多内容没讲，下次再讲」，把&quot;学界批评与回应&quot;和&quot;调研案例&quot;留给了 10 月 20 日的第二讲。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#04-effective-market-1-2">一、讲座定位：一次临时的换题，一次方法论的总复习</a></li><li><a href="#04-effective-market-1-3">二、核心命题</a></li><li><a href="#04-effective-market-1-4">三、论证主线（带时间戳）</a></li><li><a href="#04-effective-market-1-17">四、关键概念与术语订正</a></li><li><a href="#04-effective-market-1-18">五、讲者的判断与预测</a></li><li><a href="#04-effective-market-1-19">六、未展开与留白</a></li><li><a href="#04-effective-market-1-20">七、与其他讲次的接点</a></li><li><a href="#04-effective-market-1-21">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="04-effective-market-1-2">一、讲座定位：一次临时的换题，一次方法论的总复习</h2>
+<p>这一讲的开头非常不像一堂课，像一段坦白。讲者先回顾前三讲：</p>
+<blockquote>「第一节课讲实事求是；第二节课还是继续强调实事求是这个原则，只不过是把它应用到了国有企业这个特定的问题上；第三节课……并不是直接回答了大家这个问题，我是结合我自己的分析方式，带着大家去看为什么中国作为一个大国，它天然的会更容易受到遏制。」（02:00–03:10）</blockquote>
+<p>然后他把整套课的目标说得很直白：</p>
+<blockquote>「我一直以来的一个观点就是，好的老师就应该做到『教会徒弟饿死师傅』。那么我最想给大家传递的东西就是<strong>实事求是</strong>，就是<strong>经济基础决定上层建筑</strong>这样一个世界观。只要你们学会了这个……那么其实所有的问题都迎刃而解。」（03:36–04:26）</blockquote>
+<p><strong>为什么换题</strong>（05:22–09:16）：</p>
+<ol><li>学理化的东西（理论模型、实证检验、数据）大家不感兴趣，他也不可能在课上讲。</li><li>他观察主持人（&quot;四总&quot;）的直播间，发现大家讨论股票多，于是想&quot;结合股票讲一讲&quot;。</li><li>但他自己&quot;学术研究主要偏宏观政策方向，很少关注金融议题&quot;，且<strong>本科时隔壁宿舍同学给了他一个深刻教训</strong>：2015 年股灾前，那位同学在宿舍炒股赚了很多钱，导师看有利可图借给他 10 万继续炒；股灾后血本无归，从此不出宿舍，靠打游戏掉道具卖钱还债。</li><li>于是他自己去支付宝开了户、买了股票：<strong>头一周多赚了本金 10%</strong>，一度以为&quot;靠我的知识能够在中国股市上赚到钱&quot;。</li><li><strong>七夕那天</strong>，&quot;不仅把之前赚的 10% 亏进去了，还倒贴了大概 15%&quot;——&quot;我整个支付宝的屏幕都是绿色的，导致我七夕那天也不是特别的快乐&quot;。</li><li>然后他给出了一个很硬的自我判决：</li></ol>
+<blockquote>「我一直相信，一个知识如果它是真正的知识，它应该是能做到<strong>知行一体</strong>的。如果我这个知识是对的，那么我利用我这个知识应该能够在股市上赚到钱。那既然现在我没有在股市上赚到钱，那就说明我现在关于股市的知识<strong>还不是真正的知识</strong>。」（08:28–08:56）</blockquote>
+<p>因此本讲改成他给博士生上过的一节课：<strong>有为政府与有效市场的思想史</strong>。理由是两条方法论：</p>
+<blockquote>「我一直以来想象理解一种思想最好的方式是理解这个思想<strong>所处的时代背景</strong>；同样，学习一种方法最好的方式其实是学习这个方法背后提出来的那套<strong>逻辑</strong>。当你掌握了这套逻辑的时候，你根本就不需要去背这套方法，你天然就会应用这套方法。」（09:42–10:00）</blockquote>
+<p>他还顺带交代了自己的学习习惯：从初中起就不背公式，&quot;所有的公式我都知道怎么推导&quot;，考试时临时推导——&quot;为什么我数学比较好、语文相对差一点，就是这个原因&quot;。</p>
+<p><strong>为什么这件事值得讲</strong>：因为&quot;有为政府＋有效市场已经是<strong>十五五规划的六个原则之一</strong>&quot;，理解它，才能规划自己的人生、企业和家庭（10:25–11:01）。</p>
+<hr>
+<h2 id="04-effective-market-1-3">二、核心命题</h2>
+<ol><li><strong>政府与市场的关系不是一条直线，而是一条来回摆动的曲线</strong>。2500 年来主流思想经历了四次大摆动：重商主义（偏政府）→ 自由放任（1776–1929）→ 凯恩斯主义（1936–1970s）→ 新自由主义（1980s–2008）→ 2008 年之后的产业政策回暖。</li><li><strong>经济学一出生，研究的是政府怎么管经济，不是市场怎么配置资源</strong>。色诺芬的《经济论》讲的是家政管理；1615 年蒙克莱田把&quot;城邦&quot;塞进书名，&quot;政治经济学&quot;才诞生。<strong>&quot;先讲政府，后讲市场&quot;</strong>——这与今天多数人对经济学的直观认知正好相反。</li><li><strong>不是思想创造了时代，是时代选择了思想</strong>。每一次摆动的背后都是&quot;当时最迫切的问题&quot;换了——大航海需要集中资源造舰队，所以重商主义；工业革命需要世界市场，所以自由放任；大萧条市场失灵，所以凯恩斯；滞胀让凯恩斯失灵，所以新自由主义；中美博弈，所以产业政策回潮。</li><li><strong>思想家的原意往往比后世的标签中庸</strong>。凯恩斯自己在书里多次强调&quot;最终还是要用市场手段&quot;；卢卡斯也写过政府应该如何发挥作用。他们被贴上&quot;偏政府&quot;或&quot;偏市场&quot;的标签，是因为<strong>只有回应了时代最迫切问题的那一面被记住了</strong>。</li><li><strong>&quot;无为而治&quot;被西方误读了，而且误读得很彻底</strong>。laissez-faire 源自 1681 年法国商人对财政大臣的回话&quot;让我们做、让我们通行&quot;，经重农学派（魁奈，号称&quot;欧洲的孔子&quot;）提炼成口号；而老子说的&quot;无为&quot;根本不是什么都不干——<strong>&quot;因资而立功，推自然之势&quot;</strong>，与今天的&quot;有为政府&quot;完全一致。</li><li><strong>有效市场不可替代，因为它处理的是&quot;隐性的知识&quot;</strong>。哈耶克的核心不是&quot;市场高效&quot;，而是&quot;中央计划者拿不到、也算不动几亿人脑袋里实时变化的偏好&quot;。价格是唯一能把隐性知识汇出来的装置。</li><li><strong>有效市场的关键在&quot;有效&quot;二字</strong>。价格必须真实反映资源的相对稀缺性；一旦有垄断、补贴、管制，价格信号就错配——&quot;价格提高并不代表这个产业真的稀缺，很可能是管制造成的&quot;。</li><li><strong>有为政府不可替代，因为结构转型必然遇到市场解决不了的瓶颈</strong>。基础设施（电）、先行者的正外部性补偿，这两件事市场自己做不到。反面则是两种失败：<strong>政府不作为</strong>（企业家精神发挥不出来）与<strong>政府乱作为</strong>（强行扶持不符合比较优势的产业）。</li><li><strong>中国发展本质上就是&quot;有为政府＋有效市场&quot;不断结合、不断磨合的过程</strong>。而这个过程的思想根子在两千年前——&quot;因高为山，因下为池&quot;。</li><li><strong>话语权是硬约束</strong>。产业政策在西方学界从&quot;秒拒&quot;到&quot;每期两三篇夸&quot;，说明&quot;经济学基本原理&quot;是可以被重新定义的；所以&quot;自主理论创新&quot;不是学术趣味，是<strong>出题权</strong>。</li></ol>
+<hr>
+<h2 id="04-effective-market-1-4">三、论证主线（带时间戳）</h2>
+<h3 id="04-effective-market-1-5">3.1 第一摆：重商主义，与现代直觉相反的开端（14:00–25:13）</h3>
+<p>讲者先给出全局图（14:00–16:54）：一条中线代表&quot;中立&quot;，线上方是&quot;政府应起主要推动作用&quot;，线下方是&quot;市场&quot;。</p>
+<div class="tw"><table><thead><tr><th>阶段</th><th>时间</th><th>主流取向</th></tr></thead><tbody><tr><td>重商主义</td><td>大航海时代</td><td>偏政府</td></tr><tr><td>自由放任</td><td>1776《国富论》—1929 大萧条</td><td>偏市场</td></tr><tr><td>凯恩斯主义 / 旧结构主义</td><td>1936《通论》—1970s 滞胀</td><td>偏政府</td></tr><tr><td>新自由主义 / 华盛顿共识</td><td>1980s—2008</td><td>偏市场（政府只是&quot;守夜人&quot;）</td></tr><tr><td>产业政策回潮</td><td>2008 至今</td><td>重新偏政府</td></tr></tbody></table></div>
+<p>他强调这张图的读法：</p>
+<blockquote>「它始终是在政府和市场之间<strong>摇摆不定</strong>的，某一个时期主流的经济思想更偏向政府的作用，而在另外一些时期更偏向市场应该发挥作用。它并不是同向的运动。」（16:31–16:54）</blockquote>
+<p><strong>回到源头</strong>（17:20–19:33）：</p>
+<ul><li>色诺芬《经济论》最早造出&quot;经济&quot;这个词：<strong>oikos（家庭）＋ nomos（法则）</strong>，所以经济学最初研究的是<strong>家政管理</strong>——&quot;一个家庭应该怎么样去过日子，应该怎么样量入为出，以及怎么样经营生计&quot;。</li><li>柏拉图《理想国》论证&quot;应该如何管理国家，以使得人们可以生活得更加美好&quot;；亚里士多德《政治学》提出&quot;人是不可能自给自足的，必须要依靠城邦的分工而活&quot;，且&quot;城邦实际上也是在人们不断的分工中自然演化而形成的一种组织机构&quot;。</li><li>1615 年，蒙克莱田《献给国王和王后的政治经济学》，第一次把&quot;城邦&quot;（Polis）塞进&quot;经济&quot;前面，<strong>政治经济学诞生</strong>。</li></ul>
+<blockquote>「从这些历史里面我们可以看到，经济学一出生其实想研究的问题<strong>并不是市场</strong>，甚至经济学一出生的时候，<strong>市场这个概念还并不存在</strong>。最开始想要去研究的问题就是政府应该怎么去管理经济。」（19:33–20:00）</blockquote>
+<p><strong>重商主义的错误与它的时代合理性</strong>（20:57–24:44）：</p>
+<p>错在哪里：把金银的数量当作财富本身、且是唯一形态。由此推出两条政策：国内交易不增加本国金银总量（&quot;仅仅只是在内部流通而已&quot;），所以要<strong>单向贸易</strong>——限制进口、鼓励出口。而&quot;金银总量的增加在一个国家生产能力没有发生变化的时候，只会导致<strong>通货膨胀</strong>&quot;。</p>
+<p>但它<strong>契合当时的环境</strong>：</p>
+<blockquote>「那个时候是大航海时代，欧洲的国家都在海上扩军，西班牙、葡萄牙、英国、荷兰，基本上就是开着舰队满世界地去抢。那个时候国家强盛的逻辑也很简单：我的舰队战斗实力越强、航海能力越强，我能够抢夺的地区就越多。」（23:45–24:14）</blockquote>
+<p>而&quot;一个企业家是不可能自己组织一支舰队出海&quot;的——<strong>所以那个年代天然需要政府集中资源</strong>。这是理解&quot;为什么第一摆偏向政府&quot;的关键：不是观念先进，是<strong>生产与掠夺的技术条件</strong>决定的。</p>
+<figure class="fig"><img src="../figs/p04-mercantilism.jpg" alt="图｜第一摆·重商主义：金银就是财富" loading="lazy"><figcaption>图｜第一摆·重商主义：金银就是财富</figcaption></figure>
+<h3 id="04-effective-market-1-6">3.2 三个&quot;古代产业政策&quot;案例（25:13–32:26）★</h3>
+<p>讲者说，他本来准备了好几个例子，最后讲了三个，&quot;他和我们今天所说的这种有为政府的思想有一定的相似性&quot;。这一段是全讲最扎实的部分。</p>
+<p><strong>案例一：亨利七世的羊毛（25:41–30:51）</strong></p>
+<p>亨利七世小时候在法国长大，发现一件事：英国是欧洲的羊毛出口大国，法国不产羊毛，但<strong>法国进口英国羊毛、在本国加工成毛纺织品、再出口给英国</strong>——&quot;通过出口工业加工品可以比直接出口原材料赚取更多利润&quot;。</p>
+<p>他执政后做了四件事，构成一套完整的产业政策：</p>
+<ol><li><strong>选址</strong>——在英国国内选择合适进行羊毛加工生产的地址；</li><li><strong>引人与引技术</strong>——从法国引入熟练工人，&quot;让这些人带来先进的羊毛纺织技术&quot;；</li><li><strong>拆掉既得利益</strong>——英国羊毛出口商更愿意把羊毛卖给法国（技术更成熟、出价更高），&quot;本国的羊毛纺织业始终都发展不起来&quot;；</li><li><strong>设关税壁垒</strong>——提高羊毛出口税，&quot;到什么程度呢？就几乎是禁止了英国向法国出口羊毛&quot;，于是羊毛被迫内销、国内收购价快速下降。</li></ol>
+<blockquote>「这个就是历史上<strong>最早的进口替代战略</strong>。」（28:04）</blockquote>
+<p><strong>为什么英国成功、拉美失败</strong>（29:37–30:51）——这是全讲的第一次&quot;比较优势&quot;落点：</p>
+<blockquote>「拉美国家也使用进口替代战略，但是都失败了，不仅经济没有发展好，而且这个国家还陷入了很深的债务陷阱。那为什么英国也是一个进口替代战略，但是英国却能取得成功？<strong>这个进口替代战略必须要遵循本国的比较优势</strong>。英国之所以能成功，是因为当时英国的收入水平和法国没有差距特别多，所以适合法国发展的产业大概率也是适合英国发展的产业。还有另外一个方面，英国本身也盛产羊毛。」（30:00–30:24）</blockquote>
+<p>他还给了一个方法论建议：<strong>去读亚当·斯密之前的经济思想史著作</strong>——&quot;因为他们当时所处的经济环境足够的简单，几乎就是农业生产和最粗浅的手工业，所以他们的分析读起来更容易……而这些分析经济问题背后的<strong>思想方法从来没有发生变化</strong>&quot;（28:19–29:07）。</p>
+<p><strong>案例二：伊丽莎白一世与荷兰争霸（31:26–31:55）</strong></p>
+<p>手段从关税升级为<strong>立法</strong>：《航海法案》扶植本国造船业；《谷物法》&quot;整部法律就强调了一个点，就是不允许从国外进口谷物&quot;，以保证本国粮食卖得出去。目的明确——&quot;为了打赢荷兰&quot;。</p>
+<p><strong>案例三：美国 1791 年《制造业报告》——最早的产业政策（32:26–39:46）★</strong></p>
+<p>讲者在课上让学生猜&quot;最早的产业政策是哪个国家提出的&quot;，答案集中在日本、韩国、新加坡，也有人猜德国：</p>
+<blockquote>「最早使用产业政策的国家是<strong>美国</strong>，这是学界公认的最早的产业政策。」（32:56）</blockquote>
+<p>文本是<strong>汉密尔顿 1791 年的《制造业报告》</strong>：列出美国未来必须着重发展的<strong>七大制造业</strong>，并说明为了扶植它们，政府应采取哪些政治与经济手段。</p>
+<p><strong>背景是地缘政治竞争</strong>：当时英国是霸权国、美国是追赶国，&quot;英国担心美国的崛起，在重点领域里面通过立法来对美国进行了一系列的<strong>技术遏制</strong>&quot;——禁止熟练纺织工匠和技术图纸出境，&quot;但凡是有携带图纸出境的，在英国抓到了以后就要去坐牢&quot;（1780 年代）。</p>
+<p><strong>美国的反遏制</strong>（35:07–36:03）：</p>
+<ul><li><strong>专利法</strong>：只要能带一项技术来美国，就用专利保护你对该技术的垄断；</li><li><strong>鼓励外来移民法</strong>：带着技术来，&quot;给你地、给你资本，你所发展产业所需要的一切我都给你&quot;。</li></ul>
+<p>结果是：&quot;很多美国电影里西海岸的工厂主，之前在英国的时候就是最普通的技术工人……但他带来了某一项很小的技术到了美国以后，摇身一变就变成了工厂主。&quot;</p>
+<p>最著名的例子是<strong>斯莱特（Samuel Slater）</strong>：他把<strong>整座纺织厂的图纸全背在脑子里</strong>，伪装成农夫上了去美国的船（讲者说&quot;也可以说是偷渡&quot;），1790 年在美建成第一家<strong>水力</strong>纺织厂，被美国人尊称为&quot;美国工业革命之父&quot;，英国人骂他是叛徒。</p>
+<p><strong>讲者把这个案例直接对接到上一讲</strong>（36:57–38:15）：</p>
+<blockquote>「1780 年到现在 240 多年的时间……我讲这个故事，你们会不会觉得和我上一课讲的中美之间的冲突非常地一致？<strong>只不过是角色发生了变化</strong>。当时是英国作为领先国家、美国作为追赶国家，现在是美国作为领先国家、中国作为追赶国家。当时是英国封锁美国在纺织等领域的技术，现在是美国封锁中国在芯片等方面的技术。」（36:57–37:23）</blockquote>
+<p>结论：&quot;这些我们现在所采取的一系列政策，包括我们发展所面临的一系列外部环境，本质上都是由<strong>经济技术</strong>所决定的……制度上的安排、技术的遏制和反遏制政策，是<strong>必然会随之而来</strong>的。&quot;（37:46–38:15）</p>
+<p>以及一句可直接拿去辩论的话：</p>
+<blockquote>「美国现在批评我们实施产业政策，但实际上在 1791 年的时候美国就已经在全球范围内<strong>最早</strong>开始实施产业政策，而且他们当时对于产业政策的实施程度相比较于我们来说<strong>有过之而无不及</strong>。我们从来没听说过一个美国人带着技术来到中国以后能够成为一个工厂主、资本家、垄断者……我们还是已经很文明了。」（38:44–39:14）</blockquote>
+<h3 id="04-effective-market-1-7">3.3 第二摆：自由放任是怎么赢的（40:00–44:27）</h3>
+<p>动因不是理念，是<strong>生产方式变了</strong>：</p>
+<blockquote>「英国发生了工业革命以后，它就变成了名副其实的<strong>世界工厂</strong>。那么经济发展的逻辑就发生了变化……我所能获得的市场范围越大，我所能积累的资源就越多，我自然生产规模就可以进一步扩大。」（40:00–40:28）</blockquote>
+<p>如果各国都继续贸易保护、不断提高关税壁垒，&quot;我造出的这个产品就没有办法卖向世界市场&quot;。于是思想从&quot;政府强管制&quot;转向&quot;政府自由放任&quot;——1776 年《国富论》，&quot;看不见的手&quot;：每个人追求自利，可以自发协调价格、实现供求平衡，无需政府刻意安排。</p>
+<p><strong>理论到实践隔了几十年</strong>：1846 年废除《谷物法》。逻辑很清楚——工业比农业更赚钱，工业需要农业人口流入城市，耕地就没人耕种，但大家还要吃饭，只能进口谷物。于是&quot;自然而然地实现了国家和国家之间的分工：由领先的国家来生产工业品，由落后的国家来生产农业等等附加值比较低的产品&quot;（43:06）。1849 年又废除《航海法案》，英国转向绝对自由贸易。</p>
+<p>政府的角色被压缩为<strong>守夜人</strong>：&quot;有人盗窃的时候你抓抓贼，有人抢劫的时候你去进行阻止，仅此而已。&quot;（44:27）</p>
+<figure class="fig"><img src="../figs/p04-laissez.jpg" alt="图｜第二摆·自由放任：看不见的手" loading="lazy"><figcaption>图｜第二摆·自由放任：看不见的手</figcaption></figure>
+<h3 id="04-effective-market-1-8">3.4 laissez-faire 的词源，与老子被误读的&quot;无为&quot;（44:57–53:34）★</h3>
+<p>这是本讲最见功力的一段，也是讲者自述&quot;给学生上课才去把这个词的来龙去脉讲清楚&quot;的部分。</p>
+<p><strong>词源考据</strong>：讲者读博时第一次见到 laissez-faire，就觉得奇怪——&quot;怎么着你都没办法把它直译成放任自由&quot;。他问授课老师，老师说也不知道，&quot;但所有经济学界约定俗成这个词就是代表自由放任&quot;。直到他自己上课，才去查清楚：</p>
+<blockquote>1681 年，法国财政大臣问商界：&quot;政府到底能够给你们这些商人做什么？&quot;商人用法语回答——<strong>&quot;Let us do. Let us pass.&quot;（让我们做，让我们通行）</strong>。（46:20）</blockquote>
+<p>这个口号后来被<strong>重农学派</strong>拿去作为标志性概念，&quot;就是说让人们做、让人们通行&quot;，主张国家发展应尊重市场秩序。传入英国后，长成亚当·斯密与大卫·李嘉图的自由贸易思想（47:17）。</p>
+<p><strong>然后是最关键的一转</strong>：维基百科上还有一种说法（&quot;也有很多人相信&quot;）——重农学派的关键人物<strong>魁奈</strong>痴迷中国思想，在欧洲被称作&quot;<strong>欧洲的孔子</strong>&quot;，他提出 laissez-faire 实际上是借鉴了老子《道德经》里的&quot;<strong>无为</strong>&quot;（47:32–47:55）。</p>
+<p>讲者随即反问：</p>
+<blockquote>「但他真的理解老子当时所提的这个『无为』到底是什么意思了吗？老子当时提出这个『无为而治』，真的是让政府什么都不管吗？」（48:19）</blockquote>
+<p><strong>他的解答</strong>（49:17–52:34）：用老子的学生文子在《文子》中的转述。</p>
+<p>第一步，先排除误解——所谓无为，&quot;非谓其引之不来，推之不去，迫而不应，感而不动&quot;：</p>
+<blockquote>「就是说无论当前环境发生了什么样的变化，我都不为所动。但是老子说<strong>这个不是</strong>他所说的无为的概念。这个放在我们现在的话说，这个就叫<strong>躺平</strong>。」（49:46）</blockquote>
+<p>第二步，给出正解——&quot;不为其私志入公道，嗜欲不挂政书，<strong>循理而举事，因资而立功，推自然之势</strong>&quot;：</p>
+<blockquote>「老子所说的这个无为，他从来都不是说当政者应该什么事情都不做，他只是说当政者<strong>不应该把个人的偏好塞进公共决策里面去</strong>，而应该遵照事理来办事，依据现在的这个条件来成事。」（50:24–50:53）</blockquote>
+<p>第三步，举老子自己的例子：<strong>&quot;水用舟，沙用鸩，泥用輴，山用樏&quot;</strong>——四种交通工具，遇到不同地形用不同的；<strong>&quot;夏渎，冬陂&quot;</strong>——夏天修渠泄洪、冬天修塘蓄水；<strong>&quot;因高为山，因下为池&quot;</strong>。</p>
+<blockquote>「以上这些种种……<strong>都不是</strong>老子所说的无为里面的东西，也就是说，你做到了这三条，<strong>依然是老子所说的无为而治</strong>。」（52:11）</blockquote>
+<p>结论：</p>
+<blockquote>「他和我们当前所说的<strong>有为政府是完全一致的</strong>，而不是西方他们所学的、他们认为 laissez-faire 这种无为而治，而是说要<strong>没有私心、不瞎折腾、顺应规律、因势利导</strong>。」（52:34）</blockquote>
+<p><strong>为什么老子要那么强调&quot;无为&quot;</strong>——讲者给了一个历史语境解释：&quot;<strong>矫枉必须过正</strong>&quot;。&quot;老子所处的那个时代君主的权力太过于强了，那么这个时候老子必须要更强地去强调无为这个方面，才能够阻止这些君主把自己的个人意志带入到国家治理当中。&quot;（53:03）</p>
+<blockquote>注：这一段是讲者最具原创性、也最容易引起争议的部分。他不是在文本考据上做断言，而是&quot;抛开时代背景、只理解背后的哲学原理&quot;的一种读法。笔记如实记录，读者可自行判断。</blockquote>
+<h3 id="04-effective-market-1-9">3.5 第三摆与&quot;世纪之辩&quot;：哈耶克 vs 兰格（53:34–60:29）</h3>
+<p>1929 年大萧条，&quot;市场失灵了，银行成堆地倒闭，靠市场的力量也没有把经济救回来&quot;。凯恩斯 1936 年《通论》：市场有自身无法弥补的缺陷——<strong>有效需求不足</strong>，此时市场无法自动回到充分就业，必须由政府主动扩大公共开支、建造工程，创造就业与需求。</p>
+<p>讲者补了一个细节：凯恩斯 <strong>1926 年</strong>就写出了《自由放任的终结》，但思想直到 1936 年《通论》才被重视——&quot;就是因为 29 年大萧条的冲击足够的大&quot;（54:29）。</p>
+<p><strong>世纪之辩</strong>：计划经济还是市场经济。哈耶克的武器是<strong>隐性知识</strong>：</p>
+<div class="tw"><table><thead><tr><th>类型</th><th>定义</th><th>例子</th></tr></thead><tbody><tr><td>显性知识</td><td>能写进课本、可被学习的</td><td>&quot;电脑怎么造&quot;</td></tr><tr><td>隐性知识</td><td>在每个人脑袋里，很难表达清楚；表达清楚了也未必有人愿意学</td><td>&quot;我喜欢吃苹果还是香蕉&quot;</td></tr></tbody></table></div>
+<blockquote>「而且很多时候我自己也判断不清楚我到底喜欢吃苹果还是香蕉。可能有些时候我喜欢吃苹果，有些时候我喜欢吃香蕉。」（55:52）</blockquote>
+<p>哈耶克的论证：中央计划者拿不到每个人<strong>实时</strong>的隐性知识；即使拿到，&quot;也没有足够多的能力去处理每个人的知识&quot;——几亿个体、时时刻刻在变、还在相互交流中变。而市场通过价格天然做到：愿意用更多香蕉换你的苹果，就把&quot;我此刻对苹果的偏爱高于香蕉&quot;这个隐性知识<strong>汇进了价格</strong>（57:11）。</p>
+<p>兰格的反驳：计划可以<strong>模拟市场</strong>——建一台超级计算机，把每个人的大致偏好输进去，模拟出&quot;今天苹果一块五、香蕉两块二&quot;，再把这个模拟结果放回实际生产（57:39–58:14）。</p>
+<p><strong>然后是最反直觉的一句</strong>：</p>
+<blockquote>「从现在的观点来看，我们肯定都会觉得是哈耶克赢了……今天在线的 1532 人，我相信有 1500 人都知道哈耶克是谁，但是大概知道兰格是谁的可能都不到 32 个人。……但是其实在当时的那个环境下面，<strong>所有人都认为兰格是对的一方，哈耶克是错误的一方</strong>。为什么？就是因为当时大危机的冲击足够的大，让当时所有人都对市场没有了信心。」（58:44–59:13）</blockquote>
+<p><strong>讲者被问到&quot;数字经济/AI 能不能让兰格的模拟变成可能&quot;</strong>，他的回答很谨慎（59:13–60:29）：</p>
+<ul><li>&quot;某种程度上是有可能的&quot;——&quot;当你和 AI 沟通得足够多的时候，你会发现 AI 越来越了解你，甚至比你自己还要了解你自己&quot;；</li><li>但&quot;还有很多隐性的信息现在 AI 是没有办法替代的，比如<strong>创新</strong>，它依赖于人脑中的某种好奇心和现实世界的信息&quot;；</li><li>所以&quot;以现在的 AI 发展阶段来看，市场还是有它存在的必要性&quot;；至于&quot;未来有没有可能市场不再存在&quot;——&quot;有可能，但那是生产力极大化、不再需要市场来进行物质交换的时候，那就是<strong>共产主义社会</strong>，每个人按需（分配）&quot;。</li></ul>
+<h3 id="04-effective-market-1-10">3.6 第四摆：滞胀、华盛顿共识与马拉维（61:02–65:55）</h3>
+<p>1970 年代美国出现凯恩斯主义框架里的&quot;悖论&quot;：按凯恩斯，通胀与失业是<strong>权衡</strong>关系——高通胀伴随低失业，&quot;他不会两个都不好，也不会两个都好&quot;。但 1970 年代&quot;两个都不好&quot;：<strong>高通胀与高失业同时出现</strong>（61:52）。</p>
+<p>于是弗里德曼的<strong>货币主义</strong>、卢卡斯的<strong>理性预期</strong>登场，&quot;新的思想解决了当时经济发展所面临的那个最大的问题，那么它就会取代旧的思想&quot;，并进一步演化为<strong>华盛顿共识</strong>，成为&quot;全球经济发展的一个处方&quot;。</p>
+<p><strong>它的危害</strong>（62:41–64:56）：</p>
+<ul><li>苏联解体、东欧剧变；</li><li>拉美国家多年深陷债务陷阱；</li><li><strong>马拉维</strong>——讲者说这个例子&quot;非常有意思&quot;：</li></ul>
+<blockquote>马拉维面临饥荒，世界银行开的处方是&quot;你不要去运用产业政策来保护本国的农业生产，你就放任市场。然后你们一旦发生饥荒，我们就出于人道主义的援助给你提供粮食&quot;。饥荒就一年比一年严重。到 2004 年，因为非洲干旱，马拉维发生历史上最严重的一次饥荒。那一年马拉维政府<strong>痛定思痛</strong>，说我们不再接受世界银行的建议，开始对本国农业生产进行补贴——补贴方式也很简单，<strong>补贴化肥</strong>。到 2005 年，不仅解决了整个地区的饥荒，&quot;马拉维这个国家从一个粮食进口国转向了<strong>粮食出口国</strong>&quot;，开始向非洲其他面临饥荒的国家出口粮食。（63:09–64:01）</blockquote>
+<blockquote>「所以当时的华盛顿时报就专门出了一篇文章来报道这个事情，报道的标题也很简单粗暴，叫做『摆脱饥荒：<strong>不相信专家就可以摆脱饥荒</strong>』。」（64:01–64:29）</blockquote>
+<p><strong>发展经济学两波思潮</strong>（64:56–65:55）：第一代<strong>旧结构主义</strong>——完全不相信市场，&quot;政府就应该直接上马重工业……通过政府扭曲价格、强行配置资源&quot;；第二代<strong>新自由主义</strong>——完全不相信政府，主张彻底私有化、自由化，给东欧与前苏联开<strong>休克疗法</strong>，&quot;一夜之间放开对于所有价格和贸易的管制&quot;。结果：&quot;拉美国家迷失了十年，苏东国家长期的经济衰退&quot;，而苏联当时&quot;经济体量已经是世界第二大国家&quot;，如今&quot;人均 GDP 的收入水平现在和我们国家已经差不多了&quot;。</p>
+<p><strong>成功者是谁</strong>：亚洲四小龙、二战后的日本、以及中国——&quot;实际上使用的方式是<strong>既使用了市场的力量，也使用了政府的力量</strong>&quot;（65:55）。</p>
+<figure class="fig"><img src="../figs/p04-stagflation.jpg" alt="图｜两次失败的药方：发展经济学的 1.0 与 2.0" loading="lazy"><figcaption>图｜两次失败的药方：发展经济学的 1.0 与 2.0</figcaption></figure>
+<h3 id="04-effective-market-1-11">3.7 总结第一层：时代选择思想，不是思想创造时代（66:26–69:05）★</h3>
+<p>讲者给出四条因果链，一一对应四次摆动：</p>
+<div class="tw"><table><thead><tr><th>阶段</th><th>当时的&quot;经济基础&quot;</th><th>为什么这种思想会赢</th></tr></thead><tbody><tr><td>重商主义</td><td>大航海、以掠夺积累资本</td><td>&quot;不可能一个企业家自己组织一支舰队出海，我必须要有国家集中资源&quot;</td></tr><tr><td>自由放任</td><td>工业革命、技术领先、需要扩张市场</td><td>&quot;当掠夺已经不再是经济发展的密码，而技术领先、扩张市场变成底层基色&quot;</td></tr><tr><td>凯恩斯</td><td>大萧条、市场失灵</td><td>出现了市场解决不了的问题</td></tr><tr><td>新自由主义</td><td>滞胀、凯恩斯失灵</td><td>出现了凯恩斯解决不了的问题</td></tr></tbody></table></div>
+<blockquote>「其实并不是思想创造了时代……<strong>经济基础决定上层建筑</strong>，并不是思想创造的时代，而实际上是<strong>时代选择了思想</strong>。这样一种思想之所以能够在当时成为主流，是因为它回应了那个时代最为迫切的问题。」（67:17–68:39）</blockquote>
+<p>他还特别指出：<strong>这些人的思想本身就是中庸的</strong>。凯恩斯&quot;在自己的书里面也多次强调，最后终归还是要用市场手段来解决这些问题&quot;；卢卡斯&quot;也去强调了政府应该怎么样去发挥作用&quot;；&quot;包括一些我们认为特别偏向于市场的一些经济学家，他们自己在书里面也都去反思，政府在某种程度上都要去发挥作用&quot;（67:45–68:09）。</p>
+<h3 id="04-effective-market-1-12">3.8 当下的第五摆：话语权的反转（69:05–78:54）★</h3>
+<p><strong>当代最迫切的问题是什么</strong>——讲者直接点名：</p>
+<blockquote>「很简单，就是<strong>中美竞争</strong>，国家和国家之间的地缘政治博弈，甚至都不是国家和国家之间了，就是中美之间的地缘政治博弈；中美之间的技术竞争，以及中美之间对于供应链安全等等方面的保护。」（69:05–69:36）</blockquote>
+<p>于是出现了&quot;很多对经济学家来说很魔幻的一幕&quot;：</p>
+<blockquote>「以往那些非常反对产业政策的那些经济学家现在重新跳出来说产业政策是正确的，我们要给产业政策证明，我们要积极地使用产业政策。你去看他们在 08 年以前写的文章和 08 年以后写的文章，<strong>你觉得好像不是一个人写的</strong>。」（69:36–70:00）</blockquote>
+<p>为什么转？&quot;原因也很简单，因为现在在美国，如果一个经济学家不支持产业政策，他在美国也<strong>活不下去了</strong>。&quot;（70:00）证据链：特朗普&quot;已经很明确地说了我就是要使用产业政策&quot;；民主党政府也已经推出《芯片与科学法案》《通胀削减法案》，&quot;明显的产业政策，他们想要去粉饰这个政策都没有办法去粉饰&quot;；特朗普政府上台后直接加征关税。</p>
+<p><strong>最锋利的一段——学术期刊的风向</strong>（71:07–72:12）：</p>
+<blockquote>「以往的时候，你投稿给他们一篇关于产业政策、就是说产业政策好的文章，<strong>大概率给你秒拒</strong>，然后大概十年的时间吧，能出现一篇关于产业政策的文章就不错了。<strong>现在美国的这些主流期刊每一期都有两到三篇去夸赞产业政策</strong>。」</blockquote>
+<blockquote>「在过去的时候，中国每次产业政策，然后我们一讲我们产业政策，都是<strong>千夫所指</strong>。美国他们每次一开会，无论是 G7 会议还是什么会议，每次都把中国的产业政策摆到台面上来，说你这个是不公平竞争、你这个违背了经济学的最基本的原理。好了，现在当他们开始实施产业政策的时候，<strong>经济学的最基本的原理就发生了变化</strong>。」</blockquote>
+<blockquote>「也就是说，原来搞产业政策是违背经济学的基本原理，现在<strong>不搞产业政策变成违背经济学的基本原理</strong>。所以这也就从另外一个侧面来反映——<strong>话语权是一件多么重要的一个事情</strong>。」（72:12）</blockquote>
+<p>由此推出<strong>自主理论创新</strong>的必要性（72:35–72:55）：</p>
+<blockquote>「所以这是为什么总书记现在这么地强调<strong>哲学社会科学的自主理论创新</strong>，就是这个『基本原理』不能再由美西方的经济学家来制定了，而是我们自己来说到底什么是经济发展的一个基本原理……而不是说一直都是<strong>美国出题、我们答题</strong>。」</blockquote>
+<p><strong>舆论战的三轮演变</strong>（73:21–77:47）——讲者说这是他&quot;感触特别深&quot;的一段：</p>
+<div class="tw"><table><thead><tr><th>阶段</th><th>论点</th><th>立场</th></tr></thead><tbody><tr><td>早期</td><td>中国威胁论</td><td>站在美西方立场</td></tr><tr><td>08 年以后</td><td>中国见顶论（&quot;外需一冲击，你中国原来发展的这些驱动力量就没有了&quot;）</td><td>站在美西方立场</td></tr><tr><td>现在</td><td><strong>中国挤压论</strong></td><td><strong>把自己带入第三世界国家</strong>来攻击中国</td></tr></tbody></table></div>
+<blockquote>「他们现在不直接站在自己本国的立场上来攻击中国了……现在他们把自己带入第三世界国家来攻击中国：中国的市场份额占有这么多，你们<strong>挤压了其他发展中国家发展的空间</strong>。我都没想到还能从这个角度去攻击中国。我们搞这么多一带一路基础设施投资，基本上是零门槛的、零收益地给这些国家铺设铁路、建设港口、建设工业园区，现在美国批评我们说我们挤压了这些国家的生存权利。」（74:35–75:29）</blockquote>
+<p>他判断这件事&quot;很危险&quot;：如果南方国家听信，&quot;对于他们本国的人民来说，我觉得是一场灾难&quot;——因为&quot;在过去 60 年的时间里面能够发展起来的第三世界国家<strong>屈指可数</strong>&quot;，&quot;那么他们在过去 60 年没有发展起来，为什么在未来 60 年能够发展起来呢？&quot;（75:29–75:57）</p>
+<p><strong>为什么中国总是被动</strong>：</p>
+<blockquote>「我们被动就被动在<strong>每次都是美国先开枪，我们再应战</strong>。美国说中国威胁论，我们跳出来说我们没有威胁；说中国崩溃论，我们说我们不会崩溃；说中国见顶论，我们说我们还没有见顶；现在又提出来中国挤压论，我们又要去站出来说我们为什么没有挤压——太过于被动了。为什么这么被动？是因为他们每提出『中国某某论』背后都有<strong>一套完备的理论体系</strong>作为支撑……为什么会有人相信他们的鬼话呢？因为他<strong>理论逻辑足够地自洽</strong>。」（76:14–77:06）</blockquote>
+<p>所以结论是&quot;要主动开枪、主动出题&quot;：</p>
+<blockquote>「我们以后不要被动地去回应这些东西，我们就是我们自己出题，题目就叫做『<strong>中国光明论</strong>』。中国经济就是光明论，不仅能给中国人民带来希望，还能给其他发展中国家的所有人民带来希望。好了，『中国光明论』我们这个题目放在这里了，<strong>你来破题吧</strong>。」（77:06–77:47）</blockquote>
+<figure class="fig"><img src="../figs/p04-fifth.jpg" alt="图｜第五次摆动，正在进行：52 万亿、数千亿、加税" loading="lazy"><figcaption>图｜第五次摆动，正在进行：52 万亿、数千亿、加税</figcaption></figure>
+<h3 id="04-effective-market-1-13">3.9 有效市场：为什么市场不可替代（79:29–82:13）</h3>
+<p>讲者自承&quot;已经拖了很长时间，我要继续加快进度&quot;，所以这一段明显压缩过。</p>
+<p><strong>为什么完全的计划经济一定不适合当前经济发展</strong>——两条理由：</p>
+<ol><li><strong>只有市场能通过价格信号准确反映资源之间的相对稀缺性</strong>：&quot;一个东西贵就说明这个东西稀缺，那么一个东西贵就可以引来这个供给。&quot;（79:29）</li><li><strong>只有市场能反映出每个人脑袋里面隐藏的信息</strong>——即上一节哈耶克的隐性知识。</li></ol>
+<p><strong>&quot;有效&quot;二字怎么理解</strong>：</p>
+<blockquote>「有效市场还必须要体现在『有效』二字上，就是说<strong>价格必须能够最为真实地反映资源的相对稀缺性</strong>。而如果这个市场中有某些垄断的存在、有某些补贴的存在、有某些管制的存在，那么在这种情况下，价格本身就会发生<strong>错配</strong>。」（80:28）</blockquote>
+<p>他举的例子：某产业不允许其他厂商进入，&quot;这个时候是属于被管制的产业，它的相对稀缺性就会提高，因为它供给不足……但价格提高并不代表这个产业就真的是那么的稀缺，它很有可能是政府的一些管制导致了<strong>价格信号的错配</strong>&quot;（80:51–81:20）。</p>
+<p><strong>有效市场的作用</strong>：引导企业家按照资源的相对稀缺性来选择技术与产业——&quot;只有这样，企业家所选择的产业才能够最有竞争力，才能够帮助企业获得最大的利润，才能够创造最多的剩余，才能够实现下一阶段的资本积累，然后实现产业整个的升级&quot;（81:20–81:45）。</p>
+<h3 id="04-effective-market-1-14">3.10 有为政府：结构转型的瓶颈与外部性（82:13–86:26）</h3>
+<p><strong>先立一个命题</strong>：经济增长的表象是收入水平不断提高，本质是<strong>结构的不断变化，尤其是产业结构不断升级</strong>。</p>
+<p>他的例子极朴素——一个会计：</p>
+<blockquote>「你在 20 年前干的也是会计，但现在干的也是会计，为什么你的收入水平提高了呢？你干的工作本身并没有发生变化……是因为你的厂的经营绩效发生了变化。那为什么经营绩效发生了变化？是因为它原来所生产出的那些产品和现在生产出的那些产品，<strong>它的附加值不一样</strong>，它有一个产业升级的过程。所以人的收入水平的提高仅仅只是经济增长的表象，而经济增长的本质是结构不断转型升级的一个过程。」（82:41–83:36）</blockquote>
+<p><strong>瓶颈一：基础设施</strong>（83:36–84:32）。纺织厂原来是手摇纺织机，不需要用电；资本积累后要扩大生产，必须引入电动纺织机，&quot;想要引入电动纺织机就必须要有电&quot;。&quot;如果政府在这个时候没有保障大家作为稳定的电力供给，那这些产业升级就实现不了……产业附加值始终提不上去，大家的收入水平就不会有提高。所以我们国家把保障电力供给作为这么重要的一件事情，就是因为它对于产业转型升级来说，是一项必要的、而且至关重要的基础设施。&quot;</p>
+<p><strong>瓶颈二：先行者的正外部性</strong>（84:32–85:27）。进入新产业，一定有&quot;一个或者一小部分企业家作为先行者&quot;去探路，找到某种方式，别人就来模仿他——&quot;他这个时候就提供了对于整个产业发展来说的一种<strong>正向的外部性</strong>&quot;。</p>
+<blockquote>「社会就需要对他有一定的补偿，否则的话就没有人愿意去做这件事情。因为我做成这件事情对社会有好处，但对我自身没有好处……那么这个时候就需要政府出面来<strong>补偿这些第一个吃螃蟹的人</strong>。」（85:00–85:27）</blockquote>
+<p><strong>两种失败</strong>（85:48）：一种是<strong>政府不作为</strong>——&quot;所有的事情都不干，那么企业家也发挥不出他自身的这个企业家精神&quot;；另一种是<strong>政府乱作为</strong>——&quot;强硬地去扶持那些不符合自身比较优势的这个产业&quot;。</p>
+<blockquote>注：讲者在这里说&quot;我今天还有一些想讲的东西，我今天讲不完……至少还得一个小时的时间&quot;，随后<strong>跳过了&quot;学界批评与回应&quot;和&quot;调研案例&quot;这两块</strong>，直接进入感悟部分。这两块构成 10 月 20 日第二讲的主体。</blockquote>
+<h3 id="04-effective-market-1-15">3.11 感悟部分：好好吃饭（86:26–112:12）★</h3>
+<p>这一段是全讲最不像经济学、但传播最广的部分。讲者的自述是：&quot;我先跳过这些东西，我给大家分享一个我最近的一个感悟。&quot;</p>
+<p><strong>起点</strong>：中国发展本质上就是&quot;有为政府与有效市场不断结合、然后不断磨合的一个过程&quot;；而思想史&quot;当然还会在跳动，某一阶段更多强调政府，某一阶段更多强调市场&quot;——那<strong>为什么中国能把两者结合得那么好</strong>？</p>
+<blockquote>「我觉得可能的一个原因就是它来源于我们思想的根源。就是<strong>老子在 2000 年前的时候，其实就已经提出了这种我们当下所说的有为政府的观点</strong>，只不过他用的另外一个词叫做『无为而治』。但是他这个无为是<strong>相较于当时的强政府</strong>而言，他说是无为，但实际上他所说的无为按照老子自己的解释、放在我们当下的话来说，就是<strong>有为</strong>。所以 2000 年前老子说『因高为山，因下为池』。」（87:21）</blockquote>
+<p>讲者在这里给了两句近似对联的概括（转写有残缺，大意）：</p>
+<blockquote><strong>政府有为，以市场有效为前提；市场有效，以政府有为为依靠。</strong></blockquote>
+<p><strong>然后他突然转到一个电影</strong>（89:15–91:22）：他说这部电影里印象最深的一句话，也是大部分观众印象最深的一句话，就是&quot;<strong>好好吃饭</strong>&quot;——&quot;多朴素的一句话&quot;。</p>
+<blockquote>「为什么中国能够把一部战争片拍得那么的好？是因为战争从来都没有（远离）……在当下听起来是一个非常非常简单的事情，但是对于很多很多人来说，<strong>好好吃饭是一种奢望</strong>。」（89:48）</blockquote>
+<p>他提到两个细节：片中的美国大兵（ABC）说&quot;他们生来就是恐怖分子&quot;；以及过海关时，海关人员介绍集中营给孩子提供饭、孩子听他们的（宣传）——&quot;所以中国当下这么地安全……既然我们都能够做到好好吃饭，为什么还要铤而走险去做一些拿着自己生命来冒险的事情呢？&quot;</p>
+<blockquote>注：转写未捕获片名，且&quot;徐福&quot;一处人名亦不可辨。为避免编造，此处只记录讲者所述的情节与那四个字，不作片名补全。</blockquote>
+<p><strong>用世界银行的线来量化&quot;苦难&quot;</strong>（91:40–93:41）：</p>
+<p>世界银行<strong>绝对贫困线</strong>为人均每天 <strong>2.15 美元</strong>（&quot;算人民币差不多也就十多块钱&quot;）。用它看中国：</p>
+<div class="tw"><table><thead><tr><th>年份</th><th>绝对贫困线以下人口</th><th>占总人口</th></tr></thead><tbody><tr><td>1978</td><td><strong>7.7 亿</strong></td><td><strong>80%</strong></td></tr><tr><td>2005</td><td><strong>2.8 亿</strong></td><td><strong>21.9%</strong></td></tr><tr><td>2020</td><td>全面脱贫</td><td>—</td></tr></tbody></table></div>
+<blockquote>「也就是说，在 2005 年的时候，就在我们每个人都生存的那个年代，还是有<strong>五分之一</strong>的同胞没有办法做到好好吃饭。所以我们对于苦难的理解是非常非常深刻的。」（93:41）</blockquote>
+<p><strong>两个家里的细节</strong>（94:13–96:02）：</p>
+<ul><li>外公外婆今年 84 岁，&quot;他们从来都吃不上一个好苹果&quot;——不是儿女不孝顺，家里东西都吃不完，&quot;但是他们始终在吃烂苹果&quot;：拿到好苹果先收起来，收起来以后有苹果放坏了，就先吃烂的；&quot;因为不吃就浪费了，已经放到不能再放的时候了&quot;；吃了烂的，好的又被放烂，于是<strong>永远在吃烂苹果</strong>。</li><li>外公的衬衣&quot;只有把一件衣服穿烂了以后才会买新的，即使你在这个过程中给他买了新的衣服，他也不会去穿&quot;。</li></ul>
+<blockquote>「为什么？<strong>真的是穷怕的呀</strong>。所以我们现在这个美好的生活，过往的这些苦难，跟我们现在的美好生活是<strong>在一代人的时间里面</strong>发生的。」（96:02）</blockquote>
+<p><strong>把镜头转向世界</strong>（96:31–99:53）：全世界现在还有 <strong>8.2–8.5 亿人</strong>在绝对贫困线以下，&quot;好好吃饭对于他们来说就是一种奢望&quot;。</p>
+<blockquote>「既然我们能够在一代人的时间里面，让我们这么多人、让我们 7.7 亿人能够好好吃饭，那我相信他们也能够通过<strong>有为政府加有效市场</strong>合理有机结合这种方式，让他们的 8 亿多人能够做到好好吃饭。……因为大家同样生而为人，就应该享受最基本的人的<strong>生存权</strong>。但是这些最基本的人的生存权，<strong>美国是没有在强调的</strong>。」（97:01–97:27）</blockquote>
+<p><strong>一个对照</strong>：他提到某博主拍美加墨世界杯决赛，说&quot;看到了经济上行期的美&quot;——8 万人场馆坐无虚席、平均每张票 1 万美元。</p>
+<blockquote>「8 万人，每人 1 万美元，加起来总共才多少？总共也就 <strong>8 个亿</strong>。那么 8 个亿是一笔多大数字，就能够让人们看到上行期的美？所以我觉得这个完全是在扯淡。什么才是真正经济上行期的美？我自己的理解，<strong>什么时候这 8.2 到 8.5 亿人能够真正做到好好吃饭，那才是真正意义上经济上行期的美</strong>。」（98:26–98:56）</blockquote>
+<p><strong>一道算术题</strong>：&quot;你把这 8 万人看球赛的这些钱，总共 8 亿美金，平摊到这 8.2 亿人身上，每人也就不到 1 美金。&quot;那么政府该选&quot;让 8 亿人能够多吃一个面包&quot;，还是&quot;办一场球赛，让那 8 万富豪来炫富&quot;？</p>
+<blockquote>「我相信我们国家，至少中国的政府，毫无疑问会选择前者。」（99:25）</blockquote>
+<p><strong>两个证据</strong>：</p>
+<ol><li><strong>高铁</strong>：2026 年规划的高铁投资 <strong>8000 亿</strong>——&quot;8000 亿如果拿出来办足球赛……办 100 场世界杯应该是绰绰有余&quot;。为什么没办？因为&quot;我们现在再投资的全都是<strong>县一级</strong>的高铁，基本上都不赚钱，线里面就没有多少人&quot;。为什么还做？&quot;就是希望我们每一个老百姓都真正能够享受到出行的便利。&quot;（100:00–100:55）</li><li><strong>贵州榕江村超</strong>（101:28–106:46）——他&quot;非常推荐&quot;大家带孩子去看，理由不是山水（&quot;贵州各个地方都有&quot;），而是<strong>基层治理</strong>：&quot;它真正做到了民众与政府、民众与党之间<strong>你中有我、我中有你</strong>&quot;。</li></ol>
+<p>村超的两个数据与三个场景：</p>
+<ul><li><strong>数据</strong>：2024 年村超总决赛，榕江县全县 <strong>27 万人</strong>、县城 <strong>8.5 万人</strong>，当天接待游客 <strong>10 万人次</strong>——&quot;一个县在一天的时间里面接待超过自己整个县居住人口总和的游客，是一个多大的政治上的压力&quot;（102:24–102:54）。</li><li><strong>场景一（信号断了）</strong>：现场 10 万人，通讯商提前保障仍然供给不上，&quot;因为通路就是不够用&quot;。球场旁一个卖西瓜的农民，因为观众付不了钱、现场开始有点混乱，&quot;为了防止现场混乱进一步加深，同时也想表达自己作为榕江一名普通村民对大家的欢迎，他现场就直接把自己准备卖的那些西瓜都劈开，分给大家，说<strong>我不要钱，你们来榕江就是对我的支持</strong>&quot;（103:24–104:20）。</li><li><strong>场景二（住不下）</strong>：旅店全满、高铁又停运，当地居民自发在路边问&quot;你是不是来看村超的？你是不是没地方住？来我家里住&quot;——&quot;对他们来说就是增加一个客房，是举手之劳，但是他们就是愿意去做&quot;（104:50）。</li><li><strong>场景三（洪水）</strong>：2025 年 6 月贵州发大水，&quot;整个榕江都被淹没了，所有一层以下的地方全都被淹没&quot;。<strong>仅仅一个月以后</strong>，村超再次开幕（105:47–106:17）。</li></ul>
+<p>为什么能做到：</p>
+<blockquote>「他让榕江的每一个老百姓都认为<strong>村超就是他自己的事业</strong>，帮助村超发展好，那就是让自己未来的生活变得更好。所以他从人民群众中来到人民群众中去。」（105:19）</blockquote>
+<p><strong>一张照片</strong>：2025 年洪灾中，武警部队在某处救援极其艰难，提出&quot;<strong>党员先上</strong>&quot;；&quot;有人手持着党旗，一群党员在重新宣读入党时候的誓言，来激励他们去做这样的一件事情&quot;。这张照片后来被收录进建党 105 周年的纪录片（106:46）。</p>
+<p><strong>家国同构</strong>（107:16–110:00）：讲者说&quot;西方人理解不了我们这个家国同构的概念，但实际上这个是刻在我们文化骨子里的东西，我们始终都在强调集体和个人之间的这种……<strong>并不是一个对立关系，而是你中有我、我中有你的关系</strong>&quot;。</p>
+<p>他讲了一个 2015 年第一次去美国交换时的故事：美国老师用 <strong>we / me</strong> 讲&quot;对称&quot;——&quot;e 是一样的，w 和 m 刚好是对称的&quot;，然后问中国是什么关系。</p>
+<blockquote>「我当时也是灵机一动……我说好像在我们中国这个语境下面，我们<strong>从来都没有一个词来表达『我们』</strong>。……我们是用『我』后面加上了一个『们』。那『们』这个词在汉语里面是什么意思呢？就是<strong>一群</strong>的意思。所以我们在表达我们这个集体的时候，我们天然地把它理解成了<strong>很多个我凑在一起，就是集体</strong>。」（108:53–109:25）</blockquote>
+<p><strong>一次自我追问</strong>：</p>
+<blockquote>「大家扪心自问，我们到今天我们所拥有的一切，真的全部是由我们自己奋斗而得来的吗？我们想象一下，如果我们出生在一个伊朗的家庭、如果我们出生在巴勒斯坦的一个家庭，我们还能不能得到今天的一切？我相信大家的答案一定都是否定的。」（110:00–110:32）</blockquote>
+<p>所以他的答案是双向的：一方面&quot;我们乐意为集体奉献出我们自己的力量，这是基于我们家国同构的理念&quot;；另一方面&quot;我们之所以愿意这样做，是因为<strong>集体在这几千年（至少改革开放以来）始终都在给予我们正向的反馈</strong>&quot;（110:32–111:04）。</p>
+<p><strong>落到中国式现代化</strong>：</p>
+<blockquote>「我们提这个以人为本的现代化，一方面是<strong>服务于</strong>每个人民的现代化，另外一方面更重要的是，也是<strong>由每个人推动</strong>而形成的现代化。这个是和西方的这种现代化、由资本推动现代化最本质的差异。西方的现代化不强调人民的力量，我们强调的现代化——<strong>每一个人都是我们现代化事业的一份子</strong>。」（111:04–111:42）</blockquote>
+<p><strong>然后他谈自己的股票</strong>（112:12–113:40）：</p>
+<blockquote>「当我们站在这样的一个利益的视角上的时候，再去看我们今天做的这个事情，我们当前的这些得失又能够算得了什么呢？所以说回我之前亏掉的这些股票，我觉得这些亏掉的股票对于我来说不算得了什么，它就是我们现代化进程中必须要经历的一环。」</blockquote>
+<p>「而且我有信心，我亏掉的这些股票一定可以涨得回来。我为什么有这个信心？」</p>
+<p>他用学生考试打比方：&quot;我们在什么时候考试的时候是最有信心的时候？当然是在<strong>知道答案</strong>的时候是最有信心的时候。&quot;所以——</p>
+<blockquote>「对于中国经济发展的信心从何而来？来源就是我们<strong>理论的精确性</strong>。当我们的理论越精确，我们对未来的判断就越准确，我们对于中国经济未来的发展就越有信心。」（113:12）</blockquote>
+<p>至于他自己的股票：&quot;我所买的这些股票都是我实际上<strong>去参观调研过</strong>、甚至是很深入地去参观调研过的。&quot;（113:40）</p>
+<p><strong>收尾</strong>（114:16–115:45）：</p>
+<blockquote>「四总不断地向大家说要有信心，但这个信心从何而来？<strong>这个信心从来都不是无根之源</strong>。……中国比历史上任何一个时刻都更加接近中华民族的伟大复兴。我们越是接近中华民族的伟大复兴，我们面临的风险就会越多，我们面临的挑战就会越多。所以这是为什么我们当前所有人都体感觉得我们未来这么的困难——因为我们是一个大国，我们每个人都要过上好的生活，一定会威胁到当前领先国家的地缘政治利益。」（114:16–115:16）</blockquote>
+<h3 id="04-effective-market-1-16">3.12 主持人对谈：可采信与需存疑的部分（116:30–144:55）</h3>
+<p>正课结束（116:30）后是约半小时的对谈，含信息量较高的几处：</p>
+<ul><li><strong>讲者承认超时</strong>：&quot;我每次都控制不住时间……我后面那半段都可以拿过来单独讲一节课。&quot;（116:30）</li><li><strong>主持人问&quot;美国经济学家转向比国内还快吗&quot;</strong>（118:41），讲者的回答是维护老师：&quot;如果说抛开林老师、抛开我们团队，可以这么说。但是林老师从 <strong>2001 年</strong>以来就始终在强调产业政策的重要性，只不过是在国内没有得到足够的关注，直到这段时间政府才是关注了产业与有为政府，提出有为政府以后，我们新结构经济学才得到了应有的关注。&quot;（118:59）</li><li><strong>一句很实在的自述</strong>：&quot;我们很多时候做理论工作是感觉很受委屈的……但为什么我们还愿意去做这个事情？就是真的把自己的工作放在了中华民族伟大复兴这个事业里面来。&quot;（119:22）</li><li><strong>主持人的三点总结</strong>（126:58–128:26）：① 生产力发展、经济学理论变迁、世界格局三者<strong>同频</strong>，&quot;这也是一种实事求是的态度&quot;；② 舆论宣传在转型过程中&quot;必将还要发挥更大的作用&quot;，并提到&quot;去年新华社发布了<strong>思想殖民</strong>（报告）&quot;；③ 国内很多经济学家的转向比美国还慢，&quot;因为我们这是一个<strong>去魅</strong>的过程，我们像美西方学习了二三十年，我们是一个很好的学生&quot;。</li><li><strong>主持人补的一句方法论</strong>（128:26）：&quot;你们是有社会实践的……没有一定的社会实践，光从大学里听今天晚上的内容&quot;是不一样的；同时强调&quot;老祖宗的很多的东西我们还是要批判地接受，而批判地接受的过程首先是一个深刻的讨论、思辨和学习的过程&quot;——并顺手批评&quot;很多讲道德经的人都不一定把道德经真的看懂了、看透了，甚至连读过一遍都没有，就敢在视频里大谈其谈&quot;。</li><li><strong>主持人自述的&quot;原创&quot;——比较优势的两种用法</strong>（136:08–139:41）：这一段的实际价值超过很多正课内容。</li></ul>
+<blockquote>「我从很小的时候就在琢磨这个事……我们那个中学，70 多年就两个（考上）清华。虽然我是山东的，考清华是很难的，但是我就想考清华，怎么办呢？所以我从大概初中的时候就想明白一件事，叫<strong>充分发挥比较优势</strong>。因为我观察到打球好的学习都不咋地，学习好的单靠学习我又拼不过他们。」（136:08–137:08）</blockquote>
+<p>他把它拆成两个层面：</p>
+<ol><li><strong>国家层面</strong>：每个国家有自己的地理区位、禀赋，&quot;要充分发挥&quot;（与讲者的比较优势论一致）；</li><li><strong>个人层面</strong>：<strong>学会切割时间和空间</strong>——</li></ol>
+<blockquote>「在相对的时间和空间里……在某个领域、某个窗口期，我在这个地方是具备比较优势的，我就可以用我的<strong>长板去打你的短板</strong>。……这就是为什么老跟大家讲，投资要在<strong>最熟悉的地方</strong>去做；为什么老跟大家讲，一套方法要反复练，因为你有最熟悉的东西。」（138:09–139:10）</blockquote>
+<p>以及他对直播的解释（141:16–143:20）：他真正的比较优势是&quot;<strong>特别的长</strong>&quot;——&quot;有四年半像我这种频次播的吗？&quot;他一开始就把这件事预设为五年：&quot;我几乎所有的课程设计都是按照至少五年来设计的……所以为什么我从一开始就都是请朋友们来讲，我从来不自己讲，因为我知道我的优势是——只要不犯规，我就可以一直、一直、一直讲。&quot;</p>
+<blockquote>注：末行&quot;明镜需要您的支持 欢迎订阅明镜&quot;为转写器幻听，与本讲无关，已剔除。</blockquote>
+<hr>
+<h2 id="04-effective-market-1-17">四、关键概念与术语订正</h2>
+<p>转写在专名与人名上错得较多，逐一订正：</p>
+<div class="tw"><table><thead><tr><th>转写</th><th>应为</th></tr></thead><tbody><tr><td>圣诺芬 / 《经济论》</td><td><strong>色诺芬（Xenophon）《经济论（Oeconomicus）》</strong>；oikos＝家庭，nomos＝法则</td></tr><tr><td>蒙克莱田</td><td><strong>安托万·德·蒙克莱田</strong>，1615 年《献给国王和王后的政治经济学》</td></tr><tr><td>亚历山纳·汉密尔顿</td><td><strong>亚历山大·汉密尔顿</strong>，1791 年《制造业报告》</td></tr><tr><td>斯莱特</td><td><strong>塞缪尔·斯莱特（Samuel Slater）</strong>，&quot;美国工业革命之父&quot;</td></tr><tr><td>&quot;1970 年建成第一家水利纺织厂&quot;</td><td><strong>1790 年</strong>建成第一家<strong>水力</strong>纺织厂（年代与用字双错）</td></tr><tr><td>鼓舞法</td><td><strong>《谷物法》（Corn Laws）</strong></td></tr><tr><td>laserfare / leather fair / Leaderfield</td><td><strong>laissez-faire</strong>（法语 &quot;laissez faire, laissez passer&quot;）</td></tr><tr><td>奎奈 / 众能学派 / 中文学派</td><td><strong>魁奈（François Quesnay）</strong> / <strong>重农学派</strong></td></tr><tr><td>文子自然</td><td><strong>《文子·自然》</strong>（转述老子，与《淮南子·修务训》文字相近）</td></tr><tr><td>为其私制不入公道</td><td><strong>不为其私志入公道</strong>（转写失真，仅取大意）</td></tr><tr><td>循礼而举势 / 因子而立功 / 推自然之事</td><td><strong>循理而举事 / 因资而立功 / 推自然之势</strong></td></tr><tr><td>水用舟、沙用碟、泥用春、山用雷</td><td>《文子》原文作&quot;水用舟，沙用鸩，泥用輴，山用樏&quot;（四种交通工具，转写全误）</td></tr><tr><td>夏、独、冬、悲</td><td><strong>夏渎、冬陂</strong>（夏修渠渎以泄洪、冬修陂塘以蓄水）</td></tr><tr><td>哈埃克</td><td><strong>哈耶克（F. A. Hayek）</strong></td></tr><tr><td>兰格</td><td><strong>奥斯卡·兰格（Oskar Lange）</strong></td></tr><tr><td>理性语气</td><td><strong>理性预期</strong>（卢卡斯）</td></tr><tr><td>华春仑共识</td><td><strong>华盛顿共识</strong></td></tr><tr><td>马来维 / 痛经思痛</td><td><strong>马拉维</strong> / <strong>痛定思痛</strong></td></tr><tr><td>专给国家</td><td><strong>苏东国家</strong></td></tr><tr><td>亚种四小龙</td><td><strong>亚洲四小龙</strong></td></tr><tr><td>中国鉴定论 / 中国挤压轮</td><td><strong>中国见顶论</strong> / <strong>中国挤压论</strong></td></tr><tr><td>绝对评价</td><td><strong>绝对贫困线</strong>（世行标准：人均每天 2.15 美元）</td></tr><tr><td>荣江 / 村朝 / 村巢</td><td><strong>榕江</strong>（贵州黔东南）/ <strong>村超</strong></td></tr><tr><td>现一级的高铁</td><td><strong>县一级</strong>的高铁</td></tr><tr><td>美加默 / 美加莫世界杯</td><td><strong>美加墨世界杯</strong></td></tr><tr><td>&quot;建党 100105 周年&quot;</td><td><strong>建党 105 周年</strong>（2026 年 7 月；照片所记为 2025 年洪灾救援）</td></tr><tr><td>苏阿展</td><td>不可辨，疑为讲者自称或口误，未采用</td></tr></tbody></table></div>
+<p><strong>本讲引入的关键工具，一页记住</strong>：</p>
+<p><strong>① 四次摆动（＋当下的第五次）</strong></p>
+<div class="tw"><table><thead><tr><th>摆动</th><th>起</th><th>止</th><th>偏</th></tr></thead><tbody><tr><td>重商主义</td><td>大航海</td><td>1776</td><td>政府</td></tr><tr><td>自由放任</td><td>1776《国富论》</td><td>1929 大萧条</td><td>市场</td></tr><tr><td>凯恩斯主义</td><td>1936《通论》</td><td>1970s 滞胀</td><td>政府</td></tr><tr><td>新自由主义</td><td>1980s</td><td>2008</td><td>市场</td></tr><tr><td>产业政策回潮</td><td>2008</td><td>—</td><td>政府</td></tr></tbody></table></div>
+<p><strong>② &quot;有效市场 ＋ 有为政府&quot;的两条腿</strong></p>
+<div class="tw"><table><thead><tr><th></th><th>解决什么</th><th>失效会怎样</th></tr></thead><tbody><tr><td><strong>有效市场</strong></td><td>价格真实反映<strong>相对稀缺性</strong>；汇出<strong>隐性知识</strong></td><td>垄断/补贴/管制 → 价格错配 → 企业家选错产业</td></tr><tr><td><strong>有为政府</strong></td><td>基础设施（电）；补偿先行者的<strong>正外部性</strong></td><td>不作为 → 企业家精神发挥不出；乱作为 → 扶持违背比较优势的产业</td></tr></tbody></table></div>
+<p><strong>③ 三个&quot;古代产业政策&quot;</strong></p>
+<div class="tw"><table><thead><tr><th>案例</th><th>年代</th><th>手段</th><th>结果</th></tr></thead><tbody><tr><td>亨利七世·羊毛</td><td>15 世纪末</td><td>选址＋引进法籍技工＋出口关税（近乎禁运）</td><td>最早的<strong>进口替代</strong>，成功（因遵循比较优势＋本国盛产羊毛）</td></tr><tr><td>伊丽莎白一世</td><td>16 世纪</td><td>《航海法案》＋《谷物法》立法</td><td>为打赢荷兰</td></tr><tr><td>汉密尔顿《制造业报告》</td><td><strong>1791</strong></td><td>七大制造业＋专利法＋鼓励移民法</td><td>学界公认<strong>最早</strong>的产业政策</td></tr></tbody></table></div>
+<hr>
+<h2 id="04-effective-market-1-18">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>政府与市场的关系</td><td>长期<strong>摇摆</strong>，不存在单向演进；每次摆动由&quot;当时最迫切的问题&quot;决定</td></tr><tr><td>当前摆向</td><td>明确偏向<strong>政府（产业政策）</strong>，且这一摆由<strong>中美博弈</strong>驱动（69:05）</td></tr><tr><td>这一摆会持续多久</td><td>未直接回答；逻辑上取决于中美技术竞争与供应链博弈的长度（他上一讲给的是&quot;中国 GDP 达美国两倍&quot;）</td></tr><tr><td>西方学界转向</td><td>已发生且不可逆——&quot;不支持产业政策，他在美国也活不下去了&quot;（70:00）</td></tr><tr><td>下一轮舆论攻击</td><td>&quot;会不会他再挑出我们的某些刺来批评我们，然后又说我们这个东西违背经济学的原理呢？<strong>也有可能</strong>&quot;（72:35）</td></tr><tr><td>应对方式</td><td>从&quot;美国出题、我们答题&quot;转为<strong>主动出题</strong>，题目是&quot;中国光明论&quot;（77:06）</td></tr><tr><td>AI 与兰格方案</td><td>部分可行（AI 越来越懂你），但<strong>创新</strong>依赖隐性知识，AI 短期难替代；市场仍有必要性（59:13–60:29）</td></tr><tr><td>市场会不会消失</td><td>会，但那是&quot;生产力极大化&quot;之后，即共产主义社会按需分配（60:00）</td></tr><tr><td>南方国家前景</td><td>&quot;也不那么可预期，还是取决于他们的政府能不能真的做到充分发挥比较优势&quot;；<strong>印度</strong>是反例（125:22）</td></tr><tr><td>中国经济信心</td><td>来源于<strong>理论的精确性</strong>——&quot;当我们的理论越精确，我们对未来的判断就越准确&quot;（113:12）</td></tr></tbody></table></div>
+<hr>
+<h2 id="04-effective-market-1-19">六、未展开与留白</h2>
+<ol><li><strong>&quot;学界批评与回应&quot;整块缺失</strong>。讲者在 13:05 承诺要讲&quot;我们提出有为政府和有效市场在学术界也受到了一些批评，我们也不想回避这些批评&quot;，但在 85:48 直接跳过，留给第二讲。这是本讲最大的结构性缺口。</li><li><strong>&quot;调研案例&quot;整块缺失</strong>。同样在 13:05 承诺，同样跳过。因此本讲只有<strong>历史案例</strong>（英国、美国）而没有<strong>当代中国案例</strong>——唯一沾到当代的是榕江村超，而那是治理案例，不是产业案例。</li><li><strong>&quot;有效市场&quot;只讲了一半</strong>。讲了&quot;为什么需要市场&quot;，没讲&quot;什么样的市场算有效&quot;——度量、边界、与产业政策的接口全部空缺。</li><li><strong>&quot;有为政府&quot;的边界没有划</strong>。他只给了&quot;不作为/乱作为&quot;两个反面，没给&quot;有为&quot;的判定标准。这是新结构经济学长期被质疑的点，本讲没有正面处理。</li><li><strong>laissez-faire 与老子的关联证据薄弱</strong>。讲者自己说的是&quot;维基百科上还有另外一种说法，这种说法也有很多人相信&quot;——他把这条当成一个<strong>有趣的假说</strong>而非定论。笔记按此处理。</li><li><strong>《文子》引文的字句不可靠</strong>。转写错字极多（&quot;沙用碟、泥用春、山用雷&quot;），本笔记只能给出大意与常见版本，不能当作可引用的原文。</li><li><strong>电影片名缺失</strong>。&quot;好好吃饭&quot;这一段情绪浓度最高，但转写没有捕获片名，讲者提到的&quot;徐福&quot;亦不可辨。为避免编造，笔记只保留情节与那四个字。</li><li><strong>&quot;8 亿美金平摊每人不到 1 美金&quot;这道算术是修辞，不是论证</strong>。&quot;每人多吃一个面包&quot;与&quot;办一场球赛&quot;不是同一类支出的替代关系（前者是转移支付，后者是商业活动），讲者没有处理这个可比性问题。</li><li><strong>关于他个人持仓的表述不可验证</strong>。&quot;亏掉的股票一定可以涨得回来&quot;基于&quot;我都实地调研过&quot;，这属于个人判断，不构成投资建议。</li><li><strong>对谈中的&quot;思想殖民&quot;一句没有展开</strong>。主持人提到&quot;去年新华社发布了思想殖民（报告）&quot;，这是理解&quot;自主理论创新&quot;政策语境的重要背景，但本讲没有接着讲。</li></ol>
+<hr>
+<h2 id="04-effective-market-1-20">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 01《从十五计划到十五规划》</strong>：那一讲是&quot;文本史&quot;（规划怎么从计划变过来），这一讲是&quot;观念史&quot;（政府与市场怎么摆）。<strong>同一个&quot;有为政府&quot;，一个看它怎么写下来，一个看它怎么被想出来。</strong></li><li><strong>↔ 02《国有经济的功能与定位》</strong>：本讲的&quot;有效市场的关键在有效——垄断、补贴、管制会让价格错配&quot;，正是第 02 讲&quot;功能性国企 vs 盈利性国企&quot;分工的经济学依据；那一讲说国企要去做&quot;市场做不了、不愿做&quot;的事，这一讲给了它一个名字——<strong>正外部性的补偿</strong>。</li><li><strong>↔ 03《百年未有之大变局》</strong>（最强呼应）：第 03 讲的&quot;霸权税&quot;解释<strong>为什么遏制</strong>；本讲 3.2 的英美 1791 年案例解释<strong>遏制长什么样</strong>——&quot;当时是英国封锁美国纺织技术，现在是美国封锁中国芯片技术&quot;，&quot;角色发生了变化，政策本身不会发生变化&quot;。<strong>两讲合起来，是一套完整的&quot;遏制发生学&quot;。</strong></li><li><strong>↔ 05《有为＋有效市场（二）》</strong>：本讲留下的&quot;批评与回应&quot;＋&quot;调研案例&quot;，是第二讲的全部内容。读第二讲前应先读本讲的 3.9–3.10，否则会缺概念底座。</li><li><strong>↔ 06《中国崩溃论的账本》</strong>：本讲 3.8 的&quot;中国威胁论→见顶论→挤压论&quot;三轮演变，是第六讲的问题清单。第六讲是<strong>逐条算账</strong>，本讲是<strong>解释为什么要算账</strong>（&quot;他们每提出一个『中国某某论』背后都有一套完备的理论体系&quot;）。</li><li><strong>↔ 历史专题（轩逸）</strong>：轩逸讲的是大国兴衰的<strong>史实链</strong>（荷兰—英国—美国—中国），本讲讲的是同一条链的<strong>观念倒影</strong>——英国称霸时重商主义，英国成为世界工厂时自由贸易，美国追赶时搞产业政策，美国称霸时输出华盛顿共识。<strong>史实在轩逸那里，语法在张子彤这里。</strong></li><li><strong>↔ 宏观与市场（陈鹏）</strong>：陈鹏反复讲&quot;要看政策的实际约束，不要看表态&quot;；本讲给了一个极端的例证——<strong>同一批经济学家，08 年前后的文章&quot;好像不是一个人写的&quot;</strong>。两位讲者在这里是同一套怀疑方法论。</li><li><strong>↔ 投资行为学（陈晓丹）</strong>：讲者自曝&quot;七夕那天屏幕全是绿的&quot;、&quot;亏了 15%&quot;，并由此推出&quot;知识如果不能知行一体，就不是真知识&quot;。这一段可以直接接陈晓丹关于<strong>过度自信</strong>与<strong>能力圈</strong>的讨论——他实际上是用自己的账户做了一次现场实验。</li></ul>
+<hr>
+<h2 id="04-effective-market-1-21">八、一句话记住这一讲</h2>
+<blockquote><strong>经济学诞生时研究的是政府怎么管经济，不是市场怎么配资源；两千五百年来它只是在政府与市场之间来回摆——不是思想创造了时代，是时代选择了思想。而老子说的&quot;无为&quot;从来不是躺平，是&quot;因资而立功、推自然之势&quot;：没有私心、不瞎折腾、顺应规律——那正是今天说的&quot;有为政府&quot;。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

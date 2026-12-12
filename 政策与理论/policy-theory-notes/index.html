@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policy &amp; Theory Notes · 系列总图</title>
+<style>
+:root{--bg:#0e1116;--bg2:#151a22;--card:#1b212b;--line:#2b3442;--ink:#e8edf4;--dim:#98a4b5;
+  --faint:#6b7787;--accent:#d9a441;--accent2:#7fa7c9;}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#1d2530 0%,var(--bg) 55%) no-repeat,var(--bg);
+  color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:56px 28px 90px}
+header{border-bottom:1px solid var(--line);padding-bottom:34px}
+.home{display:inline-block;margin-bottom:18px;font-size:12.5px;color:var(--faint);text-decoration:none;
+  border-bottom:1px solid transparent;font-family:-apple-system,"Segoe UI",sans-serif}
+.home:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.kicker{font-size:12px;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;margin-bottom:14px;
+  font-family:-apple-system,sans-serif}
+h1{font-size:clamp(28px,4.2vw,44px);line-height:1.28;margin:0 0 16px;font-weight:600}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{color:var(--dim);max-width:760px;font-size:15.5px;margin:0}
+.meta{margin-top:22px;display:flex;gap:26px;flex-wrap:wrap;font-size:13px;color:var(--faint);
+  font-family:-apple-system,sans-serif}
+.meta b{color:var(--ink);font-weight:600}
+section{margin-top:60px}
+h2{font-size:13px;letter-spacing:.26em;color:var(--accent2);font-weight:600;text-transform:uppercase;
+  font-family:-apple-system,sans-serif;margin:0 0 26px;display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.tl-row{display:grid;grid-template-columns:150px 1fr;gap:26px}
+.tl-date{text-align:right;padding:24px 24px 24px 0;font-family:-apple-system,sans-serif;font-size:12.5px;
+  color:var(--faint);border-right:1px solid var(--line);position:relative}
+.tl-date b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
+.tl-date::after{content:"";position:absolute;right:-5px;top:32px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--accent)}
+.tl-body{padding:20px 0 20px 6px}
+.tl-body h3{margin:0 0 6px;font-size:19.5px;font-weight:600}
+.tl-body h3 a{color:inherit;text-decoration:none;border:0}
+.tl-body h3 a:hover{color:var(--accent)}
+.tl-body .sub{color:var(--accent);font-size:13px;font-family:-apple-system,sans-serif;margin-bottom:8px}
+.tl-body p{margin:0;color:var(--dim);font-size:14.5px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tool .n{font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--faint);margin-bottom:10px}
+.tool h4{margin:0 0 8px;font-size:16.5px;font-weight:600;color:var(--accent)}
+.tool p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.72}
+.tool .use{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint)}
+.wires{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.wire{background:var(--card);border-left:2px solid var(--accent2);border-radius:0 4px 4px 0;padding:20px 22px}
+.wire h4{margin:0 0 8px;font-size:15.5px;font-weight:600;color:var(--accent2)}
+.wire p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.72}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:-apple-system,"Segoe UI",sans-serif}
+th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);color:var(--faint);
+  font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+td{padding:11px 12px;border-bottom:1px solid #212832;color:var(--dim);vertical-align:top}
+td:first-child{color:var(--ink)}
+tr:hover td{background:#181e27}
+.concl{background:linear-gradient(135deg,#1b212b,#151a22);border:1px solid var(--line);border-radius:5px;padding:32px 34px}
+.concl ol{margin:0;padding-left:22px}
+.concl li{margin-bottom:14px;font-size:15px;color:var(--dim);line-height:1.8}
+.concl li:last-child{margin-bottom:0}
+.concl b{color:var(--ink)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.file{display:block;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:4px;
+  text-decoration:none;color:inherit;transition:.18s}
+.file:hover{border-color:var(--accent);transform:translateY(-2px)}
+.file .fn{font-size:14px;margin-bottom:4px}
+.file .fd{font-size:12px;color:var(--faint);font-family:-apple-system,sans-serif}
+footer{margin-top:76px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--faint);
+  font-family:-apple-system,sans-serif;line-height:1.8}
+@media(max-width:760px){.tools{grid-template-columns:1fr}.tl-row{grid-template-columns:1fr;gap:0}
+  .tl-date{text-align:left;border-right:none;border-bottom:1px solid var(--line);padding:16px 0 10px}
+  .tl-date::after{display:none}.wrap{padding:36px 18px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="home" href="../../首页.html">← 全部专题</a>
+  <div class="kicker">Trend Circle 2026 · Policy / Theory</div>
+  <h1>政策与理论 · <em>六讲</em>笔记</h1>
+  <p class="lede">张子彤的讲法是学院式的：先给概念谱系，再给历史数据，最后落到中国当下的政策选择。六讲从规划史、国企功能、大变局、政府与市场，一路走到对外部叙事的证伪，构成一套「读懂中国政策语言」的基础训练。</p>
+  <div class="meta">
+    <span>讲者 <b>张子彤</b></span>
+    <span>讲次 <b>6</b></span>
+    <span>跨度 <b>2026-05 → 2026-12</b></span>
+  </div>
+</header>
+<section><h2>讲次时间轴</h2><div class="tl-row">
+  <div class="tl-date"><b>01</b>2026-05-19</div>
+  <div class="tl-body">
+    <h3><a href="lectures/01-five-year-plans.html">从十五计划到十五规划</a></h3>
+    <div class="sub">2026-05-19 · 规划史</div>
+    <p>七十余年十四个五年，一条从计划到规划的退坡线</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>02</b>2026-06-23</div>
+  <div class="tl-body">
+    <h3><a href="lectures/02-state-owned-economy.html">国有经济的功能与定位</a></h3>
+    <div class="sub">2026-06-23 · 国企改革</div>
+    <p>国企不是效率问题，是功能问题</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>03</b>2026-07-28</div>
+  <div class="tl-body">
+    <h3><a href="lectures/03-century-change.html">百年未有之大变局的经济学解释</a></h3>
+    <div class="sub">2026-07-28 · 大变局</div>
+    <p>是什么、为什么、怎么办</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>04</b>2026-09-01</div>
+  <div class="tl-body">
+    <h3><a href="lectures/04-effective-market-1.html">有为＋有效市场（上）</a></h3>
+    <div class="sub">2026-09-01 · 思想溯源</div>
+    <p>从思想史找到政府与市场的第三条路</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>05</b>2026-10-20</div>
+  <div class="tl-body">
+    <h3><a href="lectures/05-effective-market-2.html">有为＋有效市场（下）</a></h3>
+    <div class="sub">2026-10-20 · 案例实践</div>
+    <p>把理论放进中国的地方政府案例里</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>06</b>2026-12-01</div>
+  <div class="tl-body">
+    <h3><a href="lectures/06-china-collapse.html">中国崩溃论的账本</a></h3>
+    <div class="sub">2026-12-01 · 证伪</div>
+    <p>三十年的预言，为什么一次次落空</p>
+  </div>
+</div></section>
+<section><h2>反复出现的四个分析工具</h2><div class="tools"><div class="tool"><div class="n">01</div><h4>先分清「计划」与「规划」</h4>
+      <p>一字之差，是约束性指标向预期性指标、指令向引导的退坡。</p><div class="use">十四个五年规划的文本比较</div></div><div class="tool"><div class="n">02</div><h4>功能先于效率</h4>
+      <p>评价国企、评价政策，先问它承担什么功能，再问它效率高不高。</p><div class="use">国企分类改革；战略性与公益性定位</div></div><div class="tool"><div class="n">03</div><h4>结构视角而非周期视角</h4>
+      <p>很多现象不是周期波动，而是发展阶段与要素结构变化的结果。</p><div class="use">大变局的经济学解释</div></div><div class="tool"><div class="n">04</div><h4>在思想史里找坐标</h4>
+      <p>讨论政府与市场，先回到思想源头，避免在口号层面互掷标签。</p><div class="use">有为政府＋有效市场的溯源</div></div></div></section><section><h2>六讲之间如何呼应</h2><div class="wires"><div class="wire"><h4>① 01 → 04/05：规划就是「有为」的文本证据</h4><p>规划史一讲给出的是中国式「有为」的操作记录：指标怎么定、怎么退、怎么引导。这为后面讨论有为政府提供了最硬的史料。</p></div><div class="wire"><h4>② 02 ↔ 05：国企与地方政府是同一套逻辑的两端</h4><p>国企承担功能性任务，地方政府承担发展性任务，都是「有效市场」里那个非市场的角色。</p></div><div class="wire"><h4>③ 03 → 06：大变局的国内账 vs 外部叙事</h4><p>第三讲从结构与阶段解释中国的处境，第六讲则是把外部那套「崩溃」预言逐条对账，一体两面。</p></div><div class="wire"><h4>④ 04 → 05：从思想溯源到案例实践</h4><p>上半讲立坐标，下半讲填案例，两讲合起来才是一个完整的论证。</p></div></div></section><section><h2>时间判断与预测</h2><table><thead><tr><th>主题</th><th>判断</th></tr></thead><tbody><tr><td>十五五</td><td>主线仍是科技自立与内需，指标更偏预期性</td></tr><tr><td>国企</td><td>分类考核继续细化，功能性任务权重上升</td></tr><tr><td>政府与市场</td><td>地方政府的产业组织者角色短期不会退出</td></tr><tr><td>外部叙事</td><td>「崩溃论」会继续以新名词周期性回潮</td></tr></tbody></table></section><section><h2>共同结论</h2><div class="concl"><ol><li><b>读政策先读文本。</b>指标的性质（约束性/预期性）比数字本身更能说明政策取向。</li><li><b>功能决定评价标准。</b>用纯利润率去考核承担战略功能的主体，结论必然是错的。</li><li><b>大变局是结构问题。</b>把它当周期波动，就会一直等一个不会来的回归。</li><li><b>崩溃论是叙事，不是预测。</b>它每十年换一套词，但账本从没算平过。</li></ol></div></section><section><h2>文件清单</h2><div class="files"><a class="file" href="index.html"><div class="fn">index.html</div><div class="fd">本页 · 系列总图</div></a><a class="file" href="README.html"><div class="fn">README.html</div><div class="fd">总纲 · 方法论与接点</div></a><a class="file" href="lectures/01-five-year-plans.html"><div class="fn">01 · 从十五计划到十五规划</div><div class="fd">2026-05-19</div></a><a class="file" href="lectures/02-state-owned-economy.html"><div class="fn">02 · 国有经济的功能与定位</div><div class="fd">2026-06-23</div></a><a class="file" href="lectures/03-century-change.html"><div class="fn">03 · 百年未有之大变局的经济学解释</div><div class="fd">2026-07-28</div></a><a class="file" href="lectures/04-effective-market-1.html"><div class="fn">04 · 有为＋有效市场（上）</div><div class="fd">2026-09-01</div></a><a class="file" href="lectures/05-effective-market-2.html"><div class="fn">05 · 有为＋有效市场（下）</div><div class="fd">2026-10-20</div></a><a class="file" href="lectures/06-china-collapse.html"><div class="fn">06 · 中国崩溃论的账本</div><div class="fd">2026-12-01</div></a></div></section>
+<footer>全部内容来自本地视频的离线语音转写（faster-whisper large-v3），未上传任何音视频到第三方服务。讲者口语中的同音异形错误已对可确定术语做校正；时间戳为视频播放时间，可用于回看核对。本笔记记录讲者观点与论证结构，不代表整理者立场。</footer>
+</div>
+</body>
+</html>
