@@ -204,6 +204,22 @@ article.doc th{background:var(--quote);font-weight:700;white-space:nowrap;font-s
 article.doc tr:last-child td{border-bottom:0}
 article.doc th:last-child,article.doc td:last-child{border-right:0}
 
+/* 时间码：等宽灰字，句中不折行 */
+article.doc .tc{
+  font-family:"Cascadia Mono","IBM Plex Mono",Consolas,monospace;
+  font-size:.88em;color:var(--faint);white-space:nowrap;letter-spacing:.01em;
+}
+/* 提示块：note 口径与免责 / tip 延伸 / warn 风险 */
+article.doc .note,article.doc .tip,article.doc .warn{
+  margin:20px 0;padding:14px 18px;background:var(--quote);
+  border-left:3px solid var(--accent2);border-radius:0 3px 3px 0;
+  font-size:calc(var(--read) - 2px);line-height:1.85;color:var(--dim);
+}
+article.doc .tip{border-left-color:var(--accent)}
+article.doc .warn{border-left-color:#b4553f}
+article.doc .note b,article.doc .tip b,article.doc .warn b{color:var(--ink);font-weight:700}
+article.doc .note p:last-child,article.doc .tip p:last-child,article.doc .warn p:last-child{margin-bottom:0}
+
 /* doc pager —— 底部上/下一讲：不着卡的极简链接，hover 才浮出底色 */
 .pager{max-width:976px;margin:28px auto 0;padding:16px 12px 4px;display:flex;gap:8px;
   border-top:1px solid var(--line)}

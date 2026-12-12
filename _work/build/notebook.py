@@ -182,6 +182,12 @@ a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 .tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
   color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
 .nw{white-space:nowrap}
+.note,.tip,.warn{margin:22px 0;padding:14px 18px;background:var(--quote);
+  border-left:3px solid var(--accent2);border-radius:0 3px 3px 0;
+  font-size:15px;line-height:1.85;color:var(--dim)}
+.tip{border-left-color:var(--accent)}
+.warn{border-left-color:#b4553f}
+.note b,.tip b,.warn b{color:var(--ink);font-weight:700}
 .toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
 .toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
   font-family:-apple-system,"Segoe UI",sans-serif}
