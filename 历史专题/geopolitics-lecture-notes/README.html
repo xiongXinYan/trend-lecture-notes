@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>总纲 · Geopolitics Lecture Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="index.html">总图</a><span class="sep">/</span><a href="README.html">总纲</a>
+  <span class="sep">/</span><span>总纲</span>
+  <span class="nav"></span>
+</div></div>
+<main>
+<h1 id="doc-1">Geopolitics Lecture Notes · 国际关系系列讲义笔记</h1>
+<blockquote>本仓库整理一位讲者（轩逸）自 2026 年 5 月起连续主讲的国际关系系列专题。 目的不是罗列六个国家，而是记录这些讲座为什么构成<strong>一套框架</strong>，而不是若干个孤立的国别分析。</blockquote>
+<hr>
+<nav class="toc"><div class="t">目录</div><ol><li><a href="#doc-2">目录</a></li><li><a href="#doc-3">这是什么</a></li><li><a href="#doc-4">方法论底座：三件工具</a></li><li><a href="#doc-5">系列骨架：康波阶梯</a></li><li><a href="#doc-6">各讲之间如何呼应</a></li><li><a href="#doc-11">如何阅读</a></li><li><a href="#doc-12">仓库结构</a></li><li><a href="#doc-14">来源与可信度说明</a></li><li><a href="#doc-15">更新日志</a></li></ol></nav>
+
+<h2 id="doc-2">目录</h2>
+<ul><li>[这是什么](#这是什么)</li><li>[方法论底座](#方法论底座三件工具)</li><li>[系列骨架](#系列骨架康波阶梯)</li><li>[各讲之间如何呼应](#各讲之间如何呼应)</li><li>[如何阅读](#如何阅读)</li><li>[仓库结构](#仓库结构)</li><li>[来源与可信度说明](#来源与可信度说明)</li><li>[更新日志](#更新日志)</li></ul>
+<hr>
+<h2 id="doc-3">这是什么</h2>
+<p>这是一个<strong>讲座笔记库</strong>，包含：</p>
+<ul><li>每个专题一份单讲笔记（<code>lectures/</code>）</li><li>提炼各讲共性的方法论与接线关系（本文件）</li><li>术语表与带时间戳的分段文字稿（<code>appendix/</code>）</li><li>一份可视化总图（<code>index.html</code>）</li></ul>
+<p><strong>当前收录的讲次</strong>（数量将随补充而变化，以上表为准）：</p>
+<div class="tw"><table><thead><tr><th>序</th><th>讲次</th><th>日期</th><th>时长</th><th>主题</th></tr></thead><tbody><tr><td>01</td><td>伊朗</td><td><span class="nw">2026-05-26</span></td><td>116 分钟</td><td>工具与方法论的地基</td></tr><tr><td>02</td><td>日本</td><td><span class="nw">2026-06-30</span></td><td>110 分钟</td><td>无人负责体制</td></tr><tr><td>03</td><td>俄乌</td><td><span class="nw">2026-08-04</span></td><td>141 分钟</td><td>三方各自算计</td></tr><tr><td>04</td><td>移民及白人</td><td><span class="nw">2026-09-08</span></td><td>124 分钟</td><td>1968 总开关</td></tr><tr><td>05</td><td>中期选举</td><td><span class="nw">2026-10-13</span></td><td>127 分钟</td><td>五个议题标签</td></tr><tr><td>06</td><td>法国</td><td><span class="nw">2026-11-03</span></td><td>123 分钟</td><td>1789 时刻</td></tr><tr><td>07</td><td>中期选举之后</td><td><span class="nw">2026-11-24</span></td><td>62 分钟</td><td>特朗普阵营内部的裂纹</td></tr></tbody></table></div>
+<blockquote>新增讲次时，只需在 <code>lectures/</code> 下添加 <code>NN-slug.md</code>，并在上表补一行；正文其余部分不含数量依赖。</blockquote>
+<hr>
+<h2 id="doc-4">方法论底座：三件工具</h2>
+<p>讲者在第一讲开头就先声明：<strong>&quot;国际关系不是事实，是看待事实的工具。&quot;</strong> 同一堆事实，换工具就有不同结论。这是理解全部讲次的第一把钥匙。</p>
+<div class="tw"><table><thead><tr><th>工具</th><th>核心命题</th><th>典型用法</th></tr></thead><tbody><tr><td><strong>现实主义</strong></td><td>决定国家地位的是工业能力、资源、生产能力，以及<strong>使用这些能力的意图与组织</strong>，与政体无关</td><td>伊朗&quot;具备超级大国实力&quot;；日本&quot;体量不够却无主权&quot;；阿联酋&quot;库存外包，意愿不在自己手里&quot;</td></tr><tr><td><strong>自由主义</strong>（经济学/贸易秩序视角）</td><td>谁在维持秩序、谁在破坏秩序、成本由谁承担</td><td>伊朗是贸易秩序中的&quot;负面国家&quot;；西方&quot;去工业化&quot;是拆解意识形态压力的策略，而非愚蠢</td></tr><tr><td><strong>马克思主义</strong>（列宁主义视角）</td><td>康德拉季耶夫长波（约 60 年）决定革命窗口；全球化受益方必然生产出自己的掘墓人</td><td>各讲共用的骨架（见下节）</td></tr></tbody></table></div>
+<p>讲者自述是<strong>&quot;彻头彻尾的列宁主义者&quot;</strong>，并强调现实主义是常用工具，理由直白：<strong>&quot;越接近康波节点，现实主义就越好用&quot;</strong>——因为此时人们不再看愿景，只看库存。</p>
+<hr>
+<h2 id="doc-5">系列骨架：康波阶梯</h2>
+<p>各讲看似分属不同地区，其实都在回答同一个问题：<strong>1991 年建立的这套秩序，正在怎么散架，散架到哪一步了。</strong></p>
+<pre><code>1789 革命 ──1815 维也纳体系
+1848 革命 ──1878 柏林会议
+1917 革命 ──1945 联合国体系
+1968 革命 ──1991 苏联解体 / 华盛顿共识   ← 我们活在这一格
+        └── 2028 前后？                  ← 各讲都在描述这一段的裂解</code></pre>
+<p><strong>贯穿性的关键推论</strong>：</p>
+<ol><li><strong>1968 年是分水岭。</strong> 中国输出&quot;世界各民族一律平等&quot;，苏联输出无产阶级革命，两大意识形态压力迫使西方做了两件事：给少数族裔法律地位 + <strong>把工人阶级&quot;消灭掉&quot;</strong>（去工业化）。这一步不是&quot;西方人傻&quot;，而是被逼出来的拆招。</li><li><strong>去工业化的后果</strong>，就是移民一讲的核心：白人无产阶级变成&quot;无用阶级&quot;，成为排外民粹的土壤；同时全球化的成本由地下社会（器官、毒品、人口走私）垫付。</li><li><strong>1991 年的胜利是未消化完的胜利。</strong> 苏联解体释放出极廉价劳动力，西方在此基础上金融化到 2008 年顶点；代价是<strong>系统性地否定自己的殖民地历史</strong>，让白人产生负罪感——这是今天&quot;白人身份危机&quot;的思想起点。</li><li><strong>2008 年是可修复的，2016 年没有修复。</strong> 伯南克的资产负债表修复方向&quot;全对&quot;，但在 2013→2015 的政治压力下被打断，特朗普上台彻底堵死这条路。</li><li><strong>2028 年前后是康波底。</strong> 这一轮的革命窗口已打开（法国街头、美国内战化、日本右转、伊朗内爆）。</li></ol>
+<hr>
+<h2 id="doc-6">各讲之间如何呼应</h2>
+<h3 id="doc-7">一条总纲</h3>
+<p>中期选举一讲里最锋利的一句，实际上解释了全部讲次：</p>
+<blockquote>&quot;现在是世界秩序在支配美国，而不是美国在支配世界秩序。&quot;</blockquote>
+<div class="tw"><table><thead><tr><th>讲次</th><th>表面在讲什么</th><th>实际在说明&quot;秩序如何支配这个国家&quot;</th></tr></thead><tbody><tr><td>伊朗</td><td>美伊战争</td><td>一个具备超级大国实力的国家，恰处在康波革命节点上，战争结果会改写中东国境线</td></tr><tr><td>日本</td><td>日本右转</td><td>无主权 + 体量不足 + 秩序震荡 → 只能由&quot;一小撮不理智的激进者&quot;替全社会做选择</td></tr><tr><td>俄乌</td><td>战争走向</td><td>真正决定结局的是美国四派、俄国三派、欧盟一派的内部算计</td></tr><tr><td>移民及白人</td><td>足球与人口</td><td>全球化把&quot;人&quot;也工业化了；移民问题不是因，是全球化成本的外部化</td></tr><tr><td>中期选举</td><td>一场选举</td><td>选举结果不改变美国走向，因为基本面（内战 + 外战合流）已定</td></tr><tr><td>法国</td><td>街头运动</td><td>财政危机 → 左右极端化 → 1789/1917 式而非 1848/1968 式的革命</td></tr></tbody></table></div>
+<h3 id="doc-8">三组横向接线</h3>
+<p><strong>① 伊朗 ↔ 俄乌：2023-10-07 的真正起点</strong></p>
+<p>伊朗一讲提出一个被主流叙事忽略的判断：哈马斯在 2023-10-07 之前访问过莫斯科，真主党与伊朗官员也访问过莫斯科，而那天恰是普京生日。讲者倾向于把这次袭击理解为<strong>俄罗斯在战场承压时开辟第二战场</strong>。俄乌一讲从另一侧补全：普京 2014 年之后做了三手准备，三股势力彼此传递了&quot;乌克兰不堪一击&quot;的错误信息。<strong>两个战场是同一个压力系统的两个出口。</strong></p>
+<p><strong>② 日本 ↔ 俄乌：同一种&quot;无人负责体制&quot;</strong></p>
+<p>日本：90% 时间极度保守，1% 时间由激进者推动剧变。俄乌：统俄党、大陆军、皇俄三股力量各自为政，&quot;每个人都做好自己的事&quot;，最后没人真正决定。讲者称之为&quot;日本式的决策瘫痪在俄国重演&quot;。</p>
+<p><strong>③ 移民及白人 ↔ 法国：1968 的两个分支</strong></p>
+<p>移民一讲的框架（1968 → 去工业化 → 无用阶级 → 身份危机）在法国一讲收到具体账单：财政危机 → 教育削减 → 中学生上街 → 工会 → 黄马甲 → 极左极右同时起飞。<strong>同一个 1968，在美国表现为 MAGA 与万斯，在法国表现为梅朗雄与勒庞。</strong></p>
+<h3 id="doc-9">共同的&quot;预言坐标&quot;</h3>
+<div class="tw"><table><thead><tr><th>讲次</th><th>时间判断</th></tr></thead><tbody><tr><td>伊朗</td><td>&quot;五年之内可以看到中东国境线的颠覆性冲击&quot;</td></tr><tr><td>日本</td><td>&quot;这一天（中日摊牌）必然会发生，且拖的时间不会太长&quot;</td></tr><tr><td>俄乌</td><td>&quot;最先出事的应该是美国&quot;；&quot;27 年前后有一种毛骨悚然的感觉&quot;</td></tr><tr><td>移民及白人</td><td>&quot;1968 + 60 = 2028，前后就会出现转折&quot;</td></tr><tr><td>中期选举</td><td>&quot;中期选举不决定两年后的大选，基本面才决定&quot;</td></tr><tr><td>法国</td><td>&quot;这一波更接近 1789 和 1917，而不是 1848 和 1968&quot;</td></tr></tbody></table></div>
+<p>不同的地区，多次指向同一个窗口：<strong>2027–2028</strong>。</p>
+<h3 id="doc-10">共同的结论（讲者本人的收束）</h3>
+<ol><li><strong>中国是唯一没有下场的大国。</strong> &quot;这场大洗牌中中国一定是最有实力、最有信心活到最后的。&quot;</li><li><strong>机遇大于风险，但代价必须说清楚。</strong> &quot;抗日战争对中华民族是利好，但谁也不想再来一次。&quot;</li><li><strong>对个人的要求只有一句</strong>：不下牌桌、卡住位置、不犯大错。</li><li><strong>方法上：远离碎片化信息，建立体系化的判断框架。</strong></li></ol>
+<hr>
+<h2 id="doc-11">如何阅读</h2>
+<ul><li><strong>第一遍</strong>：按讲次顺序读，因为讲者会在后续讲次里不断回指前面的框架。</li><li><strong>第二遍</strong>：按主题读。例如&quot;康波&quot;一条线可以串起全部讲次；&quot;白人工人阶级&quot;一条线可以串起移民、法国、中期选举三讲。</li><li><strong>单讲笔记的统一模板</strong>：讲座定位 / 核心命题 / 论证主线（带时间戳）/ 关键概念与自创术语 / 讲者的判断与预测 / 未展开与留白 / 与其他讲次的接点。</li></ul>
+<hr>
+<h2 id="doc-12">仓库结构</h2>
+<pre><code>geopolitics-lecture-notes/
+├─ index.html                      ← 可视化总图（建议从这里进入）
+├─ README.md / README.html         ← 本文件：总纲
+├─ LICENSE-NOTES.md / .html        ← 内容立场与使用边界声明（请先读）
+├─ lectures/
+│  ├─ 01-iran.md / .html
+│  ├─ 02-japan.md / .html
+│  ├─ 03-russia-ukraine.md / .html
+│  ├─ 04-immigration-and-whites.md / .html
+│  ├─ 05-midterms.md / .html
+│  └─ 06-france.md / .html
+└─ appendix/
+   ├─ glossary.md / .html          ← 术语表与自创概念索引
+   └─ transcripts/                 ← 带时间戳的分段文字稿（审校用）
+      ├─ 01-iran.txt
+      ├─ 02-japan.txt
+      ├─ 03-russia-ukraine.txt
+      ├─ 04-immigration-and-whites.txt
+      ├─ 05-midterms.txt
+      └─ 06-france.txt</code></pre>
+<h3 id="doc-13">两种阅读格式</h3>
+<p>每份笔记同时提供 <strong>Markdown</strong> 与 <strong>HTML</strong> 两个版本，内容一一对应：</p>
+<div class="tw"><table><thead><tr><th>用途</th><th>建议打开</th></tr></thead><tbody><tr><td>在线浏览、GitHub 内查看</td><td><code>.md</code>（GitHub 自动渲染）</td></tr><tr><td>离线阅读、打印、手机看</td><td><code>.html</code>（单文件、无外部依赖，双击即开）</td></tr></tbody></table></div>
+<p>HTML 版带有本讲目录、上一讲/下一讲导航与统一排版，并在页脚标注内容立场。若两者不一致，<strong>以 <code>.md</code> 为源文件</strong>（HTML 由 Markdown 生成）。</p>
+<p><code>appendix/transcripts/</code> 保留原始转写（仅做标点与分段处理），用于核对笔记中的时间戳与引述；它不是逐字稿校对版，<code>[NNNm]</code> 为块起始时间标记。</p>
+<hr>
+<h2 id="doc-14">来源与可信度说明</h2>
+<ul><li>全部内容来自对本地视频的<strong>离线语音转写</strong>（faster-whisper small 模型，中文，VAD 分段），未上传任何音视频到第三方服务。</li><li>讲者的口语表达存在大量同音异形错误（如&quot;立宪运动&quot;被识别为&quot;历县运动&quot;、&quot;轩逸&quot;被识别为&quot;宣义/宣议&quot;）。笔记中对<strong>可确定的术语已做校正</strong>，其余保留原样并在上下文中标注。</li><li>时间戳为视频播放时间，可用于回看核对。</li><li><strong>本仓库记录的是讲者的观点与论证结构，不代表整理者的立场</strong>，详见 <code>LICENSE-NOTES.md</code>。</li></ul>
+<hr>
+<h2 id="doc-15">更新日志</h2>
+<div class="tw"><table><thead><tr><th>日期</th><th>变更</th></tr></thead><tbody><tr><td><span class="nw">2026-11-15</span></td><td>初版：收录 01–06 六讲笔记、总纲、术语表、分段文字稿与总图</td></tr><tr><td><span class="nw">2026-11-15</span></td><td>新增 HTML 阅读版：六讲笔记、总纲、术语表、使用声明均为双格式（.md + .html）</td></tr><tr><td><span class="nw">2026-11-24</span></td><td>新增 07《中期选举之后》（62 分钟），系列扩为七讲</td></tr><tr><td><span class="nw">2026-12-12</span></td><td>讲者署名全库统一为「轩逸」；补第 07 讲的转写对照说明；与其余四册合并为 <code>趋势课程笔记总集.html</code>（单文件阅读器）</td></tr></tbody></table></div>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>
