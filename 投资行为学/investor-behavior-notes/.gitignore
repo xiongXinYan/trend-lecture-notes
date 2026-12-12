@@ -1,0 +1,17 @@
+# QA / 截图等过程产物
+qa/
+
+# 原始转写与语料（中间产物，体积大且含逐字稿，不入库）
+raw/
+corpus/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

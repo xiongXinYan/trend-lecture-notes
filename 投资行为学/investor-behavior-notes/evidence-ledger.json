@@ -1,0 +1,1085 @@
+{
+ "session_id": "invest-behavior-20261115",
+ "course": "投资行为学（趋势知识圈儿，6 讲）",
+ "source": "本地视频离线 ASR（faster-whisper large-v3），未上传音视频",
+ "quote_policy": "timecode 与 quote 均取自转写原文段落，逐字可核验",
+ "nodes": [
+  {
+   "id": "N01",
+   "title": "心理账户的定义",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:22:27",
+    "quote": "心理账户呢,就是相对于真实账户而言。那么它的英文呢,叫Mental Accounting。有人翻译是心理会计,这个翻译绝对是错的。就是怎么讲呢,就是他那个中文没学好吧。那么什么是心理账户呢?稍等一下。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N02",
+   "title": "计算器实验：低单价组70%愿走10分钟",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:31:20",
+    "quote": "生做实验的结果是50名学生里面在第一组有70%的人愿意去另外一个商店为150块钱的计算器省50块钱。那么第二组50名学生只有30%的愿意去另外一家商店为1250元的假课节约50元。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N03",
+   "title": "电影票实验：丢票组54%不再买票",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:33:24",
+    "quote": "生参加,那么第一组就是200个实验者中有54%的人表示丢了电影票以后就不想再买电影票看电影了。第二组是200名实验者中有90%的人觉得丢了钱,我还愿意再花100块钱去看电影,不愿意为电影票账户开支200块钱。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N04",
+   "title": "从众行为定义",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:41:28",
+    "quote": "从众行为是指人们改变自己的观念或行为,使之与群体相一致的心理倾向。远古时期,食物和知识都特别匮乏时,祖先必须团结一致,才能抵抗外敌入侵。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N05",
+   "title": "阿希实验：75%至少一次从众",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:45:45",
+    "quote": "里面有123个被试者中所做的回答,大概有75%的人至少出现过一次从众行为,就是跟着别人错。那么有5%的人坚持是一错到底,跟着大部队一错到底,只有25%的人保持了独立性,就是没有发生从众行为,至死之中都是对的。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N06",
+   "title": "斯坦福监狱实验六天终止",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:46:08",
+    "quote": "盖。我还想跟大家讨论一个实验,就是著名的斯坦福监狱实验。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N07",
+   "title": "驾驶水平实验：美国93%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "00:59:19",
+    "quote": "水平实验的结果就非常的直观。在美国有高达93%的驾驶员认为自己的驾驶技术是高于平均水平的。那么在瑞典做这个实验,这个比例就达到了69%。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N08",
+   "title": "DK实验：最差25%自评60%-70%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "01:01:58",
+    "quote": "以为是聪明的人容易过度自信哈。最后结果是能力最差的25%真实水平倒数,却普遍认为自己处于60%到70%的水平。高幅度的,就说高估的幅度呢是最大的,也就是说能力越低,高估越夸张。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N09",
+   "title": "换手率性别差异",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "01:08:10",
+    "quote": "过度交易的倾向明显高于女性,男性投资者换手率要比女性高26%,单身男性和单身女性比又高了很多,单身男性比单身女性换手率高了33%。所以根据刚才讲的,其实简单的说就是单身男性过度自信的程度更高,而单身女性过度自信的程度是最"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N10",
+   "title": "证实偏差定义",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "01:08:39",
+    "quote": "成一个意志较强的假设或者信念的时候,人们倾向于不关注那些"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N11",
+   "title": "四类偏差与应对总结",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "13.【趋势知识圈儿】 2026年7月21日  投资行为决策解析.mp4",
+    "timecode": "01:13:05",
+    "quote": "面信息赋予更高的权重。我们统一复习一下,心理账户就是讲学会统一看待自己的每一笔资金。"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N12",
+   "title": "心理偏差与心理偏好的区别",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:15:54",
+    "quote": "心理偏差,这一次讲四种心理偏好。上次讲的心理偏差是人的大脑在处理信息的时候稳定重复出现的判断扭曲、偏离理性的基准。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N13",
+   "title": "禀赋效应定义",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:16:56",
+    "quote": "并附效应起了一个副标题,就是我不能忍受失去已经拥有的。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N14",
+   "title": "损失负效用约2.5倍",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:20:00",
+    "quote": "2.5倍。用在投资中,也就是失去100万的痛苦是赚取100万快乐的2.5倍。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N15",
+   "title": "咖啡杯实验三组报价",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:22:56",
+    "quote": "要等价的现金。那么实验的结果就是第一组,卖价的中位数是"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N16",
+   "title": "笔与巧克力实验",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:25:29",
+    "quote": "的时候,初始得到笔的学生有超过一半,就是56%仍然选择笔,得到代金券的学生有24%选择笔。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N17",
+   "title": "后悔厌恶：作为与不作为",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:37:57",
+    "quote": "更痛苦了,所以后悔厌恶比损失厌恶更痛苦,后悔厌恶又包括做一件事情的后悔和不做一件事的后悔,PPT上我是这么写的,就是作为的后悔和不作为的后悔。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N18",
+   "title": "处置效应的责任归属机制",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:44:22",
+    "quote": "希望回本,避免兑现后悔。如果这个建议呢,你买卖的建议是别人给的呢,亏了就可以怪别人,处置效应就会弱很多,自己全权决策呢,效果就会被显著的强化。第二个呢是从众行为,跟随大众决策呢,即使亏损了也可以将原因呢归于市场而不是自己"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N19",
+   "title": "纯接触效应实验",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:50:57",
+    "quote": "人物的好感程度的联系。实验的结果呢,就是接触次数对好感度的影响是正相关的。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N20",
+   "title": "本土偏差：基金经理最看好本国",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:55:33",
+    "quote": "角线上,也就是我标红的这条线上,就发现了所有国家的基金经理都最看好本国市场下一年度的表现,这肯定是不对的。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N21",
+   "title": "时间偏好与双曲线贴现",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "00:59:52",
+    "quote": "人在计算心理贴线率的时候,是按双曲线来预测效应值的。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N22",
+   "title": "超额收益无持续性则为噪声",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "01:04:38",
+    "quote": "就是如果一个人的超额收益没有持续性,那么他过去的业绩就是噪声,其实噪声也就是说不代表他的投资能力。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N23",
+   "title": "三种套利方法",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "01:08:55",
+    "quote": "盘子里的蛋糕,这样的市场才是健康的。那么金融市场套利的方法呢,其实总结下来,那就无外乎有三种。第一种叫跨市场套利,同一个标的,在不同市场存在价差,我们就低买高卖。逻辑就是同样的资产,逻辑在于同样的资产,不同市场的定价是不"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N24",
+   "title": "回撤控制：不乱动与分散",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "18.【趋势知识圈儿】 2026年8月25日 知易行难：投资中的偏好解析.mp4",
+    "timecode": "01:16:09",
+    "quote": "我在很好的控回撤,你知道我的秘诀是什么?我的秘诀是我就没有动,我就一下都没有动,没交易,当然有些非常厉害,市场上有些厉害的交易高手,我见过两个,举两个例子,一个是自己,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N25",
+   "title": "有效市场精确表述",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:07:58",
+    "quote": "但是你赚到的钱应该刚好等于你承担的风险给你的回报,你不可能靠读公开信息、系统性的、持续性的赚到比这个多的钱。很多朋友会想这么一个问题,就是那巴菲特怎么解释呢?巴菲特本人就是有效市场假说最大的反例,一个人50年跑赢了指数,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N26",
+   "title": "三道裂缝：有限理性/前景理论/行为实证",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:11:12",
+    "quote": "特·西蒙,他问了一个特别朴素的问题,他说人的脑子哪有那么大的算力啊,我们连晚饭吃什么都要想十分钟,凭什么瞬间能处理所有的信息,算出最优解?那么西蒙的答案是,人不是找最优解,人是找满意解,就是够用就好了。他给这个状态起了一"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N27",
+   "title": "三层次有效市场",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:12:29",
+    "quote": "年,那么法马在1970年把有效市场猜成了三种形式。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N28",
+   "title": "有效市场悖论",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:15:25",
+    "quote": "茨,提出了有效市场悖论,他们的结论就是,市场不可能百分之百有效,它必须有一些缝隙,让信息收集者能够赚到钱,才有人去收集去研究,把价格推到合理的位置。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N29",
+   "title": "三次同向踩踏案例",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:16:43",
+    "quote": "全相反的答案。2007年8月美国华尔街的程序化交易危机,当时我们还不叫量化,叫程序化交易。那几年华尔街最聪明的一批人都在做统计套利,用因子模型找被错误定价的股票。那么2007年8月中旬的时候,华尔街各大量化基金同步亏损。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N30",
+   "title": "信息差二维图与黄金区",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:21:23",
+    "quote": "价值越低。左边这个浅黄色的地方我们管它叫信息差的黄金区,它在哪呢?它在市场有效性比较低的地方。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N31",
+   "title": "异象三条认定标准",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:26:49",
+    "quote": "种收益规律。注意这句话里面有三个词,就是没有办法解释,很难解释,然后统计上是显著的,而且长期反复出现。这三个词一个也不能少,为什么不能少呢?因为这里有三个判断标准,缺一条就不能叫异象了。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N32",
+   "title": "CAPM 单因子公式",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:32:28",
+    "quote": "译一下。翻译一下,就是一只股票的收益率,一只股票的预期收益等于无风险利率。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N33",
+   "title": "Banz 1981 规模效应",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:37:45",
+    "quote": "市值最大的一组股票每年的风险调整后的收益高出约3%到4%,这就是历史上第一个被系统记录的股票市场的异象,就离1964年大概过了17年,在1981年的时候。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N34",
+   "title": "FF1992：每月0.74%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:40:56",
+    "quote": "值最大的10%的股票平均收益率要高,而且每个月高出0.74%,一年有12个月呢,所以这个算下来不得了,也就是说市值最小的10%的那些股票比最大的10%的股票每年风险调整后大约多赚多少呢,也就是0.74乘以12是9%左右。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N35",
+   "title": "Siegel：9.84% vs 13.83%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:42:22",
+    "quote": "大的10%的股票呢,年付和收益率呢,达到9.84%。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N36",
+   "title": "低PB组五年后年化高12.7%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:55:25",
+    "quote": ",低市净率组仍然比高市净率组的年化收益率高出12.7%。究竟是什么原因让市净率能够预测公司股票未来的走势呢?"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N37",
+   "title": "A股规模效应来源：壳价值+散户炒小",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:48:01",
+    "quote": "是小公司风险高,流动性差。中国很大一块是制度性的壳价值,加这个散户炒小炒新。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N38",
+   "title": "中国三因子：PE+规模",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "00:57:18",
+    "quote": "他们把市净率因子改成了市盈率因子,那么大家也很熟悉市盈率了,市盈率作为价值因子,它的效果显著的更好。所以你在A股过多的研究市净率容易踩坑,就是为什么国内量化圈现在更经常的用2019年的中国三因子模型,也就是刘嘉南的三因子"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N39",
+   "title": "四因子模型",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "01:02:52",
+    "quote": "卡哈特加进了第四个因子,就是动量因子,那么做多过去12个月的赢家做空输家,也就是做多过去12个月上涨的股票,做空12个月下跌的股票,抓的就是惯性。我在公式笔下加上了翻译,就是超额收益左边,等号的左边是超额收益,等于α。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N40",
+   "title": "没有永恒圣杯",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "23.【趋势知识圈儿】 2026年9月29日 那些非理性时刻.mov",
+    "timecode": "01:09:28",
+    "quote": "地方了。落到投资上主要就是两点,一个就是没有永恒的圣杯,每一个异象曾经都是真金白银的机会,一旦被很多人发现及应用,往往很快就没了。"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N41",
+   "title": "日历效应为何算异象",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:06:34",
+    "quote": "到开篇提到的有效市场假说。如果市场有效,公开可重复的时间规律就不应该持续带来超过收益。那么时间本身不是上市公司的盈利、订单、技术突破这类有价值的信息,它只是一个日历上的刻度。理论上投资者不应该单纯因为今天是周一,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N42",
+   "title": "异象三道关卡",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:10:54",
+    "quote": "绝大多数都是事后诸葛亮,想成为正经的异象必须满足三个条件,第一个就是显著的超额收益,要求在统计上很显著,并且能够长期反复出现,不能只是少数几次行情。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N43",
+   "title": "异象生命周期与衰减三分之一",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:15:02",
+    "quote": "之后发现呢,论文公开发表之后,异象收益呢平均衰减约三分之一。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N44",
+   "title": "四大分类：月份/星期/节日/时段",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:08:33",
+    "quote": "面属于大家感觉很玄的一类。我们把日历效应分成四大类,刚好对应四个时间维度。第一类叫月份效应。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N45",
+   "title": "一月效应数据",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:17:18",
+    "quote": "到2004年的长周期,这个是103年了,一月份的平均收益率是1.1%,其余一月份就是"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N46",
+   "title": "一月效应约等于小盘股一月效应",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:20:27",
+    "quote": "近似等于小盘股的一月效应,它和我们之前讲过的规模效应是深度的纠缠在一起的。当年的半子发现小市值超额收益,其中很大一部分超额收益其实集中发生在一月。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N47",
+   "title": "一月晴雨表准确率84%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:25:40",
+    "quote": "1950年至今,那么这套晴雨表信号的历史整体准确率是84%,那么这么多年里面大概仅仅只有12次预判出错,如果一月份收涨,那么这一年全年最终收涨的历史概率达到79%,不只是涨跌的方向有差异,那么收益的幅度上也是有明显的区别"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N48",
+   "title": "一月三件套90.6%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:28:07",
+    "quote": "号共振的时候,全年上涨的历史概率竟然达到90.6%。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N49",
+   "title": "五月卖出收益对比",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:30:27",
+    "quote": "率的一个对比。11月到次年的4月这一段,平均收益率是7.1%,而5月到10月,它的平均收益率是1.8%,两者收益差距接近4倍。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N50",
+   "title": "A股四个关键词",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:34:48",
+    "quote": "股的日历效应的底层驱动概括为四个关键词,农历、信贷、财报和政策。A股的时间节率是一套由本土制度和宏观周期共同塑造出来的体系。农历春节的假期节奏,银行信贷投放的季节性,上市公司强制财报披露的时间表以及重要政策会议的时间窗口"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N51",
+   "title": "A股2月胜率与中位数",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:49:17",
+    "quote": "24年万德权A每个月的正收益概率。2月的胜率接近70%,是全年最高,收益的中位数也接近3%,对应我们。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N52",
+   "title": "A股4月中位数-1.44%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:50:00",
+    "quote": "收益中位数是负的1.44%,刚好对应年报一季报的大线。然后我们再看后面,10月和11月胜率就接近66.7%,属于年末的次强窗口,收益的中位数是2.12%,也就是大家常说的年末的反弹。到了年底,机构会重新布局来年的主线。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N53",
+   "title": "A股10-11月胜率66.7%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:50:00",
+    "quote": "。然后我们再看后面,10月和11月胜率就接近66.7%,属于年末的次强窗口,收益的中位数是2.12%,也就是大家常说的年末的反弹。到了年底,机构会重新布局来年的主线。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N54",
+   "title": "财报披露截止日",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:44:25",
+    "quote": "正式的财报全部板块的强制披露。那么4月30号是所有板块年报、一季报强制披露的截止日。8月31号是所有板块中报的强制披露的截止。10月31号呢,也就是刚刚过去的那个10月31号,我们现在是11月的10号,那么10月31号所"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N55",
+   "title": "业绩真空期与披露期",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:44:53",
+    "quote": "了那么基于这一套披露规则呢全年自然切分为两种不一样的市场环境一边是业绩真空期就是涂上浅灰色的那个区域也就是二到三月五到六月九月十一月和十二月嗯就是思总呢就之前想让我把这个课呢"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N56",
+   "title": "春季躁动领涨风格即全年主线",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:54:26",
+    "quote": "报告的一个主线,就是春季躁动的领涨风格,往往是全年的主线风格。什么叫风格?就是什么样的股票,哪个板块在涨?比起看指数涨多少,观察节后领涨的这个板块,信息量会大很多。我们看几个A股市场,回顾那个部分,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N57",
+   "title": "周四效应与T+1解释",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:56:51",
+    "quote": "我们看数据,周四平均日收益率是负的0.08%,上涨概率只有45%。长期统计下来,周四是A股一周里面偏弱的一天。很多交易者戏称它叫法定砸盘日。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N58",
+   "title": "四个来源框架",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "00:59:30",
+    "quote": "下来我们看下一页。那么日历效应呢,一共就四个来源,每一类呢都对应一套呢可以观测的市场的节律。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N59",
+   "title": "正确用法：先验概率+胜率地图+风格信号",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "01:01:25",
+    "quote": "它的痕迹。我们在应用的时候,首先就要把它当成一种鲜艳概率,不要直接把它当成最终的结论,哪怕是一个规律。"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N60",
+   "title": "不能怎么用：扣成本、不外推",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "28.【趋势知识圈儿】 2026年11月10日 神奇的日历效应：市场的时间密码.mp4",
+    "timecode": "01:02:35",
+    "quote": "怎么用。就是日利效应在统计上它是显著的,不等于可以稳定的持续盈利,一定要扣成本,以后再看收益。比如说像黑色星期四这种,"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N61",
+   "title": "规模数据24到117万亿",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:08:27",
+    "quote": "融危机,市值有所下跌,到09年底的时候是24万亿市值,2015年翻了一倍,53万亿市值,到2021年又翻了一倍,96万亿市值,到2026年,现在吧,也就是5月份的时候是117万亿市值,其实在25年底的时候已经到124万亿"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N62",
+   "title": "上市公司数1696到5500",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:08:57",
+    "quote": "的提升。上市公司数量的变化在2009年有1,696家上市公司,到2026年是5,500多家上市公司,上市公司的群体不断扩大。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N63",
+   "title": "个人投资者2.2亿户",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:10:00",
+    "quote": "。投资者的群体,个人投资者的数量已经达到2.2亿户。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N64",
+   "title": "七巨头利润与A股利润对比",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:11:57",
+    "quote": "家上市公司,2026年一季度的总净利润是1.54万亿美元,而A股全部5500多家上市公司总净利润是1.59万亿美元,也就是我们5500家公司加在一起利润跟美国的前7大企业是一样的。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N65",
+   "title": "分红超过融资",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:21:32",
+    "quote": "。那么到2025年呢,现金分红的总额呢是25000亿,25000亿,然后IPO的数量呢是1300亿。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N66",
+   "title": "电子行业首超银行",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:28:50",
+    "quote": "超过银行业,截至2025年底,电子行业以13.77万亿的市值,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N67",
+   "title": "证券化率对比",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:40:58",
+    "quote": "美国的证券化率,因为美国一直是成牛,它的证券化率达到221%,日本是185%。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N68",
+   "title": "盆与浴缸的比喻",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:38:33",
+    "quote": "的。再做一个不恰当的比喻,过去的市场就像一盆水,而现在的市场就是一个浴缸的水,那么一盆水的水位涨起来其实是相对容易的。所以政府为什么经常清理散形配资,或者是12道金牌来打压市场,其实不是一种打压,其实可以说是对市场的一种"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N69",
+   "title": "做股票就是做时代特征",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:47:07",
+    "quote": "行业,成为市场的主导力量。我们做股票其实做的就是时代特征,炒的是时代特征。比如有些朋友会问我说,这个酱香酒的公司还能不能持有呀?"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N70",
+   "title": "顶部信号准确率83%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "01:09:18",
+    "quote": "通过经济信号,我们判断正确了5次,也就是正确率是83%。那么政策信号,正确率也是83%。而我们平时想到的社会融资增速,也就是宏观流动性的信号,判断正确率只有50%,就基本上跟扔硬币差不多。盈利增速及方向的判断正确率也是只"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N71",
+   "title": "估值不能用于判顶",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "01:14:18",
+    "quote": "有限的,就用估值来判断的其实基本上没用,连50%都达不到,这是我们其实。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N72",
+   "title": "机构持股比例15到45",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "01:04:28",
+    "quote": "机构化进程加速,机构投资者持股比例已经攀升到45%,09年的时候只有15%。散户在中间贡献了很多交易,机构在中间主导定价,所以波动性下降跟机构投资者主导有很大关系。随着机构化与权的提升,市场定价的逻辑更趋于理性,机构更注"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N73",
+   "title": "牛市才是亏钱的地方",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "01:22:40",
+    "quote": "呢?大牛市里面是特别容易让投资者亏钱的。让投资者亏钱的不是熊市,是牛市。因为在熊市它没有什么可跌的了,所有的人都非常的解释。在牛市里面,很多人,你看他的账户,他都是……"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N74",
+   "title": "三个季度逐级验证",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "01:32:48",
+    "quote": "去六个季度,一般您是怎么来看这个问题呢?看三个季度嘛,看三个季度一般是。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N75",
+   "title": "2005是A股的1500年",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:05:58",
+    "quote": "时间在A股十分关键,有些类似全球通史中的公元1500年。全球通史上册叫从史前史到1500年,跨越了万年,只有500多页。下册从1500年至今几百年,却是接近千页,原因是公元1500年前后航海时代到来了,科技进步加快,世界"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N76",
+   "title": "股权分置改革启动",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:13:02",
+    "quote": "标志性的事件,第一件事就是2005年4月29日股权分支改革正式启动,当时上次领奖开工没有回头见。那么核心的变革呢,就是非流通股股东以支付对价的方式换取流通权,实现全流通、同股同权、同股同价。那么对价这个词呢,其实它的意思"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N77",
+   "title": "519行情与六条救市",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:07:55",
+    "quote": "号,大家记得不炸南联盟大使馆,行情启动是5月19号。那么中间的这10天,全国情绪悲愤,市场极度的恐惧,大盆跌到了1000点附近。所以政府5月16号的时候,紧急发出了6条救市政策。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N78",
+   "title": "周期子行业涨幅27倍",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:21:04",
+    "quote": "到20-30倍,其中证券行业整体涨幅接近27倍,有色金属14倍,工程机械14倍。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N79",
+   "title": "2007年国内无一家看空大盘",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:25:20",
+    "quote": "做一个小节,就是国内的机构在大牛市的顶端没有一家看空大盘的。"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N80",
+   "title": "2008年万得全A跌幅63%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:28:19",
+    "quote": "00多点回到了1000多点,全年万德全A下跌了63%,80%的个股当时的跌幅超过了50%,A股盈利和估值双双下滑,全部A股规模净利润的增速当时是-16%,出现负增长。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N81",
+   "title": "2009年上证+80%、创业板28家",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:35:22",
+    "quote": "中国股市再次爆发,上证宗旨全年上涨80%,2009年10月创业板开板首批"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N82",
+   "title": "M1定买卖与修正阈值",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:36:55",
+    "quote": "以深层值为标的择时策略,他认为M1的增速接近10%的时候买入,超过20%的时候卖出。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N83",
+   "title": "2013创业板585→1571",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "3.【趋势知识圈】 2026年5月12日A股市场回顾（2009-2026）：涅槃之路，新生之机.mp4",
+    "timecode": "00:51:50",
+    "quote": "候创业板是有一个牛市的。那么13年初是从585点涨到了年末的1571点,大概涨了三倍。当时我记得保银基金有一个女基金经理,特别厉害的基金经理,力排众议去投创业板。当时的创业板像一个什么呢?就像..."
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N84",
+   "title": "2015年PPI -5.2%",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:50:02",
+    "quote": "代表上市公司的整体盈利,2015年PPI-5.2%,是2000年以来中国经济最困难的一年。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N85",
+   "title": "2018年626件对赌到期",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "01:03:50",
+    "quote": "18年是对赌承诺到期的高峰,当时我记得有626件对赌事件,大量的标的完不成业绩。承诺到期,业绩变脸加商誉减值集中爆发。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N86",
+   "title": "每隔5-6年出现新玩法",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "00:16:17",
+    "quote": "之后的A股市场呈现出明显的周期特征,大约每隔5-6年就会出现新的投资玩法,市场会重上一批新资产,并一度将其视为永恒的赛道。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N87",
+   "title": "2024-2026主线",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "01:14:59",
+    "quote": "资产,这个核心投资组件的底层逻辑就是锚定新制生产力的周期。我们先看2024年,一句话概括,就是价值大台,成长倡系,一边是银行股、保险股,这些高股息的资产。"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N88",
+   "title": "不变的是政策与货币",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "8.【趋势知识圈儿】 2026年6月16日 A股市场回顾（下）：潮起潮落，研鉴时代.mp4",
+    "timecode": "01:34:20",
+    "quote": "功能,什么东西是不变的?这个我们这个市场不变的就两个东西,第一个,其实任何一个国家的股市不变的就是这两个东西,任何一个国家的股市都是政策式,我相信到现在大家不会,尤其是咱们听这课的老朋友,你们不会对这东西有意义了吧,之前"
+   },
+   "confidence": 0.9
+  }
+ ],
+ "coverage": 1.0,
+ "counts": {
+  "source_text": 82,
+  "derived": 6,
+  "inference": 0
+ },
+ "totals": {
+  "videos": 6,
+  "minutes": 711.96,
+  "raw_segments": 1522,
+  "kept_segments": 1322,
+  "chars": 150157,
+  "audio_all_offline": true
+ },
+ "self_check": {
+  "evidence_locators": "pass: 88/88 节点含 file+timecode+quote",
+  "quote_length_limit": "pass: max 110 chars <= 150",
+  "gap_honesty": "pass: 各讲笔记均含「证据与缺口」章节并标注缺失区间",
+  "compliance": "pass: 不含逐字稿全文、无凭据、未上传素材",
+  "usability": "pass: 00-总览与知识框架.md + 行动清单-汇总.md 提供入口"
+ }
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>总纲 · Policy &amp; Theory Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="index.html">总图</a><span class="sep">/</span><a href="README.html">总纲</a>
+  <span class="sep">/</span><span>总纲</span>
+  <span class="nav"></span>
+</div></div>
+<main>
+<h1 id="doc-1">Policy &amp; Theory Notes · 政策与理论系列讲义笔记</h1>
+<blockquote>张子彤（主讲）· 2026 年 5 月 — 12 月 · 六讲 由本地视频离线语音转写整理，保留讲者论证结构与时间戳，不做立场转述。</blockquote>
+<h2 id="doc-2">目录</h2>
+<ol><li>[这是什么](#这是什么)</li><li>[方法论底座：四件工具](#方法论底座四件工具)</li><li>[系列骨架：从文本到叙事](#系列骨架从文本到叙事)</li><li>[各讲之间如何呼应](#各讲之间如何呼应)</li><li>[如何阅读](#如何阅读)</li><li>[仓库结构](#仓库结构)</li><li>[来源与可信度说明](#来源与可信度说明)</li><li>[更新日志](#更新日志)</li></ol>
+<hr>
+<nav class="toc"><div class="t">目录</div><ol><li><a href="#doc-2">目录</a></li><li><a href="#doc-3">这是什么</a></li><li><a href="#doc-4">方法论底座：四件工具</a></li><li><a href="#doc-9">系列骨架：从文本到叙事</a></li><li><a href="#doc-10">各讲之间如何呼应</a></li><li><a href="#doc-14">如何阅读</a></li><li><a href="#doc-15">仓库结构</a></li><li><a href="#doc-16">来源与可信度说明</a></li><li><a href="#doc-17">更新日志</a></li></ol></nav>
+
+<h2 id="doc-3">这是什么</h2>
+<p>这是一位经济学者的<strong>政策语言训练课</strong>。六讲分别从规划史、国企功能、世界格局、政府与市场、外部叙事五个入口进去，回答同一个问题：</p>
+<blockquote><strong>中国的政策是怎么被写出来、怎么被解释、又怎么被别人误解的。</strong></blockquote>
+<p>它不提供结论式的&quot;政策解读&quot;，而是提供<strong>读政策的方法</strong>：先看指标的性质（约束性还是预期性），再看措辞的变化（&quot;稳定&quot;还是&quot;稳住&quot;），最后看它在思想史里的坐标（重商主义、自由放任、凯恩斯、新自由主义、新结构经济学）。</p>
+<p>三册之间的关系是分工的：</p>
+<ul><li><strong>政策与理论</strong>（本册）：解释&quot;中国怎么做、为什么这么做、以及别人怎么说&quot;；</li><li><strong>宏观与市场</strong>：解释&quot;钱怎么流、价格怎么定&quot;；</li><li><strong>新技术新产业</strong>：解释&quot;产业怎么升级、瓶颈在哪一层&quot;。</li></ul>
+<p>本册的特殊之处在于，它是三册里唯一<strong>同时向内和向外</strong>的一册：前五讲向内（中国的制度与政策），第六讲向外（外部对中国的四套叙事）。</p>
+<hr>
+<h2 id="doc-4">方法论底座：四件工具</h2>
+<p>这四件工具在六讲里反复出现，是读懂本册的钥匙。</p>
+<h3 id="doc-5">工具一：先分清&quot;计划&quot;与&quot;规划&quot;</h3>
+<p>一字之差，是<strong>约束性指标向预期性指标、指令向引导的退坡</strong>。第一讲用十四个五年规划的文本比较，把这条退坡线画了出来。读政策首先要读指标的性质——数字本身不说明政策取向，指标是&quot;必须完成&quot;还是&quot;争取完成&quot;才说明。</p>
+<h3 id="doc-6">工具二：功能先于效率</h3>
+<p>评价国企、评价政策、评价一种制度安排，<strong>先问它承担什么功能，再问它效率高不高</strong>。第二讲的核心：&quot;没有任何一种制度安排是放之四海而皆准的，评判它的标准只能是它是否适配当下的发展目标与约束。&quot;这条工具在第五讲被再次使用（评价地方政府），在第六讲被用来反驳&quot;国进民退&quot;（因果倒置：可能是民退导致国进补位）。</p>
+<h3 id="doc-7">工具三：结构视角，而非周期视角</h3>
+<p>很多现象不是周期波动，而是<strong>发展阶段与要素结构变化</strong>的结果。第三讲（百年变局）与第六讲（崩溃论）都靠这条工具：把中国和日本对比之所以不成立，是因为人均 GDP 相差 8 倍——<strong>发展阶段不同，同一个问题的严重性就不同</strong>。</p>
+<h3 id="doc-8">工具四：在思想史里找坐标</h3>
+<p>讨论政府与市场，先回到思想源头，避免在口号层面互掷标签。第四讲把&quot;政府与市场的边界&quot;这条争论放回四次摆动的思想史（重商主义 → 自由放任 → 凯恩斯 → 新自由主义 → 2008 后产业政策回潮），才使得&quot;有为政府＋有效市场&quot;不是一个口号，而是一个有来历的立场。</p>
+<p><strong>加上第六讲，还有半个工具</strong>：反驳一个论断时，先分清<strong>事实</strong>与<strong>机制</strong>——&quot;机制加上数据才是真正的事实&quot;。中国制造业占世界 30% 是事实，但&quot;是不是挤压了别人&quot;取决于机制。</p>
+<hr>
+<h2 id="doc-9">系列骨架：从文本到叙事</h2>
+<pre><code>01 从十五计划到十五规划   ── 文本层：中国式&quot;有为&quot;的操作记录
+        │
+02 国有经济的功能与定位   ── 组织层：那个&quot;非市场&quot;的角色承担什么
+        │
+03 百年未有之大变局       ── 结构层：我们处在什么阶段、什么位置
+        │
+04 有为＋有效市场（上）    ── 理论层：思想溯源，立坐标
+        │
+05 有为＋有效市场（下）    ── 案例层：把理论放进地方政府
+        │
+06 中国崩溃论的账本       ── 对外层：别人怎么说，我们怎么答</code></pre>
+<p>四→五是<strong>同一讲题的上、下篇</strong>（同一讲者、两次课），其余各讲独立成篇但共用同一套工具。</p>
+<hr>
+<h2 id="doc-10">各讲之间如何呼应</h2>
+<h3 id="doc-11">一条主线：从&quot;计划&quot;退到&quot;规划&quot;，再退到&quot;场景&quot;</h3>
+<p>第一讲画出的那条退坡线（指令 → 引导 → 预期），在第五讲走到了最新一站：<strong>从圈定产业，转向圈定场景</strong>——政府不再指定&quot;发展哪个产业&quot;，而是提供&quot;在哪个场景里试&quot;。这是&quot;有为&quot;这个词在四十年里的第三次变形，也是全套六讲里最容易被忽略的一条暗线。</p>
+<h3 id="doc-12">三组横向接线</h3>
+<p><strong>① 02 ↔ 05：国企与地方政府是同一套逻辑的两端</strong> 国企承担功能性任务，地方政府承担发展性任务，都是&quot;有效市场&quot;里那个非市场的角色。所以评价它们不能用同一把效率尺子，只能用&quot;功能是否完成&quot;这把尺子。</p>
+<p><strong>② 03 → 06：大变局的国内账 vs 外部叙事</strong> 第三讲从结构与阶段解释中国的处境，第六讲把外部那套&quot;崩溃&quot;预言逐条对账。<strong>一个讲我们为什么难，一个讲别人为什么唱衰</strong>——合起来才是完整的&quot;外部环境&quot;。</p>
+<p><strong>③ 01 → 04/05：规划就是&quot;有为&quot;的文本证据</strong> 规划史给出的不是历史故事，而是&quot;有为政府&quot;的操作记录：指标怎么定、怎么退、怎么引导。第四、五讲讨论&quot;政府该不该有为&quot;时，第一讲早已把&quot;它实际怎么为&quot;摆在了桌上。</p>
+<h3 id="doc-13">一个共同的判断</h3>
+<p>六讲反复回到同一句话：<strong>市场有效以政府有为为前提，政府有为以市场有效为依归。</strong> 这句话在第四讲被正式提出，在第五讲被案例填满，在第六讲被用来解释&quot;为什么中国的发展路径与西方理论预测不符&quot;。</p>
+<hr>
+<h2 id="doc-14">如何阅读</h2>
+<ul><li><strong>第一次读</strong>：按 01 → 02 → 03 → 04 → 05 → 06 顺序。04/05 是上下篇，中间不要跳。</li><li><strong>想快速抓框架</strong>：读每讲的「核心命题」与「一句话记住这一讲」，再看「与其他讲次的接点」。</li><li><strong>想核对原话</strong>：每讲正文引用都带 <code>[时:分]</code> 时间戳，可直接回看视频对应位置。</li><li><strong>想引用</strong>：先读该讲的「未展开与留白」——那里标出了讲者没有处理、或证据较薄的地方，引用时要避开。</li><li><strong>术语有疑问</strong>：每讲第四节是「术语订正表」，转写错字（同音异形）都在那里逐条列出，并注明依据。</li></ul>
+<hr>
+<h2 id="doc-15">仓库结构</h2>
+<pre><code>policy-theory-notes/
+├── index.html                 系列总图（深色）：时间线、四件工具、接线图、结论
+├── README.html                本页（总纲）
+├── notebook.json              站点配置（讲次清单、总图内容）
+├── lectures/
+│   ├── 01-five-year-plans.md/.html          从十五计划到十五规划
+│   ├── 02-state-owned-economy.md/.html      国有经济的功能与定位
+│   ├── 03-century-change.md/.html           百年未有之大变局的经济学解释
+│   ├── 04-effective-market-1.md/.html       有为＋有效市场（上）
+│   ├── 05-effective-market-2.md/.html       有为＋有效市场（下）
+│   └── 06-china-collapse.md/.html           中国崩溃论的账本
+└── _work/（在工作区根目录，不随本册分发）
+    ├── transcribe/            离线转写（faster-whisper large-v3）与时间码文本
+    └── build/notebook.py      Markdown → HTML 渲染与站点生成</code></pre>
+<p><strong>两种格式</strong>：<code>.md</code> 是源文件，便于检索、修改、引用；<code>.html</code> 是成品，单文件自带样式（无外部依赖、无网络请求），可直接双击打开、离线阅读、发给别人。</p>
+<hr>
+<h2 id="doc-16">来源与可信度说明</h2>
+<ol><li><strong>来源</strong>：全部内容来自本地视频的离线语音转写（<code>faster-whisper large-v3</code>，GPU 本地推理），<strong>未上传任何音视频到第三方服务</strong>。</li><li><strong>时长为视频实际播放时长</strong>（约 130–150 分钟/讲），时间戳为视频播放时间，可用于回看核对。</li><li><strong>转写误差</strong>：讲者是口语讲授，同音异形错误较多（如&quot;张家敦→章家敦&quot;&quot;挤牙论→挤压论&quot;&quot;为道两谋→为稻粱谋&quot;）。凡<strong>可确定</strong>的术语已校正，并在每讲第四节列出原写法与依据；凡<strong>不可确定</strong>的人名、机构名、书名，一律不补全，只记情节。</li><li><strong>立场</strong>：本笔记记录<strong>讲者的观点与论证结构</strong>，不代表整理者立场。第六讲涉及对外叙事，讲者的判断有明确立场，读者应自行对照公开资料。</li><li><strong>数据</strong>：讲者引用的数据多为记忆或现场口述，部分存在口误或与公开数据不符（已在订正表中标注，如&quot;克鲁格曼 1979/1980 年获诺奖&quot;应为 2008 年）。引用具体数字前请核实原始出处。</li><li><strong>缺口</strong>：每讲「未展开与留白」列出了讲者跳过、回避或证据不足的部分，这些地方不宜作为论证依据。</li></ol>
+<hr>
+<h2 id="doc-17">更新日志</h2>
+<ul><li><strong>2026-12-12</strong>：建册。六讲正文（md）与站点（index.html + 6 个分讲页 + README.html）完成。转写语料 6 讲全部到位（<code>4.</code> / <code>9.</code> / <code>14.</code> / <code>19.</code> / <code>25.</code> / <code>31.</code>）。</li><li><strong>2026-12-12</strong>：04/05 两讲来自同一讲题的上、下两次课（<code>19.</code> 与 <code>25.</code>），06 来自 <code>31.</code>（12 月 1 日，含陈鹏 20 分钟点评，已单列为第四节「对谈」）。</li></ul>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>
