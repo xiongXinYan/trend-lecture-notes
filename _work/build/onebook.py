@@ -83,7 +83,7 @@ BOOKS = [
         ],
     },
     {
-        "id": "macro", "name": "宏观与市场", "speaker": "陈鹏（彭哥）",
+        "id": "macro", "name": "宏观与市场", "speaker": "陈鹏（鹏哥）",
         "sub": "货币与周期 · 七讲", "desc": "钱怎么流：从利空去哪了，到认知的转折点为什么还没到。",
         "items": [
             {"slug": "readme", "path": f"{M}/README.md", "title": "总纲：七讲的方法与接点", "kind": "meta", "date": "", "dur": ""},
