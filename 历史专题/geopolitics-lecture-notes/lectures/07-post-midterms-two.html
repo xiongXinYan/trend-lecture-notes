@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07 · 中期选举之后：两党换血与特朗普的墙角 · Geopolitics Lecture Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>07 中期选举之后</span>
+  <span class="nav"><a href="06-france.html">← 上一讲</a><a class="off" href="#">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="07-post-midterms-two-1">07 · 中期选举之后：两党换血与特朗普的墙角</h1>
+<blockquote>日期：2026-11-24　|　时长：约 62 分钟（含问答）　|　讲者：轩逸 系列位置：这是 05《中期选举专题》的续篇。05 讲给出的是&quot;四种可能结果&quot;的推演框架，这一讲是<strong>结果落地之后的二次推演</strong>——两党各自的派系怎么重组、谁赢了、谁没了、未来两年特朗普会往哪走。 说明：本讲口语密度极高，讲者对多个人物与派系有<strong>极强烈的价值判断</strong>（部分用词激烈）。笔记只记录其判断结构与论证路径，不逐字转录情绪化表述；凡涉及具体人物的定性，均属<strong>讲者个人观点</strong>，请对照原始视频与公开资料自行判断。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#07-post-midterms-two-2">一、讲座定位：一次&quot;最坏结果&quot;的确认</a></li><li><a href="#07-post-midterms-two-3">二、核心命题</a></li><li><a href="#07-post-midterms-two-4">三、论证主线（带时间戳）</a></li><li><a href="#07-post-midterms-two-21">四、术语订正与关键人名</a></li><li><a href="#07-post-midterms-two-24">五、讲者的判断与预测</a></li><li><a href="#07-post-midterms-two-25">六、未展开与留白</a></li><li><a href="#07-post-midterms-two-26">七、与其他讲次的接点</a></li><li><a href="#07-post-midterms-two-27">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="07-post-midterms-two-2">一、讲座定位：一次&quot;最坏结果&quot;的确认</h2>
+<p>开场直接交代承接关系（00:00–00:30）：</p>
+<blockquote>「这个就是之前我们讲到了上一次的中期选举。大家如果对上次的内容还有印象的话，我们当时把美国两党面临的社会共同困境、以及选举可能出现的<strong>四种结果</strong>都做过一个分析。当时我就已经说过：<strong>众议院这个是根本守不住的，完全不用想</strong>；参议院有一定概率也是守不住的。」（00:00–00:30）</blockquote>
+<p>而最坏的那种组合，恰好带来最麻烦的对外效应：</p>
+<blockquote>「而且<strong>守不住参议院的共和党，特朗普对中国的威胁应该是更大的</strong>——因为他内政已经完全推不下去了，他会把更多的压力放到他的<strong>外交政策</strong>上。现在来看，基本上就是最坏的一种结果。我们必须要接受这个现实，在接受这个现实的基础上进行<strong>趋利避害</strong>。」（00:30–00:57）</blockquote>
+<p>这一讲要回答的，就是&quot;接受了这个现实之后，接下来两年会怎样&quot;（00:57）：</p>
+<blockquote>「今天就是在民主党赢得中期选举这个过程中，再去推演<strong>美国未来两年它的政治会怎么演化、特朗普会走出哪些行为、以及会对我们的利益造成哪些影响</strong>。」（00:57）</blockquote>
+<hr>
+<h2 id="07-post-midterms-two-3">二、核心命题</h2>
+<ol><li><strong>美国传统政治家族的影响力已经不存在了。</strong> 克林顿、布什、里根、麦凯恩、罗姆尼、肯尼迪这些家族，&quot;他们的门徒，要不然就是这个派系没了，要不然就是解散改投其他派系了&quot;。区别在于：<strong>民主党是&quot;重组&quot;，共和党是&quot;消亡&quot;</strong>——老共和党&quot;不被任何派系接受，它就没了&quot;（01:30–02:25）。</li><li><strong>民主党这次的第一功臣不是进步派，而是三股力量</strong>：奥巴马（个人层面的最大赢家）、<strong>南方民主党</strong>（派系层面的最大赢家）、以及国会山那批&quot;靠对法律条文与流程的理解吃饭&quot;的老手（舒默、杰弗里斯）（07:40–10:27）。</li><li><strong>&quot;换家策略&quot;是这次最关键的技术动作。</strong> 民主党用一批有平权倾向的牧师去抢共和党的福音派基本盘，成功到&quot;南方基督教教区在换家策略之下全面倒戈&quot;（02:25、12:20）。</li><li><strong>南方民主党有法西斯底色（种族天梯），但这次是用&quot;进步&quot;的语言包装回来的。</strong> 它之所以能同时拥抱进步议题与排外倾向，逻辑上并不矛盾——因为<strong>法西斯在历史上就不排斥对社会议题的吸纳</strong>（11:20–16:06）。</li><li><strong>民主党拿到了好牌，但没有时间整合。</strong> 左翼民粹要&quot;北欧式社会主义 + 取消族裔分类&quot;，南方民主党要&quot;种族天梯&quot;，二者要的东西完全相反；而贫富、两党、阶级、国际四组矛盾不给它二十年（22:18–24:32）。</li><li><strong>共和党的损失远大于民主党。</strong> 老共和党（产业大资本那一支）&quot;有人提名都没人投票&quot;，直接边缘化；活下来的是<strong>新保守主义（不分场合的对外鹰派）、硅谷右派、MAGA、福音派</strong>四支（25:30–27:00）。</li><li><strong>MAGA 已经形成共识：特朗普本人是这场运动最大的叛徒。</strong> 三条账：没有把制造业与就业带回来、反腐变成了&quot;安插自己人&quot;、以及<strong>发动了美国自苏联解体以来最不该发动的一场战争</strong>（伊朗），彻底违背&quot;先收回拳头、整合国内&quot;的初衷（32:15–34:36）。</li><li><strong>硅谷右派给 MAGA 出钱的理由不是意识形态，是杠杆。</strong> 他们看中的是 MAGA 的&quot;破坏力&quot;能帮特朗普更轻松入主白宫、肆无忌惮推行对其有利的经济政策；而他们的底层信条写在 Palantir CEO 那本书里——<strong>白人的地位来自制造业与科技的领先，而不是肤色</strong>，所以为此&quot;哪怕美国死掉一半人也无所谓&quot;（35:34–36:55）。</li><li><strong>判断：更看好共和党的整合，而不是民主党的整合。</strong> 理由是一句汉朝的老话——<strong>&quot;同忧者相亲，同欲者相赠&quot;</strong>：共和党四派有共同的<strong>担忧</strong>（都被消灭），所以容易配合；民主党两派民粹有共同的<strong>欲望</strong>（都要主导），反而必冲突（46:31–46:58）。</li><li><strong>特朗普已经只剩对外一条路。</strong> 内政全废（两院皆失）、2028 年后可能被政治清算、本人精力旺盛——三件事叠加，他&quot;会在未来两年里干出远比打伊朗更抽象的大新闻&quot;（53:31–54:50）。</li><li><strong>美国盟友的真实排序是：以色列 &gt; 日本 &gt; 欧盟。</strong> 不是价值观排序，是<strong>支点排序</strong>：以色列控能源通道，日本控亚太影响力，欧盟靠后。而正因为如此，<strong>新保守主义很容易被以色列和日本反过来影响</strong>（27:51–29:39）。</li><li><strong>对台、对日、对以色列，好的新保守主义者都用&quot;战略模糊&quot;</strong>：让你以为我可能抛弃你，但实际不会——这样你才会买军火、才会配合。「他对台湾也是一样的。」（29:39）</li><li><strong>排华浪潮不可避免，而且是两党共同推进的。</strong> 民主党掌握司法机构后立即发起对黄仁勋、苏姿丰等华人高管的调查；而其背后的推手是南方民主党那套&quot;种族天梯&quot;逻辑传递到国会（46:58–49:13）。</li><li><strong>对中国的直接冲击已经发生</strong>：芯片管制会更严（&quot;两党都会一起推进，让我们更难买到美国先进芯片&quot;），并且&quot;字节跳动最大的数据供应商，它的 IPO 就暂停了&quot;（61:14）。</li></ol>
+<hr>
+<h2 id="07-post-midterms-two-4">三、论证主线（带时间戳）</h2>
+<h3 id="07-post-midterms-two-5">3.1 传统政治家族的终结（01:30–02:56）</h3>
+<blockquote>「我们熟悉的那些政治家族——克林顿、布什、里根、麦凯恩、罗姆尼，甚至历史比较悠久的肯尼迪——这些传统的政治家族，对美国政治的影响力<strong>基本已经没有了</strong>。他们的门徒，要不然就是这个派系没了，要不然就是解散改投其他派系了。」（01:30–01:57）</blockquote>
+<p>两党的差别在&quot;有没有重组能力&quot;：</p>
+<blockquote>「这里面两党还不一样：<strong>民主党更多是一种重组，共和党它的这种传统的老共和党，它都没有重组，它不被任何派系接受，它就没了</strong>。这个从选举结果也可以看出来：民主党实际上是<strong>扩张</strong>了，共和党是丢掉了很多它认为一辈子都不会丢掉的地方，像得克萨斯、内布拉斯加这些地方都出问题。」（01:57–02:25）</blockquote>
+<p>（转写为&quot;德克萨托、哈拉斯加&quot;，据语境应为<strong>得克萨斯、内布拉斯加</strong>。）</p>
+<h3 id="07-post-midterms-two-6">3.2 换家策略成功到什么程度（02:25–03:24）</h3>
+<blockquote>「之前我们也讲到了，民主党这次采取了一个<strong>换家策略</strong>，搞出了很多有平权倾向的牧师去抢夺共和党的福音派基本盘。这个策略非常成功。成功到什么地步？我们可以明确地说：美国政治中<strong>最保守的那个派系——南方民主党</strong>，它已经基本吃下了南方原来最老的民主党地区，以及后来改投共和党的地区。<strong>它要把这个地方重新吃回来，相当于两党换了一次家，现在又换回来了。</strong>」（02:25–03:24）</blockquote>
+<p>而共和党这边的处境是&quot;没得选&quot;（03:24–03:52）：</p>
+<blockquote>「既然特朗普已经是所谓 MAGA 运动、特朗普主义的<strong>负资产</strong>，那我们要怎么办？共和党他们现在是<strong>没得选</strong>的，他们就走到了这样一个（境地）：大家都要议论，我们这个异军突起的派系，我们的下场是什么。」（03:24–03:52）</blockquote>
+<h3 id="07-post-midterms-two-7">3.3 一个反直觉的定性：&quot;唯一不极端的人是特朗普本人&quot;（03:52–04:21）</h3>
+<blockquote>「两党最后它的演变还是有一个共同的特征，就是<strong>走向极端化</strong>。这里面唯一不极端的人其实是<strong>特朗普本人</strong>。大家千万不要觉得特朗普极端——特朗普太不极端，他就是因为不够极端，所以他才被裹挟、卷入了伊朗这个烂事里。」（03:52–04:21）</blockquote>
+<p>这条判断是整讲的枢纽：<strong>后面的所有推演，都建立在&quot;特朗普不是极端派，而是被极端派绑架的旧式政客&quot;这个前提上。</strong></p>
+<h3 id="07-post-midterms-two-8">3.4 民主党五派：谁赢了（04:21–10:27）★</h3>
+<p><strong>① 进步派：从&quot;花瓶&quot;变成了有基层组织的实体。</strong></p>
+<blockquote>「老的进步派就像桑德斯这种人，他们还是&quot;我先稳定地拿下一个州，成为这个州长期的参议员&quot;,然后推达所谓的民主社会主义理念。但现在的进步派，因为有<strong>曼达尼、哈桑</strong>这些快速崛起的地方实力派，很多人就不走议会斗争路线了——<strong>我先把基层彻底吃下来</strong>。甚至它在基层有一些比较极端的进步派，采取了<strong>民主集中制</strong>的措施。这个大家很难相信，但真的就是这样。」（04:21–05:20） 「因为桑德斯是个学院派，他是<strong>没有基层组织</strong>的。但是这些新的民主党人，<strong>他们是有基层组织的</strong>。这导致以前他们是类似于（被当作）花瓶——民主党的温和派表示&quot;你的理想是很好的，但你怎么实现你的理想呢？你是不是还要跟我们合作？你一合作你就被同化了&quot;。但现在不是了，<strong>桑德斯这些人的结合已经非常紧密，而且他们在各方面的政治主张都已经非常激进且明确了</strong>。」（05:20–06:12）</blockquote>
+<p>派系重组的另一半，是工会（06:42–07:09）：</p>
+<blockquote>「传统的非常支持拜登、罗斯福这种老民主党的工会组织，他们现在正在<strong>高速的赤化</strong>之中。因为长期来说，全球贸易对美国的工会、工人阶级是有伤害的。在这种伤害之下，随着美国制造业的解体，传统的工会组织<strong>分成两派：主要的一部分加入了进步派，左倾了；另外一部分右倾了，就变成了 MAGA</strong>。」（06:42–07:09）</blockquote>
+<p><strong>② 奥巴马派：个人层面的最大赢家。</strong></p>
+<blockquote>「民主党大佬基本全部完蛋，但是有一个人没有完蛋，反而他牛逼了，就是<strong>奥巴马本人</strong>。奥巴马现在是民主党这个大牌之中<strong>最大的赢家、最后的受益者</strong>——因为谁都绕不开他。而他代表着所谓肯尼迪以来的民权运动、美国新的意识形态：进步主义、平等，<strong>但是要在法律的框架里面做</strong>。这里面还包括倾向进步主义的技术官僚和黑人党团。总之就是不走民粹路线，走体制内改革的进步主义。」（07:40–08:09）</blockquote>
+<p><strong>③ 供给派：纽森那一支，&quot;更像中国的 90 年代&quot;。</strong></p>
+<blockquote>「还有这个所谓的<strong>供给派</strong>，就是纽森那些人。他们跟奥巴马不太一样的地方，是<strong>更看重经济</strong>。这些人这次选得其实也不错，拿下了很多州长、参议员，更多的还是<strong>加强顶层设计跟地方治理，然后避免社会革命</strong>——更多的是寄望于大国企、大央企、&quot;经济沙皇&quot;这样一个逻辑，<strong>就更像中国的 90 年代</strong>。这个派系在这次洗牌中也发展得非常不错。」（08:09–09:06）</blockquote>
+<p><strong>④ 国会派：真正把票变成法案的人。</strong></p>
+<blockquote>「最后是这个——我觉得是这次最大的功臣，实际上就是<strong>舒默</strong>这些人。这些人长期盘踞在国会不动，他们就是靠自己<strong>对法律条文的理解、对流程的理解</strong>。你不管地方哪一个派系，最后你要进入华盛顿的时候，你基层的组织如何落实在法律条文、如何在这里面进行投票表决通过、如何去拉拢共和党中所谓可能的叛变者、如何去弹劾共和党人、甚至弹劾特朗普，<strong>你都绕不过这帮国会的老手</strong>。他们在这次蓝潮中的协调能力、资源的分配，跟奥巴马这些人的密切配合，<strong>居功至伟</strong>。」（09:06–10:00）</blockquote>
+<p><strong>⑤ 南方民主党：派系层面的最大赢家</strong>（10:27 起，见下一节）。</p>
+<figure class="fig"><img src="../figs/h07-dem-five.jpg" alt="图｜民主党：南方民主党崛起" loading="lazy"><figcaption>图｜民主党：南方民主党崛起</figcaption></figure>
+<h3 id="07-post-midterms-two-9">3.5 南方民主党是什么（10:27–12:20）</h3>
+<p>这一段是理解全讲的钥匙，讲者给的是&quot;起源—手段—本质&quot;三层：</p>
+<blockquote>「这批人最简单的讲，就是<strong>南北战争中跟林肯对着干的人</strong>——坚持州权、坚持种族主义。在南北战争之后，南方民主党<strong>化整为零</strong>，以三 K 党的方式重新在南方（活动），甚至赢得了一大批黑人的支持。他对黑人那种&quot;管家式&quot;的种族血脉压制还是存在的。甚至南方民主党某个人公开说：<strong>&quot;黑人们的选票，我是可以让他们持续跟我们投 60 年的，不为别的，就因为我是白人。&quot;</strong>」（10:27–11:20）</blockquote>
+<p>本质判断（11:20–12:20）：</p>
+<blockquote>「所以它最后走向的就是一种<strong>法西斯</strong>——带着种族天梯制度的法西斯。就跟当时希特勒搞的&quot;我是雅利安人是最高的，拉丁人也还可以，斯拉夫人是贱民，犹太人必须消灭&quot;大概是这么一个东西。」（11:20） 「那既然它会走一个法西斯路线，它就必须要涉及到<strong>对一部分大资本的压制、对民权的一部分提倡</strong>。跟大家想的不同，<strong>法西斯是吸取了很多列宁主义的东西的</strong>——比如对垄断资本主义的打击，比如对一部分工人权利的保障，这都是希特勒干过的、墨索里尼干过的。所以说<strong>它是很有欺骗性的</strong>。」（11:50–12:20）</blockquote>
+<p>（这一段是讲者最&quot;刺&quot;的判断之一，也是他后面解释&quot;为什么一个法西斯派系会拥抱进步议题&quot;的逻辑前提。）</p>
+<h3 id="07-post-midterms-two-10">3.6 换家策略的&quot;进步包装&quot;（12:20–16:57）★</h3>
+<p><strong>包装的第一层：把福音派从&quot;基督教民族主义&quot;里切出来。</strong></p>
+<blockquote>「美国并不仅仅有福音派，只是福音派是在布什上台以来声音最大的、它也是最保守的。基督教派系（内部）有一个东西叫<strong>基督教民族主义</strong>——信基督、说英语、白人，你才是美国人。这个东西在南方的很多基督教派系、长老会、浸信会这里，<strong>他们是绝对反对的，只是一直没有公开说出来</strong>，因为福音派在布什以及之后的二十年是一个强势的宗教派系，因为它足够保守、足够反动。但是现在不一样了，<strong>南方的这些教区公开说：我就是反对基督教民族主义的</strong>。」（12:20–13:17）</blockquote>
+<p><strong>包装的第二层：用圣经逻辑反打圣经保守派。</strong> 他举了得州民主党新星塔拉里科（转写&quot;塔拉里科/塔拉里克&quot;）的两段论证：</p>
+<blockquote>「他说<strong>&quot;上帝是要爱邻如己&quot;的，那如果我的邻居是穆斯林怎么办？那肯定还是要爱的</strong>。所以说基督教民族主义压根就是<strong>反圣经</strong>的。你看他这个逻辑就非常非常牛逼。」（13:47–14:16） 「同样是塔拉里科提出：那我的邻居要是同性恋或者 LGBT 怎么办呢？这个问题把很多人拦住了，因为圣经里有很多（不宽容的条文），包括旧约里摩西的律法。但基督教不是犹太教，<strong>基督教是以新约为主的</strong>。他就提出了一个很妙的神学论证：<strong>上帝的性别可能不是男的也不是女的，可能是非二元</strong>——因为从基督教的原则来说，上帝的善是至善的，而男性的善跟女性的善都是有缺陷的。」（14:16–15:12）</blockquote>
+<p>讲者的结论很冷静（15:12–16:57）：</p>
+<blockquote>「一个曾经的法西斯派系，居然提出了这种非常进步的理论，而且是根据宗教原则推理出来——你不得不说，民主党年轻人还是很会玩。」（15:12） 「<strong>但法西斯并不排斥 LGBT</strong>，这个大家一定要明白……纳粹内部这个东西是很流行的。你要明白，一个长期走法西斯路线、强调种族天梯的政党派系，<strong>它拥抱 LGBT 非常正常</strong>，逻辑上就是这样。而且<strong>法西斯是非常讲神秘主义的</strong>。」（15:41–16:32） 「所以这次蓝潮中最能重创共和党的，就是民主党<strong>换家成功了</strong>——他成功地把南方的基督徒重新洗回了自己的阵营，而且是以一种看似进步派的方式洗回来，<strong>但背后逻辑没有变，还是法西斯那一套</strong>。」（16:57）</blockquote>
+<h3 id="07-post-midterms-two-11">3.7 民主党总结：赢了大牌，但整合不了（17:26–25:30）★</h3>
+<blockquote>「归根结底，民主党最后变成了什么？我认为它是<strong>一个以奥巴马为最后大赢家的派系换血</strong>。因为它的席位扩张了、它的州权也扩张了。但你不能说传统的那些工会派系、克林顿派系就不存在了，只是他们慢慢进入了其他派系、改头换面了。」（17:26–18:20）</blockquote>
+<p>奥巴马的整合有真实动作（20:00–20:29）：</p>
+<blockquote>「这次中期选举中，奥巴马<strong>有限地为几个人进行过背书</strong>，但他背书的时间、投入的感情、投入的精力是不一样的。里面最重要的就是<strong>奥索夫</strong>——奥索夫当时带的这个州就是一个实现了换家战略的州。奥巴马去给他背书，<strong>试图把他从南方民主党人的序列中剥离开来</strong>。」（20:00–20:29）</blockquote>
+<p>为什么挑奥索夫？因为他是那个矛盾的结点（20:29–21:55）：</p>
+<blockquote>「因为这个人是个<strong>犹太人</strong>，跟以色列的关系很深。而南方民主党是搞法西斯的，法西斯有一个底线（不能碰）……<strong>对犹太人的反感甚至迫害的历史传统，极有可能被激活</strong>。这个是奥巴马整合新崛起这两片势力时<strong>最重要的困难</strong>。」（20:29–22:18）</blockquote>
+<p>整合不了的真正原因，是两派&quot;要的东西完全相反&quot;（22:18–23:13）：</p>
+<div class="tw"><table><thead><tr><th></th><th>左翼民粹（进步派）</th><th>南方民主党</th></tr></thead><tbody><tr><td>目标</td><td>至少北欧式社会主义、向富人征重税</td><td>种族天梯、传统白人优先</td></tr><tr><td>族裔</td><td><strong>取消族裔分类</strong>，&quot;大家身份证上民族一栏取消，大家都是美国人&quot;</td><td>以族裔划等级</td></tr><tr><td>时间</td><td>需要长期</td><td>需要长期</td></tr></tbody></table></div>
+<p>而时间恰恰没有（24:02–24:32）：</p>
+<blockquote>「美国现在的<strong>贫富差距、两党矛盾、阶级矛盾、国际关系矛盾</strong>，这四种矛盾都导致可能<strong>没有那么多时间留给奥巴马去整合</strong>。所以综合来看，虽然民主党这次赢了、拿了一把好牌，奥巴马你给他 20 年他肯定能干好，<strong>但他没有 20 年</strong>。」（24:02–24:32） 「所以我的结论跟上次讲中期选举的结论是<strong>不变的：我不看好民主党的整合</strong>，我不看好民主党的政客。」（24:32）</blockquote>
+<figure class="fig"><img src="../figs/h07-dem-summary.jpg" alt="图｜民主党总结：奥巴马支配下的派系大换血" loading="lazy"><figcaption>图｜民主党总结：奥巴马支配下的派系大换血</figcaption></figure>
+<h3 id="07-post-midterms-two-12">3.8 共和党：老派消失，剩下四支（25:30–27:51）★</h3>
+<blockquote>「共和党我就讲得比较直接了。像民主党那些老派系，它进行了分化重组；不一样，<strong>共和党这些老派系就没了</strong>——它选不上，它的州也丢了，这些人也没有人给他们投票，他们就完全边缘化了。整个我们心中那种老共和党人，就是产业大资本这些共和党，<strong>这次大选中就没有了</strong>：有人有提名、没人选他；有人连提名都没有，就没了。」（25:30–26:29）</blockquote>
+<p>活下来的是四支：</p>
+<div class="tw"><table><thead><tr><th>派系</th><th>特征</th><th>这次的结果</th></tr></thead><tbody><tr><td><strong>新保守主义</strong>（小布什、拉姆斯菲尔德、切尼那一支）</td><td>&quot;不分任何场合的对外鹰派——对欧盟也是鹰，对俄国也是鹰&quot;</td><td>&quot;非但活下来了，反而卡住了很多位置&quot;；五角大楼、海军陆战队、情报、外交系统出身的人&quot;选得还不错&quot;</td></tr><tr><td><strong>MAGA</strong></td><td>反建制民粹</td><td>内部已与特朗普决裂</td></tr><tr><td><strong>硅谷右派</strong></td><td>科技资本</td><td>从资助者变成&quot;后特朗普时代&quot;的候选主导者</td></tr><tr><td><strong>福音派</strong></td><td>宗教保守</td><td>这次&quot;要么投了民主党，要么不出来投票&quot;</td></tr></tbody></table></div>
+<p>新保守主义现在的话事人（26:56–27:26）：</p>
+<blockquote>「你要问我这个新保的、现在最熟悉的人是谁？<strong>卢比奥</strong>。在卢比奥的思路之下，先后（针对）古巴、想动委内瑞拉（委内瑞拉算是成功的）、想动格陵兰、想动伊朗，甚至想在南海、台海、朝鲜湾都想搞点事。<strong>你从他选的这些点就可以看出来：他不管你是谁，我就是要扩张。</strong>」（26:56–27:51）</blockquote>
+<figure class="fig"><img src="../figs/h07-gop-four.jpg" alt="图｜共和党：新保守主义" loading="lazy"><figcaption>图｜共和党：新保守主义</figcaption></figure>
+<h3 id="07-post-midterms-two-13">3.9 盟友排序与&quot;战略模糊&quot;（27:51–30:53）★</h3>
+<p>这是本讲对理解美国行为最有操作价值的一段：</p>
+<blockquote>「他的扩张是很容易受到他的<strong>盟友</strong>影响的。美国的盟友是<strong>分等级</strong>的——我们不要看他的官方说法。这跟中国不一样，中国的盟友就是官方说法（巴基斯坦、朝鲜）。美国的盟友，实际上<strong>最不可能被换掉的盟友一定是以色列</strong>，顺序排第一；他一定要死保的利益一定是以色列，<strong>第二一定是日本</strong>。<strong>欧盟是排在他们后面的</strong>。」（27:51–28:18）</blockquote>
+<p>理由是&quot;支点&quot;，不是&quot;价值观&quot;（28:18–29:10）：</p>
+<blockquote>「以色列：我保住以色列，我就可以长期在中东有一个支点，我能控制所谓的<strong>能源通道</strong>——这是他要保以色列最现实的原因。日本很简单，随着全球经济增长的重点转到亚太，<strong>我保住日本，我就保住了我在这个地方的影响力</strong>。完全没有任何意识形态（考虑），他会选择他最重要的两个盟友。」（28:18–29:10）</blockquote>
+<p>而支点关系是双向的（29:10–30:00）★：</p>
+<blockquote>「这也就导致了<strong>新保守主义这批人很容易被以色列跟日本反过来影响</strong>。你想着利用以色列去控制（中东），以色列也想着利用你去消灭它地区最大的对手伊朗。所以<strong>好的新保守主义者会采取一种战略模糊的方式</strong>：我让你伊朗以为我可能要消灭你，但实际不会；我让你以色列觉得我随时有可能抛弃你，实际不会。他要维持这样一个<strong>战略模糊平衡</strong>。」（29:10–29:39） 「<strong>他对台湾也是一样的</strong>：我让你台湾觉得随时我有可能抛弃你，这样你才会买我美国的军火。但实际上他不会抛弃台湾。他对日本也是这样操作。」（29:39）</blockquote>
+<h3 id="07-post-midterms-two-14">3.10 MAGA 与&quot;特朗普是最大叛徒&quot;（31:47–35:05）★</h3>
+<p>讲者先给 MAGA 的&quot;四条纲领&quot;（32:15–33:13）：</p>
+<ol><li><strong>创造就业、汇拢底层</strong>，让制造业回归——&quot;这是你特朗普对我们许诺的&quot;；</li><li><strong>清查华盛顿腐败、降低政治运行成本</strong>——&quot;<strong>反腐这个东西本质是一种裁员</strong>，是给治理结构瘦身，你不能越反这个国会山老爷越多&quot;；</li><li><strong>在国内贫富差距与产业问题解决之前，不能对外煽动开兵</strong>——&quot;先把这一拳收回来，先完成国内力量整合&quot;。</li></ol>
+<p>而特朗普三条全反着做（34:06–34:36）：</p>
+<blockquote>「结果特朗普完全是反着做的。<strong>特朗普是跟国际资本勾结得最深的一届美国总统</strong>——他上来搞的是减税，深深拉大了美国的贫富差距；他发动了美国自苏联解体以来<strong>最失败的、最不应该发动的一场战争</strong>，就是跟伊朗的战争。这三件事就决定了：MAGA 运动最大的叛徒、以及需要被消灭的人，<strong>就是特朗普自己</strong>。」（34:06–34:36）</blockquote>
+<p>但 MAGA 没有能力处理这件事（34:36–35:05）：</p>
+<blockquote>「但是如何消灭特朗普、如何把这个人（处理掉），甚至利用特朗普的死亡作为 MAGA 运动的<strong>正资产</strong>，<strong>他们没有这个脑子</strong>。但是谁有这个脑子呢？我们往下看。」（34:36–35:05）</blockquote>
+<h3 id="07-post-midterms-two-15">3.11 硅谷右派：钱从哪来，信条是什么（35:05–40:26）★</h3>
+<blockquote>「2024 年特朗普的胜选，除了他再次整合了 MAGA 运动那些大 V、包括之前为他事业甚至殉难的查理·柯克这些人，那<strong>谁给这些人出钱呢？</strong> 你光靠说是不行的。这个钱其实<strong>是从硅谷来的</strong>。」（35:05–35:34）</blockquote>
+<p>硅谷的选择有两层（35:34–36:55）：</p>
+<blockquote>「硅谷在美国的国内危机面前，也做出了自己的选择：<strong>要不惜一切地发展科技技术</strong>……第二就是要利用这种技术的发展，<strong>捍卫白人在人类中不可取代的地位</strong>。」（35:34–36:00） 「我之前推荐过 Palantir 的 CEO 的著作《<strong>科技共和国</strong>》（The Technological Republic）。我推荐的是<strong>英文版</strong>——中信出版社翻译的那个版本把所有我认为有价值的东西都删掉了，把它阉割成了一本成功学。你去看 Alex Karp 的英文版，他就会说：<strong>白人的地位是由什么来奠定的？上溯到古希腊就发现，是因为白人在制造业跟科技的发达，而不是因为肤色。</strong> 这个逻辑很简单：如果我们失去了制造业和科技的领先地位，那白人就失去了自己在人类中的地位——<strong>所以我们要不惜（一切）发展科技，哪怕美国死掉一半人也无所谓</strong>。」（36:00–36:55） 「这就是硅谷右派的<strong>核心意识形态</strong>。他们给特朗普出钱去资助 MAGA 运动，恰恰是看中 MAGA 的<strong>破坏力</strong>——能够让特朗普更轻松地入主白宫、肆无忌惮地推行对他们有利的经济政策。」（36:55）</blockquote>
+<p>而现在他们也在算另一笔账（37:21–37:50）：</p>
+<blockquote>「但现在很不妙：特朗普因为他失去了对选民的号召力，那就意味着<strong>硅谷右派给他多少钱，MAGA 也选不上了</strong>，他也就成了硅谷右派的负资产。同样跟 MAGA 一样，他们也想在特朗普的死亡中获益——<strong>但跟 MAGA 不一样的是，他们是真有办法的。</strong>」（37:21–37:50）</blockquote>
+<p>（接下来讲者对某 AI 公司及其 CEO 有一段极强烈的负面定性，并称其技术能力足以瘫痪交易所、其 CEO 频繁接触梵蒂冈试图为&quot;AI 具有灵魂&quot;寻求背书。这些说法<strong>未经证实，属讲者个人判断与转述的爆料</strong>，本笔记只记其&quot;硅谷右派正在为后特朗普时代布局&quot;这一结构性判断，不复述具体指控。）</p>
+<figure class="fig"><img src="../figs/h07-silicon.jpg" alt="图｜共和党：硅谷右派（a16z、蒂尔、万斯）" loading="lazy"><figcaption>图｜共和党：硅谷右派（a16z、蒂尔、万斯）</figcaption></figure>
+<h3 id="07-post-midterms-two-16">3.12 福音派与德桑蒂斯（40:26–42:13）</h3>
+<blockquote>「福音派在这次选举中，要么投了民主党的票，要么就不出来投票。这就导致有一些认为自己可以取代特朗普的人——我说的就是<strong>德桑蒂斯</strong>。」（40:53–41:24） 「德桑蒂斯在 2024 年的初选中，是<strong>第一个提出&quot;没有特朗普的特朗普主义&quot;的人</strong>。他的主张完全一样，但他说<strong>特朗普是这个运动的负资产</strong>。我不得不说德桑蒂斯这句话说得还是很对的：你的这些主张都是对的，但<strong>说这个主张的人不对</strong>——那他就隐含着：如果这些话由我来说，那应该就没问题。而德桑蒂斯是海军陆战队出身、为国流血牺牲过的。」（41:24–41:45） 「德桑蒂斯在这次大选中非常牛逼地<strong>守住了自己的阵地</strong>，没有让民主党进一步扩张。所以德桑蒂斯是有可能的。」（41:45–42:13）</blockquote>
+<p>讲者在这里插了一句半开玩笑的话（42:44）：</p>
+<blockquote>「所以大家应该对我们的&quot;川建国同志&quot;保持一种尊敬——在这种大风大浪之中，仍然守住了底线，仍然坚持中美俄的合作，非常不容易，还在捍卫旧秩序，太不容易了。<strong>所以我为什么一开始就说，在美国所有的疯子里面，特朗普是唯一一个不想折腾的正常人，最后被带到沟里去了，也算是一个可怜人。</strong>」（42:44–43:13）</blockquote>
+<h3 id="07-post-midterms-two-17">3.13 两党对比：同忧者相亲，同欲者相赠（43:13–46:58）★</h3>
+<blockquote>「总结一下共和党的情况：<strong>共和党的传统派系损失是远大于民主党的</strong>。那未来的趋势极有可能是<strong>新保守主义跟硅谷右派联合起来，通过对外干涉的方式促成党内势力整合</strong>。因为共和党基本已经丢掉了国内的社会面。」（43:13–43:46） 「你会发现一个点：<strong>民主党它有很多牌可以打，它不着急</strong>；但对于共和党来说，它的损失已经很大，<strong>它必须快速地完成整合，才能维持住和民主党的（均势）</strong>。那么在这种情况下，谁有可能最先完成整合、更快地发动那个猝不及防的（行动）——甚至是对内对外的军事行为？」（43:46–44:15）</blockquote>
+<p>而四派各有各的生死危机（44:41–46:31）：硅谷右派怕&quot;民主党上台真把数据中心禁了&quot;&quot;真把黄仁勋抓了，我的卡造不出来&quot;；新保守主义则被伊朗战争重创了信誉——</p>
+<blockquote>「这场战争成了美国在冷战之后最失败的一场战争，这对五角大楼、对 CIA、对海军的信誉的伤害，甚至对情报体系决策集团的伤害，甚至是对<strong>美国军队在民间的威望</strong>的损害，都已经到了生死存亡之际。因为美军在美国民间的声望——我说的甚至不是美国军队集体，而是普通的美军士兵——只要你在美国机场，只要有大兵拎着包坐飞机回来，<strong>人民会自动站成两排，目送他们优先穿过机场，甚至会鼓掌</strong>。这是美军长期以来在民间的地位，但这场战争严重损害了它。」（45:07–46:03）</blockquote>
+<p>于是那句方法论式的结论（46:31–46:58）★★：</p>
+<blockquote>「共和党的四个派系面临着巨大的危机，特朗普本人也面临着巨大的危机，<strong>而巨大的危机就会导致他们会率先行动</strong>。这也是<strong>我更看好共和党的整合、而不是民主党</strong>的道理。<strong>同忧者相亲</strong>——大家都有担心被消灭的命运，所以他们更容易相互配合；<strong>同欲者相赠</strong>——你看民主党那边，两派民粹有共同的欲望，这就坏了。而共和党这四个派系他们有共同的<strong>担忧</strong>，所以他们更容易整合。」（46:31–46:58）</blockquote>
+<h3 id="07-post-midterms-two-18">3.14 黄仁勋专题：为什么现在查华人（46:58–49:13）★</h3>
+<blockquote>「大家可能有些奇怪：为什么在中期选举之后、民主党现在控制了很多司法机构的情况下，<strong>立马就发起了对黄仁勋、苏姿丰这些华人的调查</strong>？但如果我们回顾一下、理解到民主党这一块——虽然奥巴马作为个人是最大影响，但<strong>从派系来说，赢得最狠的当然不是进步派，而是南方民主党</strong>。而我之前详细讲述过南方民主党的法西斯倾向、种族天梯倾向、对非白人的天然歧视和不信任，以及这个东西传递到国会的民主党之后，那帮圆滑的老家伙<strong>不会拒绝，只会把这个趋势为我所用</strong>——立马就发动了对一切受 AI 影响的华人（高管）的调查。」（46:58–48:17）</blockquote>
+<p>而黄仁勋&quot;复位&quot;的代价（48:17–49:13）：</p>
+<blockquote>「那黄仁勋是怎么复位、怎么重新成为 CEO 的呢？这里面唯一的核心事件其实就是在<strong>深圳的那场三方会议</strong>。而这个事情对黄仁勋本身<strong>并不是好事</strong>——你毕竟是个美国人，我如果拉完时间线，发现导致你复位的是（那场会议），那你这个所谓的&quot;卖国&quot;的罪名，你想不做实也不太可能。所以<strong>他回到英伟达之后，他的行动自由度就很低了</strong>，他跟硅谷右派、特朗普之间就<strong>绑死了</strong>，实际上对他本人是不利的。」（48:17–49:13）</blockquote>
+<p>结论（49:13）：</p>
+<blockquote>「随着民主党对美国国内权力的把持，以及两党的极端分子——不管是民主党那边的左翼极端，还是共和党这边新保的对外扩张欲望——<strong>更强烈的排华浪潮恐怕不可避免</strong>。这个是我一定要提醒大家的。」（49:13）</blockquote>
+<h3 id="07-post-midterms-two-19">3.15 特朗普的墙角：为什么只剩对外（49:44–54:50）★</h3>
+<p><strong>第一层：他是一个&quot;想回到过去&quot;的人。</strong></p>
+<blockquote>「他的这种比较里根式的、讲大国关系协调的认知，其实是非常古典、保守跟落伍的。里根当时苏联还没有解体，里根在公开场合还是试图维持中美苏的<strong>大三角关系</strong>——这个格局的稳定保证了世界秩序的稳定，世界秩序稳定了，资本才能自由流动，大家才能做生意。<strong>但在目前这个大变革、大动荡的时候，他就显然成了那个螳臂挡车的人、孤独的、不合时宜的人。</strong>」（50:00–50:55）</blockquote>
+<p>而&quot;过去&quot;具体是什么（51:24–51:54）：</p>
+<blockquote>「他怀念的是 <strong>80 年代的美国</strong>。他还没破产的时候——苏联解体的第二年他就破产了，银行就不给他贷款，于是他被迫去开（公司）、接了一批东欧的下岗职工。<strong>特朗普并不是一开始就要干这个事的。</strong>」（51:24）</blockquote>
+<p><strong>第二层：一旦意识到对伊朗的战争不可避免，他就已经是&quot;政治毒药&quot;。</strong></p>
+<blockquote>「他意识到战争爆发就意味着他会失去 MAGA 的选择，会给民主党巨大的口实，而这些人不仅会导致他成为民主党连续政治追杀的对象，他甚至成了自己原来基本盘——硅谷右派跟 MAGA——的资产（负资产），以及成了德桑蒂斯这种人绝对可以取而代之的对象。<strong>极其危险。</strong>」（51:54–52:43） 「一旦 2028 年他和平下台、民主党和平上台，以民主党那批人的构成——律师、记者、媒体——这些人会把特朗普的家族、他想庇护的这些人<strong>收拾到什么程度</strong>？以特朗普跟希拉里、克林顿的密切关系，他不难想象到自己的悲惨结局。<strong>目前老特是绝对不能允许这件事发生的。</strong>」（52:43–53:31）</blockquote>
+<p><strong>第三层：输了议会的领导人，只能在外交军事上释放精力。</strong></p>
+<blockquote>「即使我们不考虑特朗普本人的境遇和人格，你输光了两院……你就看<strong>马克龙</strong>为例：他在输掉议会多数的情况下，只能在外交军事领域释放精力，<strong>马克龙甚至瞒着国会偷偷给乌克兰派了一小支法军了，就在前线待着</strong>。这就是他没事干了，因为国内他啥都干不了。特朗普现在也是这个样子。」（53:31–53:56） 「你国会两院你都是少数，你想退啥都退不掉，内政你基本啥都干不成，那特朗普又是一个<strong>精力非常旺盛</strong>的人，那你说他能干啥？<strong>他只能把精力放在对外政策上。</strong>」（53:56–54:22）</blockquote>
+<p>结论（54:22–55:18）：</p>
+<blockquote>「这两个原因结合特朗普本人被逼到墙角的情况，就会导致他会在未来两年里<strong>干出远比打伊朗更抽象的大新闻</strong>。而 MAGA、硅谷右派、甚至德桑蒂斯拉起来的福音派，都试图<strong>预测和利用</strong>这场大新闻，来提前完成对共和党的（整合）——抢在民主党前面，夺下美国国内政治变革的头筹。」（54:22–54:50） 「这大概就是中期选举已经给我们明确昭示的美国未来的政治演变。而它完全符合我们之前在<strong>康波</strong>中悟到的：美国人每次在康波（底部）的时候，他都会<strong>对外扩张</strong>。（这次）我估计也是不可避免的，这个苗头已经很明确了。」（54:50–55:18）</blockquote>
+<h3 id="07-post-midterms-two-20">3.16 问答：五个问题（55:18–62:12）</h3>
+<p><strong>① 为什么一定要打伊朗？</strong></p>
+<blockquote>「这个目前已经揭露了。你去看《纽约时报》，包括后来辞职的反恐中心主任和辞职的情报总监对国会的质询，都已经说得很清楚了：<strong>是被内塔尼亚胡的错误情报引导了</strong>——他让特朗普相信能够在 24 小时之内拿下（伊朗），所以他就打了。这是很明确的事实。」（56:23–56:53）</blockquote>
+<p><strong>② 对外战争与内战，哪个可能性更大？</strong></p>
+<blockquote>「我觉得美国肯定是<strong>先对外打仗</strong>。首先 MAGA、共和党还在台上，这次选完之后非常出乎意料的是<strong>新保这批人都在，他们没被选下去</strong>；而且伊朗这个问题必须要有一个结论，要不然美军（的威望）还是说不过去的。所以一定是更激进的对外战争放在前面，内战放在后面。<strong>而民主党它更多准备的是内战。</strong>」（57:21–57:43）</blockquote>
+<p><strong>③ 会不会发生金融危机？</strong></p>
+<blockquote>「我反而认为，<strong>一旦对外战争爆发、美国转入战争模式之后，它的金融危机就转嫁为了军事危机跟政治危机</strong>，我们就不会去思考它的金融问题。」（57:43–58:13）</blockquote>
+<p><strong>④ 对外会发生在哪里？</strong></p>
+<blockquote>「我个人这个就不能直接说了。但是我认为从美国的利益角度来说，<strong>目前击败俄罗斯是最靠谱的</strong>——只要他在乌克兰稍微加码，就可以击败俄罗斯，然后赢得一次类似苏联解体的胜利。这个是很明确的，因为<strong>俄罗斯现在前线的后勤已经被乌克兰的无人机以非常低的成本压制了</strong>。」（58:42）</blockquote>
+<p><strong>⑤ 三方会谈对格局的影响？</strong></p>
+<blockquote>「我觉得影响很有限。因为<strong>特朗普已经失去了权力，他说的已经不算了</strong>。三方会谈中分量最重的仍然是美国，如果美国总统说的不算的话，我认为这个影响是有限的。」（59:21）</blockquote>
+<p><strong>⑥（追加）对中国最直接的影响？</strong></p>
+<blockquote>「就是<strong>芯片</strong>。像黄仁勋被停职这段时间，<strong>字节跳动最大的数据供应商，它的 IPO 就暂停了</strong>，这是最直接的影响。而随着特朗普不稳定、他很快失去权力，<strong>对中国芯片的（管制）政策，两党都会一起推进</strong>，让我们更难买到美国的先进芯片，这就会严重影响到中国人工智能的发展。」（61:14）</blockquote>
+<hr>
+<h2 id="07-post-midterms-two-21">四、术语订正与关键人名</h2>
+<h3 id="07-post-midterms-two-22">4.1 术语订正表</h3>
+<div class="tw"><table><thead><tr><th>转写</th><th>应为</th><th>依据 / 说明</th></tr></thead><tbody><tr><td>宣逸 / 宣逸老师 / 威毅</td><td><strong>轩逸</strong>（全库统一口径）</td><td>讲者名在语音转写中有多种同音写法，本仓库一律写作&quot;轩逸&quot;</td></tr><tr><td>康博 / 康波</td><td><strong>康波（周期）</strong></td><td>54:50</td></tr><tr><td>川建俄</td><td><strong>川建国</strong>（网络对特朗普的戏称）</td><td>42:44</td></tr><tr><td>德克萨托 / 哈拉斯加</td><td><strong>得克萨斯 / 内布拉斯加</strong></td><td>02:25</td></tr><tr><td>三黑党</td><td><strong>三 K 党</strong></td><td>10:56</td></tr><tr><td>牙利安人</td><td><strong>雅利安人</strong></td><td>11:50</td></tr><tr><td>曼达尼</td><td><strong>马姆达尼</strong>（Zohran Mamdani）</td><td>04:52；转写原文即作&quot;马姆达尼&quot;，此处仅统一译名</td></tr><tr><td>桑德斯</td><td><strong>桑德斯</strong>（Bernie Sanders）</td><td>04:21</td></tr><tr><td>纽森</td><td><strong>纽森</strong>（Gavin Newsom）</td><td>08:09</td></tr><tr><td>奥索夫</td><td><strong>奥索夫</strong>（Jon Ossoff）</td><td>20:00</td></tr><tr><td>塔拉里科 / 塔拉里克</td><td><strong>Talarico</strong>（得州民主党新星，姓名用字未核实）</td><td>13:47</td></tr><tr><td>德桑尼斯 / 德桑蒂斯 / 德汤蒂斯</td><td><strong>德桑蒂斯</strong>（Ron DeSantis）</td><td>41:24</td></tr><tr><td>努比奥 / 卢比奥</td><td><strong>卢比奥</strong>（Marco Rubio）</td><td>26:56</td></tr><tr><td>帕兰蒂尔 / 卡普</td><td><strong>Palantir / Alex Karp</strong></td><td>36:00</td></tr><tr><td>《科技共和国》</td><td><strong>The Technological Republic</strong></td><td>36:00</td></tr><tr><td>彼得蒂尔</td><td><strong>彼得·蒂尔</strong>（Peter Thiel）</td><td>39:40</td></tr><tr><td>A 社 / 达里昂</td><td><strong>Anthropic / Dario Amodei</strong>（讲者对其有极强负面定性，未证实）</td><td>37:50–39:40</td></tr><tr><td>苏泽峰</td><td><strong>苏姿丰</strong>（Lisa Su）</td><td>47:28</td></tr><tr><td>黄文勋 / Jason Huang</td><td><strong>黄仁勋</strong>（Jensen Huang）</td><td>47:28</td></tr><tr><td>义军突起</td><td><strong>异军突起</strong></td><td>03:52</td></tr><tr><td>归骨又判</td><td><strong>硅谷右派</strong>（谐音，据上下文）</td><td>44:41</td></tr><tr><td>万思尚无</td><td><strong>万斯尚无</strong>（J.D. Vance）</td><td>44:41</td></tr><tr><td>原华的老家伙</td><td><strong>圆滑的老家伙</strong>（据上下文）</td><td>47:55</td></tr><tr><td>周全扩张</td><td><strong>州权扩张</strong></td><td>17:26</td></tr><tr><td>建筑块</td><td><strong>建制派</strong>（据上下文推测）</td><td>03:24</td></tr><tr><td>&quot;我们的川建俄统治&quot;</td><td><strong>&quot;我们的川建国同志&quot;</strong></td><td>42:44</td></tr></tbody></table></div>
+<h3 id="07-post-midterms-two-23">4.2 关键结构</h3>
+<p><strong>民主党五派</strong>：进步派（桑德斯 / 曼达尼、哈桑，有基层组织）｜奥巴马派（民权运动 + 技术官僚 + 黑人党团）｜供给派（纽森）｜国会派（舒默、杰弗里斯）｜南方民主党（换家最大受益者）。</p>
+<p><strong>共和党四支</strong>：新保守主义（小布什、拉姆斯菲尔德、切尼、卢比奥）｜MAGA｜硅谷右派（Palantir、彼得·蒂尔、万斯）｜福音派（德桑蒂斯）。</p>
+<p><strong>美国盟友排序</strong>：以色列 ＞ 日本 ＞ 欧盟。</p>
+<hr>
+<h2 id="07-post-midterms-two-24">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>中期选举结果</td><td>最坏组合（两院皆失）；对中国的压力会从内政转向外交</td></tr><tr><td>传统政治家族</td><td>影响力已不存在；民主党重组、共和党消亡</td></tr><tr><td>民主党最大赢家</td><td>个人＝奥巴马；派系＝南方民主党；技术操作＝国会派</td></tr><tr><td>换家策略</td><td>成功，且用&quot;进步&quot;语言完成包装（反基督教民族主义、非二元神学）</td></tr><tr><td>民主党能否整合</td><td><strong>不能</strong>——左翼民粹与种族天梯不可调和，且没有 20 年</td></tr><tr><td>共和党态势</td><td>损失远大于民主党；新保守主义 + 硅谷右派可能联合，借对外干涉完成整合</td></tr><tr><td>谁先整合成功</td><td><strong>共和党</strong>——&quot;同忧者相亲，同欲者相赠&quot;</td></tr><tr><td>特朗普</td><td>不是极端派，而是被极端派绑架的旧式政客；已成 MAGA 与硅谷右派的共同负资产</td></tr><tr><td>特朗普的未来行为</td><td>只剩对外一条路，未来两年会出&quot;比打伊朗更抽象的大新闻&quot;</td></tr><tr><td>盟友排序</td><td>以色列 ＞ 日本 ＞ 欧盟；支点逻辑，非意识形态</td></tr><tr><td>对台</td><td>战略模糊——让你怕被抛弃，才会买军火；实际不会抛弃</td></tr><tr><td>排华</td><td><strong>不可避免</strong>，且是两党共同推进</td></tr><tr><td>对中国的直接冲击</td><td>芯片管制更严；数据供应商 IPO 已暂停</td></tr><tr><td>战争顺序</td><td>先对外（伊朗必须有结论、新保仍在位），内战在后（民主党准备的是内战）</td></tr><tr><td>金融危机</td><td>若转入战争模式，会转嫁为军事与政治危机</td></tr><tr><td>&quot;最靠谱&quot;的击败对象</td><td><strong>俄罗斯</strong>（乌克兰无人机已低成本压制俄后勤）</td></tr><tr><td>康波</td><td>美国在康波底部倾向于对外扩张，这次苗头已明确</td></tr></tbody></table></div>
+<hr>
+<h2 id="07-post-midterms-two-25">六、未展开与留白</h2>
+<ol><li><strong>&quot;南方民主党＝法西斯&quot;这个定性，是全讲最重的判断，但证据是历史的、不是当下的。</strong> 从内战、三 K 党、种族天梯一路推到现在，中间缺了 1960 年代民权法案之后南方民主党的转型（以及南方转向共和党的&quot;尼克松南方战略&quot;）。这一段历史的省略，使&quot;换家&quot;这个结论失去了关键的中间环节。</li><li><strong>&quot;用进步语言包装法西斯&quot;的论证，靠的是一个人（塔拉里科）的两段神学推论。</strong> 一个人能提出精巧论证，不等于一个派系完成了意识形态改造。样本太薄。</li><li><strong>&quot;民主党整合不了&quot;，但没有给时间尺度。</strong> &quot;没有 20 年&quot;是一个修辞，不是判据。什么条件下算整合成功、什么条件下算失败，没有界定。</li><li><strong>&quot;同忧者相亲，同欲者相赠&quot;是一句好话，但它不能预测行动。</strong> 有共同担忧的派系也可能互相推诿（谁先出头谁先死）。这句话解释了动机，没有解释能力。</li><li><strong>&quot;特朗普会干出更抽象的大新闻&quot;——没有任何形式约束。</strong> 是战争、是制裁、还是内政非常手段？没有给出可证伪的范围，这使这个判断无法被事后检验。</li><li><strong>盟友排序&quot;以色列＞日本＞欧盟&quot;，缺一个反例检验。</strong> 如果以色列真是第一，为什么美国在若干次中东冲突中并没有无条件跟随？排序成立需要&quot;代价测试&quot;（愿意付出多大代价），讲者没有给。</li><li><strong>&quot;黄仁勋被停职&quot;这件事本身没有交代。</strong> 什么时间、什么程序、谁发起的、是否已复职——全部略过，直接进入&quot;他的行动自由度很低&quot;的结论。这是全讲信息最不完整的一处。</li><li><strong>&quot;字节最大数据供应商 IPO 暂停&quot;没有点名、没有时间、没有监管依据。</strong> 作为一个&quot;最直接的影响&quot;，它是全讲唯一一个可核查的具体事实，却最模糊。</li><li><strong>对硅谷右派某公司的指控，属转述爆料。</strong> 讲者自己也说&quot;华尔街日报、纽约时报的一些爆料&quot;，但未给出可核查的文本；笔记已按&quot;未证实&quot;处理。</li><li><strong>全程没有讨论中国该怎么应对。</strong> 除了结尾一句&quot;排华浪潮不可避免&quot;&quot;芯片更难买&quot;，没有任何对策层的内容。这一讲的定位是&quot;看清对手&quot;，不是&quot;给出方案&quot;。</li></ol>
+<hr>
+<h2 id="07-post-midterms-two-26">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 05《中期选举专题》</strong>：这是同一场选举的&quot;事前—事后&quot;两讲。05 讲给的是四象限推演与五个议题标签，07 讲是结果出来后按派系拆解。<strong>两讲合起来，才是&quot;美国政治怎么运转&quot;的完整方法：先看结构，再看人。</strong></li><li><strong>↔ 04《移民及白人》</strong>：那一讲讲的是&quot;1968 总开关&quot;与白人身份政治的结构；这一讲里&quot;基督教民族主义 vs 反基督教民族主义&quot;、&quot;白人的地位来自制造与科技而非肤色&quot;，都是那条线的延伸。<strong>身份政治没有被解决，只是换了载体。</strong></li><li><strong>↔ 06《法国》</strong>：讲者在 53:31 直接引马克龙——&quot;输掉议会多数的总统只能在外交军事上释放精力&quot;。<strong>法国那一讲的&quot;1789 时刻&quot;，在这里变成了美国版的&quot;跛脚总统向外转&quot;。</strong></li><li><strong>↔ 03《俄乌》</strong>：问答里&quot;击败俄罗斯是最靠谱的&quot;&quot;俄后勤已被无人机低成本压制&quot;，是俄乌那一讲战场判断的延续。而&quot;三方各自算计&quot;的结构，在这里变成&quot;美国盟友排序&quot;的具体版本。</li><li><strong>↔ 01《伊朗》</strong>：本讲两次回到伊朗——&quot;特朗普被内塔尼亚胡的错误情报引导&quot;&quot;伊朗战争是冷战之后美国最失败的一场战争&quot;。<strong>01 讲是&quot;为什么会打&quot;，07 讲是&quot;打了之后代价由谁承担&quot;。</strong></li><li><strong>↔ 02《日本》</strong>：盟友排序里日本第二，理由是&quot;全球经济增长重点转到亚太，保住日本就保住了影响力&quot;。这与 02 讲&quot;日本从未自主过&quot;的结论互为印证——<strong>日本在美国体系里的位置，是支点，不是伙伴。</strong></li><li><strong>↔ 宏观 07《认知与市场》</strong>：陈鹏在同一周讲&quot;叙事是有主权的&quot;&quot;明年民主党主导议会后在认知作战上尤其值得警惕&quot;。轩逸从<strong>派系结构</strong>推，陈鹏从<strong>叙事效果</strong>推，两人指向同一件事：<strong>明年来自外部的认知压力会上升。</strong></li><li><strong>↔ 政策 06《中国崩溃论的账本》</strong>：张子彤拆的是&quot;外部怎么说中国&quot;，轩逸拆的是&quot;外部为什么这么说、谁在说&quot;。<strong>一个处理话语，一个处理结构。</strong> 而&quot;排华浪潮不可避免&quot;这句话，正是两讲之间最短的那条连线。</li></ul>
+<hr>
+<h2 id="07-post-midterms-two-27">八、一句话记住这一讲</h2>
+<blockquote><strong>这场中期选举真正的结果不是&quot;民主党赢了&quot;，而是两党各完成了一次换血：民主党用&quot;换家策略&quot;把南方基督徒重新洗回自己阵营，赢家是奥巴马（个人）、南方民主党（派系）和国会老手（技术），但左翼民粹要社会主义、南方民主党要种族天梯，两样东西不可能装进同一个瓶子，所以它赢了牌却没有时间整合；共和党更惨，老派直接消亡，剩下的是对外鹰派的新保守主义、被特朗普背叛的 MAGA、出钱买未来的硅谷右派、以及不出门投票的福音派——四派各有死局，所以&quot;同忧者相亲&quot;，它反而会先整合、先动手。至于特朗普，他不是疯子，他是一个想回到 80 年代、却被极端派裹挟的旧式政客；两院皆失之后他内政全废、又怕 2028 年被清算，只剩对外一条路。</strong> 看清这一层，就知道接下来两年最该防的不是&quot;美国讲不讲道理&quot;，而是&quot;美国两党谁都要对中国更强硬&quot;。</blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

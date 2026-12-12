@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>总纲 · Macro &amp; Market Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="index.html">总图</a><span class="sep">/</span><a href="README.html">总纲</a>
+  <span class="sep">/</span><span>总纲</span>
+  <span class="nav"></span>
+</div></div>
+<main>
+<h1 id="doc-1">Macro &amp; Market Notes · 宏观与市场系列讲义笔记</h1>
+<blockquote>陈鹏（彭哥）· 2026 年 4 月 — 12 月 · 七讲 由本地视频离线语音转写整理，保留讲者论证结构与时间戳，含讲者本人的事后自我修正。</blockquote>
+<h2 id="doc-2">目录</h2>
+<ol><li>[这是什么](#这是什么)</li><li>[方法论底座：五件工具](#方法论底座五件工具)</li><li>[系列骨架：从证伪到认知](#系列骨架从证伪到认知)</li><li>[各讲之间如何呼应](#各讲之间如何呼应)</li><li>[如何阅读](#如何阅读)</li><li>[仓库结构](#仓库结构)</li><li>[来源与可信度说明](#来源与可信度说明)</li><li>[更新日志](#更新日志)</li></ol>
+<hr>
+<nav class="toc"><div class="t">目录</div><ol><li><a href="#doc-2">目录</a></li><li><a href="#doc-3">这是什么</a></li><li><a href="#doc-4">方法论底座：五件工具</a></li><li><a href="#doc-10">系列骨架：从证伪到认知</a></li><li><a href="#doc-11">各讲之间如何呼应</a></li><li><a href="#doc-17">如何阅读</a></li><li><a href="#doc-18">仓库结构</a></li><li><a href="#doc-19">来源与可信度说明</a></li><li><a href="#doc-20">更新日志</a></li></ol></nav>
+
+<h2 id="doc-3">这是什么</h2>
+<p>同一位讲者、一套框架、七个切面。从一次被集体证伪的看空开始，经日本七十年的对照，落到市场分化、通胀与转折点的方法论，最后收在&quot;认知&quot;这个词上。</p>
+<p>全册其实只回答两个问题：</p>
+<blockquote><strong>供给端是否完整？钱是周期性的还是趋势性的？</strong></blockquote>
+<p>而第七讲给这两个问题加了一个前置条件：<strong>你用来回答它们的那个框架，本身可能是有主权的、有偏见的、有滞后的。</strong></p>
+<p>本册是三册里唯一<strong>带自我审计</strong>的一册：讲者在第七讲公开对账自己年初的判断，承认&quot;低估了政治局会议、五中全会、利率，以及利益集团的绝望&quot;。这一点值得在读之前就知道——<strong>他不是在给你结论，他是在给你一套可以被检验的方法。</strong></p>
+<hr>
+<h2 id="doc-4">方法论底座：五件工具</h2>
+<h3 id="doc-5">工具一：供给端完整性</h3>
+<p>一个经济体的供给端是否完整，决定它<strong>只能做周期性的货币政策，还是有条件做趋势性的货币政策</strong>。这是全册的地基：A 股二十年的&quot;周期图&quot;与标普的&quot;趋势图&quot;，差别不在需求端，在供给端。</p>
+<h3 id="doc-6">工具二：利空的事实基础</h3>
+<p>任何一次集体看空，<strong>先问它的事实基础在哪</strong>；找不到，就是情绪的自我实现。第一讲用三月数据证伪滞胀论，第二讲用七十年数据证伪&quot;中国会失去三十年&quot;，第三讲用央行与利率证伪&quot;市场没主线&quot;。</p>
+<h3 id="doc-7">工具三：比较优势与产业升级</h3>
+<p>政策与产业位置随比较优势变化；<strong>跟随阶段效率高，创新阶段需要另一种能力</strong>。第二讲用日本产业的渐次升级与半导体被拆解证明这条；第七讲用它解释&quot;为什么低门槛行业扩产必内卷&quot;（通威从鱼饲料转光伏）。</p>
+<h3 id="doc-8">工具四：回到钱的逻辑</h3>
+<p>迷糊时回到货币与利率；方向确定时，<strong>节奏往往比方向更慢</strong>。第五讲（通胀）、第七讲（低利率即放水、明年还有 10–20BP 空间）是这条工具的两次应用。</p>
+<h3 id="doc-9">工具五：认知滞后（第七讲新增）</h3>
+<p><strong>认知建在物质能力上，但人先感受到的是成本，不是收益</strong>，所以当一个社会真的向上走时，认知必然落后于真实发展；滞后造成低估；低估修回来时是&quot;增长收益 + 认知收益&quot;的双击。</p>
+<p>这条工具的用途不是预测，而是<strong>解释为什么&quot;看对了却赚不到钱&quot;</strong>——第七讲把它用于自己，也用于整个市场。</p>
+<hr>
+<h2 id="doc-10">系列骨架：从证伪到认知</h2>
+<pre><code>01 说好的利空去哪了      ── 证伪一次集体看空（方法与胆量）
+        │
+02 知兴替，明得失        ── 七十年对照：日本从未自主过
+        │
+03 取次花丛且回顾        ── 上半年分化：央行的利率与两条趋势逻辑
+        │
+04 红旗还能多久          ── 四渡赤水：量变到质变（第一次）
+        │
+05 讲讲通胀             ── 通胀从哪里来、到哪里去（供给端是隐含前提）
+        │
+06 观察                 ── 四渡赤水（续）：转折点的方法论
+        │
+07 认知与市场            ── 收口：叙事有主权，认知有滞后，风险在对面</code></pre>
+<p>04 与 06 是<strong>同一战役的两次讲法</strong>：8 月讲&quot;量变到质变&quot;与底部判断，10 月把同一战役拆成决策方法论——<strong>绝境中的选择如何被事后确认为转折点</strong>。</p>
+<hr>
+<h2 id="doc-11">各讲之间如何呼应</h2>
+<h3 id="doc-12">① 01 / 02 / 03：同一套证伪术，三个对象</h3>
+<p>首课用三月数据证伪滞胀论；日本一讲用七十年数据证伪&quot;中国会失去三十年&quot;；分化一讲用央行与利率证伪&quot;市场没主线&quot;。<strong>三讲的结论不同，动作完全一样：先找事实基础，再谈判断。</strong></p>
+<h3 id="doc-13">② 04 ↔ 06：四渡赤水的两次讲法</h3>
+<p>04 讲给出&quot;量变四步&quot;（一渡被动脱离 → 二渡主动出击 → 三渡主动诱敌 → 四渡主动脱离）与&quot;认知滞后三机制&quot;；06 讲把同一战役拆成决策方法论，并加上&quot;司机与华夏幸福&quot;那个关于资产价格的比喻。<strong>两讲合起来，才是完整的一套&quot;转折点识别法&quot;。</strong></p>
+<h3 id="doc-14">③ 02 → 05：通胀是两国的分水岭</h3>
+<p>日本&quot;利率上行 + 通胀起来&quot;是发达经济体的困局；中国的低利率 + 低通胀则是需求端建设期的特征。第五讲把通胀单独拆开：从李悝的平籴到沃尔克，最后落在&quot;<strong>供给稳定是通胀的隐含前提</strong>&quot;。</p>
+<h3 id="doc-15">④ 05 → 07：从&quot;供给端决定通胀&quot;到&quot;供给端决定利率&quot;</h3>
+<p>第五讲说&quot;货币松紧是通胀的肉体，供求失衡才是灵魂&quot;；第七讲把同一逻辑用到货币政策上——&quot;<strong>当供给端足够强健，货币政策最有意义的指标就只剩利率</strong>&quot;。<strong>同一把尺子，量了两个对象。</strong></p>
+<h3 id="doc-16">⑤ 07：把方法上升为认知</h3>
+<p>结尾一讲从&quot;叙事是否有主权&quot;入手，回答为什么同一组事实在不同框架下会得出相反结论。它同时是<strong>对前六讲的元评论</strong>：前面所有的判断，都建立在某个认知框架上；而框架本身，可能是有归属的。</p>
+<hr>
+<h2 id="doc-17">如何阅读</h2>
+<ul><li><strong>第一次读</strong>：01 → 02 → 03 → 04 → 05 → 06 → 07。04 与 06 中间隔了通胀一讲，不要跳——两讲互为正反面。</li><li><strong>只关心结论</strong>：读每讲的「讲者的判断与预测」表，再看「一句话记住这一讲」。</li><li><strong>只关心方法</strong>：读 01 的「证伪术」、04 的「量变四步」、06 的「三条认知滞后机制」、07 的「趋势性 vs 冲击性判据」。</li><li><strong>注意</strong>：第七讲有大量对自身判断的修正与坦白（&quot;我也不是那么有信心&quot;&quot;谁也没能说服谁&quot;），这些地方比结论更有价值。</li><li><strong>想核对原话</strong>：正文引用都带 <code>[时:分]</code> 时间戳，可直接回看视频。</li></ul>
+<hr>
+<h2 id="doc-18">仓库结构</h2>
+<pre><code>macro-market-notes/
+├── index.html                 系列总图（深色）：时间线、五件工具、接线图、结论
+├── README.html                本页（总纲）
+├── notebook.json              站点配置
+├── lectures/
+│   ├── 01-where-did-bad-news-go.md/.html     说好的利空去哪了
+│   ├── 02-japan-lesson.md/.html              知兴替，明得失
+│   ├── 03-market-divergence.md/.html          取次花丛且回顾
+│   ├── 04-red-flag.md/.html                  红旗还能多久
+│   ├── 05-inflation.md/.html                 讲讲通胀
+│   ├── 06-observation.md/.html               观察
+│   └── 07-cognition-and-market.md/.html      认知与市场
+└── _work/（在工作区根目录，不随本册分发）
+    ├── transcribe/            离线转写与时间码文本
+    └── build/notebook.py      Markdown → HTML 渲染与站点生成</code></pre>
+<p><strong>两种格式</strong>：<code>.md</code> 便于检索修改，<code>.html</code> 为单文件成品（自带样式、无外部依赖、可离线打开）。</p>
+<hr>
+<h2 id="doc-19">来源与可信度说明</h2>
+<ol><li><strong>来源</strong>：本地视频离线转写（<code>faster-whisper large-v3</code>，GPU 本地推理），未上传任何音视频到第三方服务。</li><li><strong>转写误差</strong>：本册涉及大量人名、政策术语与英文模型名，同音异形错误较多（如&quot;张家敦→章家敦&quot;&quot;基钦周期&quot;被写成&quot;基金/激情周期&quot;&quot;朱格拉&quot;被写成&quot;诸葛拉&quot;、&quot;康波&quot;被写成&quot;康伯/抗拨&quot;、&quot;南微医学&quot;被写成&quot;南威医学&quot;）。可确定者已校正并列入各讲第四节。</li><li><strong>数据</strong>：讲者现场口述的数字（估值倍数、盈利增速、占比）多为记忆或口算。<strong>特别注意第七讲&quot;六倍认知差&quot;那段，讲者前后对美国资金成本的假设不一致（1% 与 6%），数字不宜当作精确结论，只宜当作方向判断。</strong></li><li><strong>立场</strong>：本笔记记录讲者观点与论证结构，不代表整理者立场。本册对市场有明确方向判断，<strong>不构成任何投资建议</strong>。</li><li><strong>自我修正</strong>：第七讲明确承认了若干误判（低估政治局会议、五中全会、利率、利益集团绝望），这些坦白已照原样保留，不做修饰。</li><li><strong>缺口</strong>：每讲「未展开与留白」列出讲者跳过、回避或证据不足的部分——第七讲的留白最多（估值方法、房地产城镇化剩余空间、&quot;货币只有一个锚&quot;的循环定义），引用时应避开。</li></ol>
+<hr>
+<h2 id="doc-20">更新日志</h2>
+<ul><li><strong>2026-12-12</strong>：建册。七讲正文与站点完成。转写语料：<code>首节</code> / <code>6.</code> / <code>11.</code> / <code>16.</code> / <code>21.</code> / <code>26.</code> / <code>32.</code>。</li><li><strong>2026-12-12</strong>：07 讲（认知与市场）来自 <code>32.</code>（12 月 8 日，约 126 分钟），含今年的自我审计、汇率与房地产两段重点、以及周期/港股/货币锚的问答。</li></ul>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

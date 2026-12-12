@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 · 讲讲通胀 · Macro &amp; Market Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>05 讲讲通胀</span>
+  <span class="nav"><a href="04-red-flag.html">← 上一讲</a><a href="06-observation.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="05-inflation-1">05 · 讲讲通胀</h1>
+<blockquote>日期：2026-09-15　|　时长：约 143 分钟（正课约 116 分钟，之后约 25 分钟问答与主持人总结）　|　讲者：陈鹏（&quot;彭哥&quot;） 系列位置：这一讲本该排在《知兴替，明得失》（日本）<strong>之前</strong>。主持人在 115:50 交代了原因：「当时我和彭哥都觉得日本 160 那个事根本留不住，所以先讲日本」，之后又插了一节《红旗还能多久》，&quot;拖拖拉拉正好拖到了现在&quot;。<strong>而拖到 9 月中旬反而撞上了一个好时点——美债 30 年期当天飙到 5.4。</strong></blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#05-inflation-2">一、讲座定位：拆掉一句被背诵了四十年的名言</a></li><li><a href="#05-inflation-3">二、核心命题</a></li><li><a href="#05-inflation-4">三、论证主线（带时间戳）</a></li><li><a href="#05-inflation-17">四、三个时代与一句总结（81:30–89:39）</a></li><li><a href="#05-inflation-21">五、问答部分：几个可以单独记的点（91:18–115:25）</a></li><li><a href="#05-inflation-22">六、术语订正与关键数字</a></li><li><a href="#05-inflation-23">七、讲者的判断与预测</a></li><li><a href="#05-inflation-24">八、未展开与留白</a></li><li><a href="#05-inflation-25">九、与其他讲次的接点</a></li><li><a href="#05-inflation-26">十、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="05-inflation-2">一、讲座定位：拆掉一句被背诵了四十年的名言</h2>
+<p>开场（02:12–05:05）讲者先交代了这个系列对自己的要求：</p>
+<blockquote>「书甲这边一直就给我定位，说希望讲点别的地儿可能不一定能听得着的，然后大家出去跟哥们喝酒吹牛，能吹点和大家不一样的对吧……然后有这个胡说八道的时候，你可以啪一下跳起来说『哎你说的不对』。」（02:40）</blockquote>
+<p>在这个要求下&quot;可讲的东西其实没有那么多&quot;。他回顾了前两讲的路数：讲汇率时，拆的是&quot;美国利率高所以我们必贬&quot;这个流行逻辑——<strong>&quot;在去年年底、今年年初的时候，其实就已经观察到这个现象了，就是我们降息的时候，反而我们的汇率是升的&quot;</strong>（03:37–04:06）；讲日本时，拆的是&quot;失去三十年全怪广场协议&quot;——<strong>&quot;广场协议只不过是恰好在那个时间点上发生了，它长期的逻辑是因为它的产业一直都是被美国爸爸主导的&quot;</strong>（05:05）。</p>
+<p>这一讲讲通胀，拆的是<strong>弗里德曼</strong>。</p>
+<p><strong>为什么是现在</strong>（06:04–08:57）：通胀已经是市场上最热的话题，但&quot;经济学家也好、大咖也好，他们讲的这个预测、他们梳理的这个逻辑，在现实里面就很难兑现&quot;。具体的事实是：</p>
+<blockquote>「美国大概从 21 年的下半年开始进入通胀……22 年 3 月份开始加息，到现在已经加了四年半了。21 年开始通胀到现在已经五年了，但是我们会看到<strong>通胀仍然没有能够回到它的管理目标的范畴以内</strong>。」（06:33–07:30）</blockquote>
+<blockquote>「这就意味着大家去梳理这个通胀逻辑的时候，可能中间会有一些相对来讲比较偏颇的东西，有一些可能大家<strong>奉为圭臬、觉得就是定理、就是牛顿定律一定对</strong>的东西，有可能出现了一些问题。」（07:30）</blockquote>
+<p><strong>当天正好有个现场坐标</strong>（07:59–08:27）：</p>
+<blockquote>「今天我们看见美债的利率又暴涨了，看来他们 9 月份的加息我估计是逃不过去了……<strong>30 年期的已经拉到 5.4 了</strong>，前两天拉到 5.2 几的时候，全市场就已经开始一惊一乍了，今天到 5.4 了。然后十年期的利率已经是 5.0 几了，<strong>已经是破五了</strong>。」</blockquote>
+<p>他还顺手点评了新任联储主席（转写作 &quot;Kevin Walsh&quot;，应为 <strong>Kevin Warsh／凯文·沃什</strong>）：&quot;他所谓这个不设立通胀目标、然后用一个相对来讲比较模糊的沟通机制来给自己找空间，我估计就不太找得到。&quot;</p>
+<p><strong>中国是另一个局面</strong>（08:57–10:27）：</p>
+<blockquote>「我们二三年以来<strong>四十个月</strong>，我们工业品都是通缩的。然后二三年七月以来<strong>十个季度</strong>，GDP 平减指数为负……到今年上半年其实就已经开始回正了。那么 25 年物价开始从生产端向消费端一点点地修复。」</blockquote>
+<p>他还交代了自己的提前量：&quot;在去年三季度四季度的时候，我们发现 PPI 已经逐步地修复了，我们就知道 CPI 也必然开始进入一个修复的状态，所以今年我们看到我们是<strong>正式地走出通缩了</strong>。&quot;（10:27）</p>
+<hr>
+<h2 id="05-inflation-3">二、核心命题</h2>
+<ol><li><strong>&quot;通胀始终是一种货币现象&quot;是有前提的，前提是供给稳定</strong>。这句话在 1980–2018 年好用，是因为全球化把供给端变成了一条&quot;非常稳定、非常强健&quot;的直线；一旦这一端不稳，只剩需求可调，货币政策的效力就断了。</li><li><strong>美国这一轮通胀不是货币问题，加息对它是无效的</strong>。讲者 2022 年 5 月就在《清华金融评论》上公开下了这个判断，四年半后被验证。（68:07–69:06）</li><li><strong>供给端从&quot;不显山不露水&quot;变成&quot;房间里撞人的灰犀牛&quot;，转折点是 2018–2019 年的关税与逆全球化</strong>。美国自己限制了自己的供给。（72:18–74:02）</li><li><strong>中美货币政策工具的错位正在互换</strong>：过去中国利率不好使、只能用数量工具（存准率、贷款总额、M0/M1/M2）；现在中国利率好使了。&quot;<strong>美国进入了中国前 20 年的状态，而中国进入了美国前 20 年的状态。</strong>&quot;（75:57–79:48）</li><li><strong>货币史分三个时代：金属、信用、侵蚀</strong>。财政的作用&quot;进去又出来进去又出来&quot;，货币的效果&quot;从很严重到很可控，到现在又开始有一点不可控&quot;。第三个时代（&quot;侵蚀时代&quot;，约 2020 年起）里，&quot;美国联储现在需要服从于美国国债发行的需要了，日本的央行要服从于日本国债发行的需要了&quot;。（85:57–86:26、83:01）</li><li><strong>历史的通胀绝大多数不是货币问题，而是财政问题或供给问题</strong>——李悝、汉武帝、董卓、刘备、戴克里先、西班牙银矿、魏玛德国，一路下来，真正的解法都是<strong>重置货币</strong>，而不是调利率。</li><li><strong>信用货币时代最大的成就是&quot;不重置货币也能治通胀&quot;</strong>：沃尔克—新西兰单一目标—泰勒规则—QE＋预期管理，这一整套让社会免于反复经历&quot;货币重制&quot;的休克。</li><li><strong>但 2008 年种下了自我瓦解的种子</strong>：财富一夜消失留下的窟窿，用货币去填；填一次成功，就会有第二次、第三次，剂量不断加大。</li><li><strong>一句话结论</strong>：&quot;<strong>货币松紧是通胀的肉体，供求失衡才是通胀的灵魂</strong>。&quot;（87:21）所以弗里德曼那句名言应该加一个前缀：&quot;<strong>在不考虑供给的时候</strong>，通胀始终是一种货币现象。&quot;（89:39）</li><li><strong>这决定了中美资产价格会走上不同的路</strong>：中国从&quot;周期性的价格波动&quot;进入&quot;趋势性的价格周期&quot;，美国则&quot;一定会进入到一个周期性的行情里面去&quot;。（82:00–82:28）</li></ol>
+<hr>
+<h2 id="05-inflation-4">三、论证主线（带时间戳）</h2>
+<h3 id="05-inflation-5">3.1 先把弗里德曼摆上神坛（11:23–13:32）</h3>
+<p>讲者没有一上来就反驳，而是先给了最高的敬意：</p>
+<blockquote>「对于几乎所有的经济学的学者，或者是受过现代西方经济学训练的同学来讲，这句话都是逃脱不了的，就像你学物理的时候逃脱不了这个牛顿定律一样，是我们整个经济学理论发展史上的一个<strong>丰碑</strong>。」（11:23）</blockquote>
+<p>他解释了弗里德曼为什么配得上这个位置：货币数量论的创立者，而且<strong>在布雷顿森林体系瓦解之前</strong>（1960 年代）就&quot;已经为这个信用货币应该如何运行，设立了一个非常好的、非常完美的、可实行可用的框架&quot;——&quot;这是一个真正的大师&quot;（12:08）。</p>
+<p>然后是那句名言，讲者特意念了英文原句：</p>
+<blockquote>「inflation is always and everywhere a monetary phenomenon——<strong>无论在任何一个时间和任何一个空间里面，通胀都是一种货币现象</strong>。」（13:02）</blockquote>
+<blockquote>「政策手段和政策指引其实都是从这句话里面衍生出来的，而且运行了大概四五十年，运行得很好。所以这句话基本上会被所有的央行、所有的金融分析奉为圭臬。」（13:32）</blockquote>
+<p><strong>为什么要先立后破</strong>，讲者说得很清楚（14:03–14:32）：这些反例&quot;一直都存在&quot;，但&quot;在这个弗里德曼奠定的货币大厦运行得非常平顺、非常丝滑、非常完美的时候，大家不会特别在意&quot;；<strong>只有当这个框架跑不动了，才需要回头看历史上这些现象</strong>。</p>
+<h3 id="05-inflation-6">3.2 中国最早的通胀观察者：李悝与汉武帝（14:32–22:24）★</h3>
+<p><strong>李悝</strong>（讲者转写作&quot;李奎&quot;，实为魏文侯相国<strong>李悝</strong>）：</p>
+<blockquote>「他就第一次提出来，叫『<strong>籴甚贵伤民，甚贱伤农</strong>；民伤则离散，农伤则国贫』。」（15:29）</blockquote>
+<p>讲者特意解释了这两个字：「入米」是买米，「出米」是卖粮——&quot;就是说当你去买粮食贵的时候会怎么样，便宜的时候会怎么样&quot;。他从中读出的是：</p>
+<blockquote>「其实那个时候他就已经观察到，<strong>价格是波动的</strong>，而且这个价格波动对于整个国家的经济运行是有伤害的。那么价格既然是有波动的，就意味着<strong>通胀和通缩都是存在的</strong>。那么在那个时候的通胀和通缩，它是不是一个货币现象呢？<strong>显然不是</strong>。因为那个时候的通胀通缩，更多的是一个<strong>自然现象</strong>——丰年的时候粮食便宜，荒年的时候粮食贵。」（16:27–16:58）</blockquote>
+<p>对策是<strong>平籴法</strong>：丰年买入、灾年卖出，把粮价稳定在一个既定水平；再加上<strong>&quot;核籴法&quot;</strong>——&quot;你在买粮的这个粮价之上还要再进行一点补贴、给他一点加成，能够保护他们种地的积极性&quot;（17:57）。</p>
+<p><strong>汉武帝与均输平准</strong>（18:26–21:55）。讲者先给了一段时代评价：&quot;汉武帝那个时候为什么之前的风评不好、现在风评慢慢在变好？因为他那个时代极大地加强了中央集权……现在大家说权力要对抗资本，那个时候他就开始对抗资本，对抗当时所谓的豪门、豪族。&quot;</p>
+<p>具体到物价：豪族&quot;在丰年的时候跟国家一样囤粮食，在灾年的时候把粮食吊起来卖&quot;，所以汉武帝推出了<strong>均输平准</strong>。讲者把两个词拆得很清楚：</p>
+<div class="tw"><table><thead><tr><th>工具</th><th>作用维度</th><th>做法</th></tr></thead><tbody><tr><td><strong>平准</strong></td><td><strong>时间</strong>上熨平价格</td><td>丰籴歉粜（承李悝）</td></tr><tr><td><strong>均输</strong></td><td><strong>空间</strong>上熨平价格</td><td>各地实物税不必运到中央，哪里价高就运到哪里，中央与地方各自结账</td></tr></tbody></table></div>
+<blockquote>「相当于他就用这个政策手段，在时间上、在空间上去平抑这个价格。那么<strong>他调控的是货币吗？他调控的不是货币，他调控的是供给</strong>。」（21:55）</blockquote>
+<blockquote>「即使是在那个时候有货币、有价格，但是我们看到很多价格波动，跟我们整个现代的货币数量论——那个只需要去关注需求的逻辑——<strong>就会有所不同</strong>。」（22:24）</blockquote>
+<h3 id="05-inflation-7">3.3 金属货币时代：供给稳定，所以通胀多由财政引爆（22:55–24:26）</h3>
+<blockquote>「每年能够产多少金属基本上是稳定的……只有在非常非常特别的情况下，我们每年出产的金属才会产生比较大的波动……而由于金属流通量突然一下增加，导致严重的通货膨胀。」（23:27–23:56）</blockquote>
+<blockquote>「在整个金属货币的过程中间，整体价格在有好干预的周期里面其实是相对稳定的。那么每当出现严重的价格问题、出现严重的通货膨胀问题的时候，<strong>往往都是财政因素导致的</strong>。」（23:56–24:26）</blockquote>
+<p><strong>案例一：董卓小钱</strong>（24:26–26:19）。背景是饥荒——&quot;苍天已死，黄天当立……就是因为闹饥荒，黄巾军才会闹起来。闹起来之后，董卓才有条件进到长安。董卓进了长安之后，发现一个很严重的问题：<strong>没有钱</strong>。&quot;</p>
+<p>汉朝通行了几百年的<strong>五铢钱</strong>是五铢铜铸一钱；&quot;董卓铸的小钱大概是一铢铸一个钱&quot;，但他规定&quot;我这个钱就当五铢钱用&quot;——</p>
+<blockquote>「相当于他搞了一个<strong>五倍的货币发行</strong>。那问题就很严重了，突然一下搞了个五倍的货币发行，物价腾贵，民怨汹涌，老百姓从关中就开始逃亡……那就意味着整个政府的<strong>税收基础就更加崩溃了</strong>。」（25:52–26:19）</blockquote>
+<p><strong>案例二：刘备直百钱</strong>（26:19–28:14）。刘备入川，&quot;相当于一个雇佣兵集团……打了这么多年仗，什么也没有，基本上就是一帮穷鬼，他需要把这帮人安抚好，需要钱&quot;。</p>
+<blockquote>「他发了一种钱叫<strong>直百钱</strong>，他用两个五铢钱那么多的铜铸了一个币，然后那个币上面直接就印着说『这是 100 块』。拿两块铜铸了一个币说是 100 块，其实这个超发就更严重，这是个<strong>50 倍的超发</strong>。」（27:17）</blockquote>
+<p><strong>但蜀地经济没有大动荡</strong>——这是全讲最漂亮的一个对照：</p>
+<blockquote>「为什么他搞了 50 倍的超发，整个四川的经济还总体稳定呢？其实有一个非常重要的因素，就是<strong>刘备进四川的时候，四川的物产是很丰足的，它的供给是相对来讲充分的</strong>。」（28:14）</blockquote>
+<blockquote>「历史上看，它真的不完全是一个货币问题，它其实还有一条非常非常重要的一条线，就是在<strong>供给端</strong>。」（29:11）</blockquote>
+<h3 id="05-inflation-8">3.4 西方两个&quot;看起来确实是货币问题&quot;的案例（29:41–33:42）</h3>
+<p><strong>戴克里先的限价敕令</strong>（30:00–31:46）。罗马从奥古斯都建元（&quot;大概公元前后&quot;）起用<strong>足银</strong>银币；三百年间&quot;随着皇帝们个个都需要钱&quot;，银币从足银到掺银、从主要是银到主要不是银，到戴克里先时代&quot;<strong>只镀了薄薄的一层银</strong>&quot;。</p>
+<p>于是颁布限价敕令：小麦多少钱、葡萄酒多少钱、布匹多少钱、丝绸多少钱，&quot;一切的费用都不许涨价&quot;，而且&quot;涨价会坐牢、会砍头&quot;。</p>
+<p>结果：</p>
+<blockquote>「你会发现这个市面上就<strong>什么都买不着</strong>。因为你限价了之后没人愿意拿东西换钱，粮食买不着、酒买不着、衣服买不着，一切都消失了。所以我们会看到这一轮通胀，那确确实实就是个货币问题。」（31:46）</blockquote>
+<p><strong>西班牙与波托西银矿</strong>（32:18–33:13）。地理大发现后，西班牙在今天的玻利维亚<strong>波托西</strong>开采银矿，&quot;号称整个世界上一多半的银都是那个矿山产出的&quot;。</p>
+<blockquote>「突然一下叫<strong>穷人乍富</strong>。本来是多了很多黄金白银，但是西班牙国王会发现特别烦恼、特别痛苦，因为多出来这么多东西导致物价大概几年的时间涨了好几倍……整个税收都已经进入一个不知道该怎么收的状态，因为你今天去收和明天去收可能就会不一样。」（32:44–33:13）</blockquote>
+<p><strong>讲者在这里下了一个很重的判断</strong>（33:42）：</p>
+<blockquote>「他会发现这好像确实都是货币问题、都是你的货币滥发造成的问题。那么说实话，我们只能说确实是<strong>整个西方的历史它不足够丰富</strong>。它如果是足够丰富的话，可能会引发这些大师们一些新的思考。」</blockquote>
+<p>（这句话是理解全讲的钥匙：西方的通胀史样本偏向&quot;货币滥发&quot;，中国的通胀史样本偏向&quot;供给与财政&quot;。）</p>
+<h3 id="05-inflation-9">3.5 纸币、国民党与魏玛（34:12–38:24）</h3>
+<ul><li><strong>中国纸币史一条线</strong>：&quot;宋朝的交子、会子，到元朝的元钞，到明朝的宝钞。<strong>每一次只要搞纸币的发行，每一次都一地鸡毛</strong>。&quot;（34:41）</li><li><strong>国民党</strong>：&quot;我一直一个观念，就是我们共产党的胜利，很多人认为重要的是军事胜利，但军事胜利是建设在政治胜利的基础上，这个政治胜利是建设在<strong>国民党的荒谬的经济治理</strong>的基础上。&quot;（34:41–35:06）</li><li><strong>魏玛德国</strong>（35:34–38:24）——讲者说这比国民党&quot;更离谱&quot;：一战战败要赔天文数字的金马克，赔不起，于是&quot;趁我的马克还值钱，我就拼命地印&quot;，赌的是&quot;你贬值的速度肯定没我印的速度快&quot;。</li></ul>
+<p>推波助澜的是鲁尔区：法国出兵占领德国最重要工业区，&quot;你不行你就赔东西吧&quot;；德国没有正经军队，&quot;他办法就是拼命给鲁尔区的这帮工人发钱，说你们别干活了，非暴力不合作&quot;——</p>
+<blockquote>「那么多工人天天发钱不用干活，那这个通胀飞涨，这是可能人类历史上有史以来唯一的一次进入到一个什么样的状态呢——它的货币的价值可能<strong>抵不上它印刷的纸的价值</strong>。」（37:55–38:24）</blockquote>
+<figure class="fig"><img src="../figs/m05-paper.jpg" alt="图｜金属货币的约束和烦恼：金匠手上到底是什么" loading="lazy"><figcaption>图｜金属货币的约束和烦恼：金匠手上到底是什么</figcaption></figure>
+<h3 id="05-inflation-10">3.6 所有旧时代的通胀，解法都是&quot;重置货币&quot;（38:55–42:24）★</h3>
+<p>这是讲者埋的一条暗线，到后面才收：</p>
+<div class="tw"><table><thead><tr><th>危机</th><th>解法</th><th>机制</th></tr></thead><tbody><tr><td>罗马（戴克里先之后）</td><td><strong>索里都斯金币</strong>（solidus）</td><td>&quot;成色稳定、足重足值&quot;，为拜占庭世界&quot;续了 700 年的命&quot;</td></tr><tr><td>国民党之后的中国</td><td><strong>人民胜利折实公债</strong></td><td>&quot;我一块钱的债券发出去，我明确告诉你这一块钱的债券中间含了多少柴、多少煤、多少米、多少布，你只要拿到这一张券来找政府，我就能够把这个实物兑给你&quot;</td></tr><tr><td>魏玛德国</td><td><strong>地产抵押马克</strong>（Rentenmark，地租马克）</td><td>把全国商业工厂和土地折价作为发行准备，&quot;一共就只有这么多&quot;，且发行银行<strong>独立于德国政府</strong></td></tr></tbody></table></div>
+<blockquote>「所以在这个金属货币时代我们就会发现，所有的这些问题绝大部分是由于<strong>财政问题</strong>引发的，解决方案都是需要<strong>整个重置这个货币体系</strong>来解决这个通货膨胀的问题。」（41:55–42:24）</blockquote>
+<h3 id="05-inflation-11">3.7 信用货币时代：人类第一次&quot;不重置货币也能治通胀&quot;（42:24–59:12）</h3>
+<p><strong>时代转折的意义</strong>（42:52–44:18）：</p>
+<blockquote>「在之前整个人类文明大概 2000 年的时间里面，经济发展在有快速进阶的时候，往往非常受限于当时所能够获得的这些金属。所以<strong>金属的总量天然地就限制了货币的总量</strong>。甚至我们说 1929 年美国的大危机、整个资本主义世界的大萧条，其实也有很大一个程度是由于出现了这样的问题。」（42:52–43:21）</blockquote>
+<blockquote>「在信用货币产生之前，全球作为一个整体而言，它经济增长的总量、增加的总量其实是非常非常有限的。进入信用货币时代之后，我们终于可以把货币<strong>作为一个推动经济发展的工具</strong>，然后进入到整个社会的运行里。」（44:18）</blockquote>
+<p><strong>70 年代的两次迎头相撞</strong>（46:12–48:03）：刚抛弃金本位，就撞上中东战争的石油冲击，美国通胀&quot;飙到年化百分之九点几&quot;。联储进入&quot;<strong>走走停停</strong>&quot;（stop-go）的状态：</p>
+<blockquote>「通胀起来了，弗里德曼大佬都已经讲了，通胀就是货币现象，那么货币就要收紧。货币一收紧，就会发现失业啪就起来了……没有哪个总统能够接受这个情况。而且那个时候弗里德曼这个东西仍然仅仅是一个<strong>理论</strong>，他在实际运行过程中间，承担了失业的代价之后能不能真的抑制住通胀，<strong>大家谁心里也没底</strong>。所以一收紧就发现失业受不了，赶快再放松；放松了之后发现通胀还是不行，要不再收收再试试。」（47:05–48:03）</blockquote>
+<p><strong>一个容易被忽略的背景</strong>（48:03–49:53）：70 年代正是&quot;苏攻美守&quot;——越南打不赢、古巴打不赢、&quot;八十年代初俄罗斯巨大规模的军演，整个工业能力展示出来的钢铁洪流把整个西方都吓得哆哆嗦嗦&quot;。</p>
+<blockquote>「从这些更博眼球的政治上、军事上的对抗之外，其实还存在一个更底层的因素，就是<strong>美国没有能够梳理清楚他的货币政策</strong>，没有能够很好地平衡他的通胀和失业，就导致美国经济本身就处在一个很奇怪的状态，就是所谓 70 年代的滞胀——经济看起来也半死不活，通胀还控制不住。」（49:23–49:53）</blockquote>
+<p><strong>沃尔克与卡特的交易</strong>（50:00–52:20）：</p>
+<blockquote>「卡特上任之后就任命了一个说<strong>肯定不会听我话</strong>的联储主席……保罗·沃尔克明确地说，我们必须以失业为代价把通胀遏制住，只有在通胀遏制住的情况下，我才能够去谈所谓的经济增长，因为经济增长是需要<strong>经济秩序</strong>的。」（50:29–50:55）</blockquote>
+<blockquote>「沃尔克上任一度把利率拉到年化 <strong>20%</strong>，失业率干到 <strong>10% 以上</strong>，通胀控制住了。不出所有人的意料之外，<strong>卡特就败选了</strong>。」（51:51）</blockquote>
+<p>讲者对里根的评价很刻薄也很清醒：&quot;大家都觉得里根有多么牛逼、说里根把这个经济治理得多么好——<strong>是卡特给他打造了一个很难做得更坏的基础</strong>，是保罗·沃尔克给他建设了一个 10 年以来最有秩序的基础。&quot;（52:20–52:49）</p>
+<p><strong>制度化的三步</strong>（53:41–58:23）：</p>
+<ol><li><strong>新西兰央行的单一目标</strong>（1990 年前后）：法律文件明确&quot;我们的任务就是把通胀控制在 <strong>0 到 2%</strong> 之间&quot;，&quot;失业的事跟你没关系，经济、股票的涨跌、房价的涨跌，所有这一切跟你都没有关系&quot;；</li><li><strong>央行独立性</strong>：由此&quot;开启了人类历史上第一次央行获得前所未有的独立性&quot;，&quot;整个财政对于货币发行的干预降到最低&quot;；讲者补了中国的时间点——&quot;我们的中央银行法是九几年（通过）的，也是在强调央行的独立性，货币一定要独立于财政&quot;，&quot;<strong>在朱镕基那个时代</strong>，这是整个信用货币的理论体系和实践体系建设最重要的时期&quot;（55:08–56:01）；</li><li><strong>泰勒规则</strong>（56:01–56:29）：央行&quot;只需要机械地把控调控利率，把通胀控制在设定目标之内即可&quot;。</li></ol>
+<blockquote>「这就是理论上第一次我们<strong>可以不通过重置货币</strong>（来治通胀）——重置货币实际上对社会的冲击是非常非常大的……以前在经济历史里面我们会看到，其实是<strong>休克过很多次</strong>，每次货币重制其实都是有一个休克的过程，那个过程都是非常非常之痛苦的。」（56:29–57:28）</blockquote>
+<p><strong>再加一层：预期管理</strong>（57:54–59:12）。从格林斯潘到伯南克，&quot;量化宽松的框架明确告诉大家，我们的通胀目标就是在 0 到 2% 之间&quot;——</p>
+<blockquote>「如果所有的人都相信它会在 0 到 2% 之间，那么还会有一个额外的效果：当通胀很高的时候，大家会有信心这个通胀会下来，大家就会少买一些东西，就会导致这个通胀下来；当通胀很低的时候，大家有信心通胀会起来，那么大家就愿意在那个时候多买一些东西。」（58:23）</blockquote>
+<blockquote>「这一切其实看起来就已经进入一个非常完美的状态。但是，<strong>但是</strong>。」（59:12）</blockquote>
+<figure class="fig"><img src="../figs/m05-credit.jpg" alt="图｜信用货币——1971 年的分水岭" loading="lazy"><figcaption>图｜信用货币——1971 年的分水岭</figcaption></figure>
+<h3 id="05-inflation-12">3.8 裂缝从哪里开始：2008 年那个窟窿（60:00–62:23）</h3>
+<blockquote>「这个问题的根大概是在 <strong>08 年</strong>的时候种下的。因为次贷危机导致大量财富一夜之间消失了……意味着整个社会的信用体系突然一下产生了一个<strong>巨大的空洞</strong>。以前在这个信用货币体制能够很好运行以前，这个问题是非常非常之严重的，就像 29 年股票市场一下崩了，那崩了是非常非常严重的，没有任何办法。但是现在它也崩了，崩完了之后出现一个非常大的空洞，<strong>这个空洞怎么办？这个空洞就用货币去把它填上</strong>。」（60:00–61:00）</blockquote>
+<p>伯南克&quot;动用了前所未有的货币手段&quot;，利率降到零，&quot;发现仍然不行&quot;，于是 QE。</p>
+<blockquote>「美国国债的迅速膨胀其实也是和 08 年相关，一次膨胀是在 08 年，一次膨胀是在整个疫情期间。」（61:53）</blockquote>
+<p><strong>2020 年 3 月</strong>（62:23–63:47）：</p>
+<blockquote>「疫情来的时候，大家就轻车熟路了，说出问题了怎么办——<strong>因为之前都好使嘛</strong>。美国出了问题之后，3 月两次降息，利率本身应该也不高，在 2 以内，然后迅速降到 0，然后迅速地把资产负债表从 4.5 万亿<strong>迅速地膨胀到 9 万亿</strong>。而且疗效非常好。疗效不好就肯定是剂量不够，所以当时直接宣布了一个概念叫<strong>无限量 QE</strong>。」（62:54–63:47）</blockquote>
+<h3 id="05-inflation-13">3.9 &quot;通胀是暂时的&quot;，然后俄乌开打（64:18–67:08）★</h3>
+<blockquote>「21 年的时候通胀一度可能也飙到 9% 吧。通胀刚出来的时候，是耶伦出来反复讲说我们这个通胀是<strong>暂时的</strong>。」（64:18–64:50）</blockquote>
+<p>讲者给了两个解释（64:50–66:11）：</p>
+<ol><li><strong>联储的行为惯性</strong>：&quot;它常年执行稳定的低利率，导致它每当要加息的时候……虽然说我们这个联储是独立的，但总归要看看总统行政当局的脸色&quot;；</li><li><strong>政治时机</strong>：&quot;21 年 22 年的时候，中国的 GDP 在汇率折算下和美国的对比可能是一个比例最高的状态，可能是 70% 出头&quot;，&quot;对于美国来讲，全国上下都是非常紧张的，面临一个有力的挑战对手，而且又刚刚从川普的手上把大家解放出来的拜登，那还不赶紧力挺他？所以就反复强调坚决不想降息，反复强调通胀是暂时的。&quot;</li></ol>
+<p><strong>然后 2022 年 2 月底俄乌开打</strong>：</p>
+<blockquote>「22 年这个俄乌一开打，他立刻通胀就不是暂时的了，立刻就开始加息。所以真的，从这个角度看，美国人真的是蛮坏的。因为加息是需要收缩需求的。那么俄乌一打起来呢——因为美元是全球货币——相当于<strong>欧洲和俄罗斯的需求就收缩了</strong>。全球有这么重要的一大坨经济体，它相当于<strong>替美国收缩了</strong>。所以那个时候美国联储就放心大胆地开始加息了。」（66:11–67:08）</blockquote>
+<blockquote>「二月二十几号俄乌开打，三月份美国开始加息。所以真的是，你从这个视角看，<strong>其实就是美国人收拾盟友，不是从这两年才开始的</strong>。」（67:08）</blockquote>
+<h3 id="05-inflation-14">3.10 讲者自己 2022 年 5 月的那个判断（67:38–69:37）★</h3>
+<blockquote>「为什么沃什上台来，我感觉他也会感觉有点麻？因为这么长时间了，这个加息到底是有用还是没用？这个高利率到底是不是能够真的控制通胀？<strong>其实这个东西是两说的</strong>。」（67:38）</blockquote>
+<blockquote>「我是 22 年 5 月份，就在《清华金融评论》上发过一篇文章……我那个文章里面有一个很重要的结论，就是<strong>美国的这一轮通胀不是个货币问题</strong>，所以你通过加息是没法控制住通胀的，<strong>加息对于通胀是无效的</strong>。这个结论从 22 年到现在也四年半了，现在看起来是对的。前两天我想起来，我还回头去搜了一下，<strong>1200 多个阅读</strong>，认真说没什么人看。」（68:07–69:06）</blockquote>
+<p><strong>为什么当时敢这么说</strong>——这是他整讲的枢纽：</p>
+<blockquote>「我们刚才讲了一大溜，说在整个信用货币时代为什么控制货币就是有意义的、只要我们通过利率的调节就可以有效控制住通胀……其实这个背后是<strong>有一个更长周期的因子的存在</strong>，就是什么呢？就是<strong>稳定的全球供给</strong>。」（69:37–70:00）</blockquote>
+<h3 id="05-inflation-15">3.11 被隐藏的那一端：全球化把供给变成了&quot;常量&quot;（70:00–74:33）★</h3>
+<blockquote>「为什么从 70 年代、80 年代开始，主要发达国家的货币政策简单地通过货币的调整就可以很好地控制价格？<strong>因为供给是非常稳定的</strong>。在整个全球化的进程中间，大概从 80 年代开始——华盛顿共识、新自由主义大行其道、自由市场、全球贸易、全球化——确确实实全球的经济运行效率获得了一个极大的提升。在这个极大的提升的基础上，全球的供给进入了一个前所未有的稳定的、而且快速释放的周期。」（70:00–71:24）</blockquote>
+<blockquote>「那么当你的<strong>供给不受限</strong>的时候，对于你来讲唯一的变量就是<strong>需求</strong>，而货币是控制需求、调整需求的一个非常非常好的工具……这个变量本身确实是有两端的，但是<strong>有一端非常好、非常稳定、非常强健</strong>，所以导致你真的就只需要调整另一端就可以了。」（71:24–71:51）</blockquote>
+<blockquote>「<strong>但是问题是什么呢？问题是说你不能默认另外那一端真的是永远稳定的。</strong>」（72:18）</blockquote>
+<p><strong>转折点：2018–2019 年</strong>（72:18–73:44）：</p>
+<blockquote>「18 年 19 年的时候，<strong>美国对我们加关税，美国自己限制了他自己的供给</strong>。然后欧洲干了一些什么事呢？欧洲跟着美国来跟我们搞事情——那个时候真的我们那么好的条件、送给欧洲，送钱给欧洲人。」（72:18）</blockquote>
+<blockquote>「当这个全球化再提升全球生产效率、来保障全球供给的这个周期一旦被结束掉、被所谓<strong>逆全球化</strong>的行为结束掉，那么供给这个因素就从几十年以来不声不响、不显山不露水的状态，进入到一个什么呢——它就变成了那个所谓的<strong>灰犀牛</strong>，房间里的灰犀牛。它不吭声、不撞人的时候谁也看不见它；当它开始撞人了，可能这个事的问题就已经比较严重了。」（73:17–74:02）</blockquote>
+<p><strong>关键的体量判断</strong>（74:02–75:31）：</p>
+<blockquote>「尤其是当他把中国这样一个占全球生产能力大概 <strong>30%、35%</strong> 的这么一个国家——甚至我在好几次课里面都提到这个比例，我认为会更高，我认为会在 <strong>40% 甚至接近 50%</strong> 这样一个水平（如果是从<strong>能力</strong>看而不是从<strong>价值</strong>看）——把这么大的一个全球供给提供方，他没有能力把我们从全球的经济运行里面踢出去，他只能说把我们从他们自己的经济运行里面（踢出去），也不可能完全地踢出去。当他尽量想踢出去的时候，他们以前一直看不到的供给的问题，就突然浮现出来。」（74:02–74:33）</blockquote>
+<blockquote>「尤其是到疫情冲击之后，21 年的时候全球的生产能力几乎全停了，全靠我们……在那样一个周期里面，中国的产业链的能力、和中国产业链被全球的市场、消费者和建设者认同的这个程度<strong>前所未有的提高</strong>。」（75:00–75:31）</blockquote>
+<h3 id="05-inflation-16">3.12 中国货币实践：为什么过去利率不好使（75:57–79:48）★</h3>
+<blockquote>「在中国的货币实践里面，我们会发现在 20 年以前，<strong>利率这个东西在中国不好使</strong>。为什么呢？因为那个时候中国的<strong>供给能力不够强</strong>。」（75:57–76:25）</blockquote>
+<p>他列了当时的工具箱：</p>
+<blockquote>「当时央行最重磅的手段是什么呢？是<strong>存款准备金率</strong>，是<strong>贷款总额</strong>，是我们这个 M0、M1、M2 的<strong>投放</strong>，然后我们从来就是很少谈利率的事。利率虽然很重要，但是没有这些东西重要。」（76:53）</blockquote>
+<blockquote>「所以这是我们的央行特别牛逼的地方——当全球都说我们可以用利率解决问题的时候，我们的央行是<strong>实事求是</strong>的。我们的央行说，我们看见在我们这儿利率没那么好使，那我们就要想别的办法。」（77:22）</blockquote>
+<p><strong>2020 年之后变了</strong>：</p>
+<blockquote>「到 20 年之后我们会发现出了一个新情况，就是<strong>我们的利率好使</strong>了。您到现在看，我们这个潘行长基本上出门就讲利率……我们国债收益率到底是高了还是低了、期限结构到底是合理还是不合理，他出门就讲这个事。那么你看之前的央行行长他出门讲的是什么？我们今年贷款增速是什么、我们的贷款总额上半年完成了多少、下半年完成了多少。」（77:50–78:15）</blockquote>
+<blockquote>「实际上天然地我们会发现，在我们的供给端不够强健、不够丝滑、不够好的时候，利率的效果是没有那么好的。那么对于发达国家，因为他们的供给端很强健、很丝滑、非常健康非常好，我们会发现他们的利率就特别好使。」（78:15–78:46）</blockquote>
+<p><strong>然后是全讲最凝练的一句</strong>：</p>
+<blockquote>「所以为什么我经常讲、反复讲，就是要给大家建设这个观念：<strong>美国进入了中国前 20 年的状态，而中国进入了美国前 20 年的状态。</strong>」（79:48）</blockquote>
+<p><strong>美国会不会改用数量工具？</strong> 讲者的判断是&quot;不太会&quot;：</p>
+<blockquote>「我觉得他们<strong>路径依赖太强了</strong>，而且我没有看到他们的学术界有人在探讨这个问题。他们的学术界没人在探讨这个问题、没人在提这些观念的时候，他们的货币政策工具的调整很难很难……但是说有没有在用呢？其实已经在用了——利率到零，那个洞仍然填不上，他怎么办？他就印钞嘛。他印钞其实就是在用数量工具去解决问题。」（80:00–80:58）</blockquote>
+<hr>
+<h2 id="05-inflation-17">四、三个时代与一句总结（81:30–89:39）</h2>
+<h3 id="05-inflation-18">4.1 三个时代</h3>
+<div class="tw"><table><thead><tr><th>时代</th><th>起</th><th>财政的作用</th><th>货币的效果</th></tr></thead><tbody><tr><td><strong>金属时代</strong></td><td>至 1971</td><td>强（通胀多由财政引爆）</td><td>失控时只能<strong>重置货币</strong></td></tr><tr><td><strong>信用时代</strong></td><td>1971–约 2020</td><td>被制度性隔离（央行独立）</td><td>从&quot;很严重&quot;到&quot;很可控&quot;</td></tr><tr><td><strong>侵蚀时代</strong></td><td>2020 起</td><td>重新回来</td><td>&quot;又开始有一点不可控&quot;</td></tr></tbody></table></div>
+<blockquote>「在这个货币的<strong>侵蚀时代</strong>，美国联储现在需要服从于美国国债发行的需要了，日本的央行要服从于日本国债发行的需要了。」（83:01–83:28）</blockquote>
+<p><strong>终点案例是日本</strong>（83:56–85:27）：</p>
+<blockquote>「它的供给端不但在萎缩，而且有可能在<strong>加速萎缩</strong>；它的负债端不但成本在提升，而且有可能加速提升……大量的国债其实已经在央行手里，其实他已经积累了很严重的通货膨胀，但是这个通货膨胀在当前更多的是以<strong>汇率的贬值</strong>去实现、去对冲。」（83:56–84:26）</blockquote>
+<blockquote>「我觉得就进入一个连续的、有点<strong>死亡螺旋</strong>的意思。而这个死亡螺旋，在不能够改善供给端的时候，就没有所谓叫『改出』——我们说这个飞机尾旋开始往下掉，你需要有额外的动力它才能够改出，不然的话它就会转着圈掉下来。它现在的供给端又看不到任何改善的希望。所以所谓在这个货币侵蚀时代的终点，我觉得会怎么样，<strong>我们去观察日本就好了</strong>。」（84:57–85:27）</blockquote>
+<h3 id="05-inflation-19">4.2 一句总结</h3>
+<blockquote>「其实在货币的三个时代——金属的时代、信用的时代和侵蚀的时代——里面我们会看到：财政的作用进去又出来、进去又出来；货币的效果从很严重到变得很可控，到现在又开始有一点不可控。如果我们看短周期，会看到很多周期性的因素，但是<strong>贯穿整个时代的、一个隐性的力量，就是供给</strong>。」（85:57–86:53）</blockquote>
+<blockquote>「这个供给因素说实话很难不让我们想到马克思主义，就是马克思所提出的所谓<strong>经济基础决定上层建筑、生产力决定生产关系</strong>。那么整个货币体系是什么呢？整个货币体系其实是整个社会<strong>上层建筑</strong>的一个部分。那么生产力讲的是什么呢？生产力其实就是我们整个社会的<strong>供给能力</strong>。」（86:53–87:21）</blockquote>
+<blockquote>「<strong>货币松紧是通胀的肉体，供求失衡才是通胀的灵魂。</strong>」（87:21）</blockquote>
+<blockquote>「所以我们应该给弗里德曼的这句名言<strong>加一个前缀</strong>：<strong>在不考虑供给的时候</strong>，我们可以说通胀始终是一种货币现象。」（89:09–89:39）</blockquote>
+<h3 id="05-inflation-20">4.3 落到资产价格（82:00–82:28）</h3>
+<blockquote>「中美的通胀或者通缩的底层逻辑是不同的，那么这个一定会导致中美的资产价格走在不同的道路上。就是<strong>我们从一个周期性的价格波动，会进入到一个趋势性的价格周期里面去；而美国毫无疑问，他一定会进入到一个周期性的行情里面去</strong>。那只不过是说这个时点到底是从今年 7 月份开始、还是从今年 5 月份起算、还是说他要强行再推一波泡沫把它推到一个更高的位置上——无非是从哪个时点起算而已。」</blockquote>
+<hr>
+<h2 id="05-inflation-21">五、问答部分：几个可以单独记的点（91:18–115:25）</h2>
+<p>这一段是主持人与讲者的对谈，信息密度不低，挑四处：</p>
+<p><strong>① 这套逻辑与政策的关系</strong>（91:18–95:32）。主持人问&quot;今天这套理论逻辑是不是政策调整的理论基础&quot;，讲者的回答很克制：&quot;我们也不能贪天之功为己有……肯定还有很多其他的方向也在提，大家都在用不同的立场和不同的视角提，最终国家可能采纳了这个东西，也很难说就是建设在我们这个逻辑的基础上。但是有一点是在于——<strong>我们这一整套逻辑解释现在的政策指向，它解释得通</strong>。&quot;</p>
+<p>他接着讲了这套框架当时要解决的真实困难：</p>
+<blockquote>「当时有一个很严重的、导致中央也很难去做决策的观念在于：<strong>你不降息说明你做错了</strong>，通缩说明你出现了严重的问题，你现在还不降，你以前的错误会更严重。其实你如果是这样的话，那人家怎么降呢？人家降的是跑过来给你认错吗？」（92:43）</blockquote>
+<blockquote>「我们当时提的这个框架就是：<strong>你已经改变了</strong>。到 2024 年年初的时候，我们可以说我们取得了一个史无前例的、伟大的建设成就，这个全新的经济格局还需要有全新的政策来配合、在一个新的经济逻辑里面去运行。那就意味着我们以前<strong>不但没做错，而且我们还做得很好</strong>；我们现在需要做改变，是因为我们做得太好了。」（93:12–94:09）</blockquote>
+<p>然后是那句最锋利的：</p>
+<blockquote>「如果我们不降息、我们的通缩还维持在一个相对来讲比较高的水平，说白了相当于什么呢？相当于<strong>我们在用我们的通缩帮美国人降通胀</strong>。通缩也意味着我们东西便宜……我们是天天高利率扛着，然后美国就不用加息了。那当然亏了。那一旦我们从通缩环境里面恢复出来——我们改出很简单，因为我们只要降息我们就能改出——我们改出了，<strong>就轮到美国人来</strong>（扛）了。」（94:37–95:32）</blockquote>
+<p><strong>② 顺差一万二千亿</strong>（96:02–97:01）。主持人问这个数是不是偶然。讲者答：&quot;必然性越来越清楚了&quot;——</p>
+<blockquote>「首先这个顺差因为我们都是工业品，所以它肯定是彰显我们的制造业能力。以前好多质疑我们的人说『你就是便宜嘛、你就是劳动力嘛』——好了，<strong>今年我们涨价了，我们升值了 6%、7%，我们东西涨价了，在这种情况下我们的出口还增速百分之二十几</strong>，我都没想到会这么猛。我们竞争力太强了，这就是你整个工业体系、整个经济体系的竞争力。」（96:32）</blockquote>
+<blockquote>「而且最近有一个更牛逼的，就是潘行长上个月说的——<strong>我们不会用以货币贬值为手段去获得我们的全球竞争利润</strong>。说给谁听的、点谁呢这是？太牛逼了。就是说：首先我们好得很，其次你们放心吧。」（97:01）</blockquote>
+<p><strong>③ 美国为什么学不了结构性货币政策</strong>（98:24–100:26）：</p>
+<blockquote>「我们是怎么解决这个问题的？很简单，我们先创造一个高利率环境，然后用<strong>总量控制</strong>去控价格，在高利率环境里面我们就可以搞<strong>结构性货币政策</strong>去引导资金流向我们希望流向的那些局部。那么美国他做不到，他怎么敢搞结构性的货币政策？」（98:24）</blockquote>
+<blockquote>「说实话我们结构性的货币政策都各种跑冒滴漏……我们也是扛了很大的运营成本和治理成本，才把该扶持的这些产业给扶持起来了。你如果是美国敢搞结构性的货币政策，那可牛逼了，那肯定有一帮人可开心了，他可以保证你<strong>一分钱都不会留到有用的地方去</strong>。」（98:52–99:20）</blockquote>
+<blockquote>「所以这个东西不是说我们要去搞意识形态，而是它这个东西就是客观的。<strong>他的经济逻辑、他的政策选择，是依赖于社会制度的。你没有这个社会制度、没有这个社会文化，你实施不了这一套东西。</strong>」（99:47–100:00）</blockquote>
+<blockquote>「为什么中国这套东西没什么人愿意去做理论、也没什么人愿意研究？我一开始也挺吐槽，但说实话这段时间我在家里琢磨这个事，我有点琢磨明白了——<strong>可能他们也琢磨明白了，就是对他们没有指导意义，就是他们弄不了。</strong>」（100:00–100:26）</blockquote>
+<p><strong>④ 美债 5.0 与日本的汇率</strong>（100:26–109:19）。主持人问&quot;美国还有什么思路能在维持美元体系强势的同时解决美债困难&quot;，讲者答得很直：&quot;现在很简单，它现在不是在充实它的资产嘛&quot;——加拿大、格陵兰、委内瑞拉、日本 5500 亿、韩国 3500 亿、中东&quot;该给钱给钱&quot;。</p>
+<blockquote>「所以川普也是……大家都是《大明 1566》，<strong>苦一苦百姓、骂名我来背</strong>。川普就是这样：苦一苦小弟、苦一苦盟友，骂名我来背。」（102:26）</blockquote>
+<p>对日本的判断（104:22–106:49）：</p>
+<blockquote>「它的汇率其实前面好有一笔，我们可以回去看东南亚金融危机时候的泰国。泰国当时连通胀都没有，除了房价、股票涨得比较凶之外，因为资本项目没管，所以就把人家放进来了……<strong>他是很认真地在条件相当充分的情况下，认认真真守了一年他的汇率，然后把他几百亿外汇储备都给守没了</strong>。97 年几百亿外汇储备好多钱，尤其是对泰国这么一个小经济体而言……一夜之间就崩了。」（104:50–105:49）</blockquote>
+<blockquote>「日本它挺多的，还有 1 万多亿的储备。我们前面说 1000 亿，然后到 7 月份又 1000 亿，到 8 月份我看这个价值，我觉得 1000 亿都打不住。<strong>1 万亿储备你能守几个月？</strong>他不卖美债的话，可能还有个两三千亿的活钱，算上黄金。」（106:18–106:49）</blockquote>
+<p>一个&quot;不敢说但有意思&quot;的猜想（107:20–109:19）：日元和美元<strong>同步崩</strong>——&quot;有没有可能美元也不行了，然后你看起来还是 150，不是因为日本变好了，而是因为大家双向奔赴&quot;。后果是&quot;他们的通胀同时入力&quot;——&quot;日本没有任何资源，粮食都不能自（给）……他现在不控汇率他通胀就完蛋了，<strong>未来他不控汇率通胀也完蛋、他控了也完蛋，他就直接跳过汇率这一步了，直接就到终点了</strong>&quot;。</p>
+<p><strong>主持人补充的三点总结</strong>（116:00–120:26）值得一提：</p>
+<ol><li>这一课&quot;正好赶上了 5.0 这个时候&quot;，是个好时点；</li><li><strong>&quot;实事求是&quot;这个词在整个系列里出现的频率在越来越高</strong>——&quot;我们一般什么时候提实事求是？新中国刚成立的时候在提，改革开放初期在提，上两段经济体系转型的时候在提。<strong>往往在变革期、改革期，这四个字提的频率会越来越高。</strong>&quot;</li><li>挑战弗里德曼&quot;是要非常大的勇气的&quot;，&quot;陈鹏同志因为这个事儿，在很多年中也被主流经济学天天编排、骂什么的，这个很正常。我觉得这是需要勇气，但是同时大家注意，<strong>这是很难的</strong>&quot;。</li></ol>
+<p>以及主持人关于&quot;三课串起来听&quot;的提醒（125:52–129:42）：轩逸讲的是&quot;有序地消除工人阶级&quot;＝生产制造能力向海外搬（离岸经济）；子彤讲的是经济学理论的重构；陈鹏讲的是货币与通胀。&quot;<strong>他们三个人是站在三个不同的角度，而且这三个角度都不很低端，然后再解读同一个问题。</strong>&quot;</p>
+<hr>
+<h2 id="05-inflation-22">六、术语订正与关键数字</h2>
+<div class="tw"><table><thead><tr><th>转写</th><th>应为／说明</th></tr></thead><tbody><tr><td>GDP 平坚指数</td><td><strong>GDP 平减指数</strong>（deflator）</td></tr><tr><td>李奎、平抵法、合抵法</td><td><strong>李悝</strong>、<strong>平籴法</strong>（籴 dí＝买粮，粜 tiào＝卖粮）；&quot;合抵&quot;疑为&quot;核籴&quot;（加价收购）</td></tr><tr><td>敌甚贵伤民，甚贱伤农</td><td><strong>籴甚贵伤民，甚贱伤农；民伤则离散，农伤则国贫</strong></td></tr><tr><td>军书评论、军书平准</td><td><strong>均输平准</strong>（均输＝空间，平准＝时间）</td></tr><tr><td>五珠钱、直百钱（&quot;纸摆钱&quot;）</td><td><strong>五铢钱</strong>、<strong>直百钱</strong>（直百五铢）</td></tr><tr><td>苍天一死，黄天当立 / 黄金军</td><td><strong>苍天已死，黄天当立</strong> / <strong>黄巾军</strong></td></tr><tr><td>骄子、惠子、元超、宝超</td><td><strong>交子、会子、元钞、（大明）宝钞</strong></td></tr><tr><td>索里都斯金币</td><td><strong>索里都斯（solidus）金币</strong></td></tr><tr><td>人民胜利折石公债</td><td><strong>人民胜利折实公债</strong></td></tr><tr><td>地产抵押马克</td><td><strong>地租马克（Rentenmark）</strong>，以全国土地与工商业资产折价作发行准备</td></tr><tr><td>卢尔区</td><td><strong>鲁尔区</strong></td></tr><tr><td>戴克里先&quot;公元 30 几年&quot;的限价令</td><td><strong>公元 301 年《最高价格敕令》</strong>（转写年代有误）</td></tr><tr><td>波托西</td><td><strong>波托西（Potosí）银矿</strong>，今玻利维亚</td></tr><tr><td>保罗沃尔克 / 格林斯潘 / 伯南克 / 耶伦</td><td>均正确</td></tr><tr><td>Kevin Walsh</td><td><strong>Kevin Warsh（凯文·沃什）</strong></td></tr><tr><td>潘行长</td><td><strong>潘功胜</strong>（人民银行行长）</td></tr><tr><td>中级总理 / 中际总理</td><td><strong>朱镕基</strong></td></tr><tr><td>攻守知识意义</td><td><strong>攻守之势异也</strong>（《过秦论》）</td></tr><tr><td>不为书、不为上、只为实</td><td><strong>不唯书、不唯上、只唯实</strong>（陈云）</td></tr><tr><td>福塞问题</td><td><strong>胡塞（武装）</strong>；曼德海峡</td></tr><tr><td>上甘嶺</td><td><strong>上甘岭</strong></td></tr><tr><td>宣议 / 贤文</td><td><strong>轩逸</strong></td></tr><tr><td>马拉粉</td><td>不可辨，疑为某机构/产品简称，未采用</td></tr><tr><td>中文字幕由 Amara.org 社区提供 / 宏观经济、政策解读……</td><td>转写器幻听与片头循环音，已剔除</td></tr></tbody></table></div>
+<p><strong>关键数字，一页记住</strong>：</p>
+<div class="tw"><table><thead><tr><th>项</th><th>数</th></tr></thead><tbody><tr><td>美债 30 年期（当日）</td><td><strong>5.4%</strong>（前两天 5.2%+）</td></tr><tr><td>美债 10 年期</td><td><strong>破 5.0%</strong></td></tr><tr><td>美国加息起点</td><td>2022 年 3 月（俄乌开打后一个月）</td></tr><tr><td>美国通胀起点</td><td>2021 年下半年（峰值约 9%）</td></tr><tr><td>中国工业品通缩</td><td><strong>40 个月</strong>（2023 年以来）</td></tr><tr><td>中国 GDP 平减指数为负</td><td><strong>10 个季度</strong>（2023 年 7 月以来）</td></tr><tr><td>联储资产负债表</td><td>4.5 万亿 → <strong>9 万亿</strong>（2020 年 3 月）</td></tr><tr><td>沃尔克峰值利率 / 失业率</td><td><strong>20%</strong> / <strong>10%+</strong></td></tr><tr><td>新西兰通胀目标</td><td><strong>0–2%</strong>（1990 年前后立法）</td></tr><tr><td>董卓小钱 / 刘备直百钱</td><td><strong>5 倍</strong> / <strong>50 倍</strong> 超发</td></tr><tr><td>中国占全球生产能力</td><td>讲者口径 <strong>30–35%</strong>，他个人估 <strong>40–50%</strong>（按能力非价值）</td></tr><tr><td>关税成本承担方</td><td>美国消费者 <strong>90–92%</strong>（美方自己的研究）</td></tr><tr><td>中国年贸易顺差</td><td><strong>1.2 万亿美元</strong></td></tr><tr><td>人民币升值后出口增速</td><td>升 <strong>6–7%</strong>，出口仍增 <strong>20%+</strong></td></tr><tr><td>日本外储 / 月消耗</td><td><strong>1 万多亿</strong> / 约 <strong>1000 亿</strong></td></tr></tbody></table></div>
+<hr>
+<h2 id="05-inflation-23">七、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>美国这轮通胀</td><td><strong>不是货币问题</strong>；加息对它<strong>无效</strong>（2022 年 5 月提出，讲者认为已被验证）</td></tr><tr><td>美国通胀能否回到 2% 目标</td><td>短期不能——&quot;加了四年半，仍然没有回到管理目标的范畴以内&quot;</td></tr><tr><td>联储会不会转向数量工具</td><td><strong>不太会</strong>：路径依赖强，学术界无人讨论；但事实上已在用（QE 就是印钞）</td></tr><tr><td>中美政策工具</td><td><strong>互换位置</strong>：&quot;美国进入中国前 20 年的状态，中国进入美国前 20 年的状态&quot;</td></tr><tr><td>中国通胀</td><td>已<strong>正式走出通缩</strong>（PPI 先修、CPI 随后）；物价从生产端向消费端修复</td></tr><tr><td>A 股</td><td>从<strong>周期性</strong>价格波动，进入<strong>趋势性</strong>价格周期</td></tr><tr><td>美股</td><td>会进入<strong>周期性</strong>行情；起算点或在今年 5/7 月，也可能&quot;强行再推一波泡沫&quot;到明年 3–5 月</td></tr><tr><td>美债 5.0</td><td>&quot;我一直觉得美债到了 5.0……&quot;；特朗普控制力在下降，捞钱&quot;有点狠&quot;，可能&quot;心里没底&quot;</td></tr><tr><td>日本汇率</td><td>守不住；参照泰国 97 年——&quot;认认真真守了一年，几百亿外储守没了&quot;</td></tr><tr><td>日元与美元</td><td><strong>存在同步崩的可能</strong>，届时日本&quot;直接跳过汇率这一步，直接到终点（通胀完蛋）&quot;</td></tr><tr><td>委内瑞拉</td><td>油价高位时&quot;看起来还能挣点钱&quot;，若回到 60–70 美元&quot;是个包袱&quot;</td></tr><tr><td>美国解决美债的思路</td><td>充实资产（加拿大、格陵兰、委内瑞拉）＋向盟友要钱（日 5500 亿、韩 3500 亿、中东）</td></tr><tr><td><span class="nw">2027 年</span></td><td>&quot;可能很多事是要到了不得不做选择的时候&quot;</td></tr><tr><td>康波节点</td><td><strong>2028 年</strong></td></tr></tbody></table></div>
+<hr>
+<h2 id="05-inflation-24">八、未展开与留白</h2>
+<ol><li><strong>&quot;货币为什么是调控需求的好工具&quot;被明确跳过了</strong>。讲者说&quot;其实是在弗里德曼、包括弗里德曼之前的凯恩斯，还有一些很牛的大牛们……后面如果有机会我们还可以再开个题再来讲&quot;（71:51）。所以这一讲把&quot;货币→需求&quot;当成公理使用，没有证明。</li><li><strong>&quot;供给端&quot;没有指标化</strong>。全讲的核心变量是&quot;供给端是否完整/强健/丝滑&quot;，但<strong>没有给出一套可观测的度量</strong>——是产能利用率？是全要素生产率？是产业链完整度？读者只能拿到定性判断。</li><li><strong>中国&quot;占全球生产 30–35%、他认为 40–50%&quot;是讲者个人估计</strong>，且明确区分&quot;按能力不按价值&quot;，但没有给出算法与出处。</li><li><strong>&quot;加息对通胀无效&quot;的检验方式没有交代</strong>。这个论断在 2022 年提出、四年半后被讲者认为成立，但&quot;成立&quot;的判据是什么（通胀是否回到 2%？还是通胀与利率的相关性？）没有说明。</li><li><strong>戴克里先限价令的年代讲错了</strong>（说&quot;公元 30 几年&quot;，实为 301 年）。这属于口误，不影响论证，但引用时须注意。</li><li><strong>&quot;西方历史不够丰富&quot;这个判断过强</strong>。西方也有供给冲击型通胀（如 1315–1317 年大饥荒、19 世纪爱尔兰），讲者没有处理，因此这条是修辞而非考据。</li><li><strong>魏玛部分的赔款数额&quot;记不住&quot;</strong>，讲者自己也说&quot;好多好多亿，我现在记不住那个数&quot;。这一处缺口使得&quot;印钞速度 vs 贬值速度&quot;的算术无法核验。</li><li><strong>&quot;中国用通缩帮美国降通胀&quot;是一个漂亮的说法，但机制没有闭环</strong>。它需要证明中国出口价格下行对美国 CPI 的传导系数，讲者没有给。</li><li><strong>对&quot;美国学不了结构性货币政策&quot;的解释带有制度决定论色彩</strong>。讲者自己补了一句&quot;这不是搞意识形态，而是客观的&quot;，但&quot;制度决定政策工具&quot;这个命题本身需要更多反例检验（例如美国战时经济、2020 年的定向信贷便利）。</li><li><strong>委内瑞拉、加拿大、格陵兰、日韩投资额这几段属于时事评论</strong>，语气接近聊天，讲者本人也多次说&quot;咱也没法真的拿主意，咱说了也不算&quot;。笔记如实记录，但不应视为分析结论。</li></ol>
+<hr>
+<h2 id="05-inflation-25">九、与其他讲次的接点</h2>
+<ul><li><strong>↔ 02《知兴替，明得失》（日本）</strong>：那一讲说日本&quot;从未自主过&quot;，这一讲给了它一个当下的诊断——<strong>供给端在加速萎缩，负债端成本在加速提升，国债大量在央行手里，通胀以汇率贬值的形式对冲</strong>，&quot;死亡螺旋，没有改出&quot;。两讲合起来是同一个案例的&quot;历史成因&quot;与&quot;当下终局&quot;。</li><li><strong>↔ 03《取次花丛且回顾》</strong>：那一讲讲&quot;央行与两条趋势逻辑&quot;，这一讲把&quot;趋势性 vs 周期性&quot;这个二分法<strong>安到了通胀上</strong>——中国进趋势性价格周期，美国进周期性行情。<strong>同一把尺子，换了测量对象。</strong></li><li><strong>↔ 04《红旗还能多久》</strong>：那一讲从四渡赤水讲&quot;量变到质变&quot;；这一讲在时间上是它的续篇——&quot;24 年开始的这个准备阶段又要进入到一个新的阶段，很多东西已经到了临界点&quot;，&quot;27 年可能很多事是要到了不得不做选择的时候&quot;。</li><li><strong>↔ 06《观察》</strong>：本讲末尾留下的&quot;2027 年临界点&quot;与&quot;攻守之势异也&quot;，是第六讲的方法论入口（绝境中的选择如何被事后确认为转折点）。</li><li><strong>↔ 政策与理论（张子彤）03《百年未有之大变局》</strong>：张子彤用&quot;霸权税&quot;解释美国为什么要遏制；陈鹏在这里给出了遏制的<strong>货币成本</strong>——&quot;美国自己限制了他自己的供给&quot;。<strong>一个讲动机，一个讲代价。</strong></li><li><strong>↔ 政策与理论 04《有为＋有效市场（一）》</strong>：张子彤讲&quot;有效市场之所以有效，是因为价格能反映稀缺性&quot;；陈鹏讲&quot;价格之所以失灵，是因为供给端被政治切断&quot;。<strong>同一件事的两面：一个讲价格信号的功能，一个讲价格信号被什么打断。</strong></li><li><strong>↔ 历史专题（轩逸）</strong>：主持人在 129:11 直接把这个接点讲明了——轩逸讲的&quot;有序地消除工人阶级&quot;＝生产制造能力向海外搬＝离岸经济；陈鹏讲的则是这个搬运过程在 2018 年撞墙之后，<strong>如何以通胀的形式回到美国自己身上</strong>。</li><li><strong>↔ 投资行为学（陈晓丹）</strong>：这一讲的方法论是&quot;<strong>不唯书、不唯上、只唯实</strong>&quot;——&quot;当很多理论不符合现实、在现实里面不能够兑现的时候，我们需要思考一下到底为什么&quot;。这与陈晓丹反复讲的&quot;叙事与事实的分离&quot;是同一件事的两个入口。</li></ul>
+<hr>
+<h2 id="05-inflation-26">十、一句话记住这一讲</h2>
+<blockquote><strong>&quot;通胀始终是一种货币现象&quot;这句话没有错，它只是有一个被省略的前提——供给稳定。1980 到 2018 年全球化把供给变成了常量，所以调需求就够了；2018 年关税把这一端打断之后，供给成了房间里撞人的灰犀牛。于是美国进入了中国前 20 年的状态，中国进入了美国前 20 年的状态——货币松紧是通胀的肉体，供求失衡才是通胀的灵魂。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

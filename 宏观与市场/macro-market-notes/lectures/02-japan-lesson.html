@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02 · 知兴替，明得失：以日本为鉴 · Macro &amp; Market Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>02 知兴替，明得失</span>
+  <span class="nav"><a href="01-where-did-bad-news-go.html">← 上一讲</a><a href="03-market-divergence.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="02-japan-lesson-1">02 · 知兴替，明得失：以日本为鉴</h1>
+<blockquote>日期：2026-06-02　|　时长：约 149 分钟　|　讲者：陈鹏（&quot;彭哥&quot;） 系列位置：承接首节的&quot;供给端 / 货币&quot;框架，把同一套工具架到日本经济史上，回答一个被问了三年多的问题——<strong>&quot;日本失去的 30 年，我们会不会也失去？&quot;</strong></blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#02-japan-lesson-2">一、讲座定位：不是讲日本史，是拆一个&quot;被养大的经济体&quot;</a></li><li><a href="#02-japan-lesson-3">二、核心命题</a></li><li><a href="#02-japan-lesson-4">三、论证主线（带时间戳）</a></li><li><a href="#02-japan-lesson-20">四、关键概念与说法</a></li><li><a href="#02-japan-lesson-21">五、讲者的判断与预测</a></li><li><a href="#02-japan-lesson-22">六、未展开与留白</a></li><li><a href="#02-japan-lesson-23">七、与其他讲次的接点</a></li><li><a href="#02-japan-lesson-24">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="02-japan-lesson-2">一、讲座定位：不是讲日本史，是拆一个&quot;被养大的经济体&quot;</h2>
+<p>讲者开篇就交代了动机：2023 年拜登唱空中国之后，&quot;一堆经济学家开始复合&quot;，其中最有力的一个概念是野村首席经济学家<strong>辜朝明</strong>（讲者口误为&quot;顾钊明&quot;）提出的<strong>资产负债表衰退</strong>。这个概念&quot;有一定道理，但又不是那么有道理&quot;，于是中日对比成了每次聊经济都要&quot;掰扯很长时间&quot;的话题。</p>
+<p>讲者的答案很直接：<strong>日本的核心问题从来不是广场协议，而是产业升级撞到天花板，且&quot;所有的一切都不是自主&quot;。</strong></p>
+<hr>
+<h2 id="02-japan-lesson-3">二、核心命题</h2>
+<ol><li><strong>日本经济是&quot;美国思想状态&quot;的函数</strong>。战后每一次起落，都取决于美国把它当不当&quot;远东前哨&quot;，而不是日本人自己做了什么。</li><li><strong>日美贸易战是一部&quot;产业渐次升级 + 协定渐次升级&quot;的双螺旋</strong>：纺织、钢铁、家电、汽车、半导体，一个产业长起来就签一个自愿限制协定；产业越完整，<strong>相对地位从未改变</strong>。</li><li><strong>广场协议不是崩盘原因，泡沫和加息才是</strong>。1989 年三重野康把利率从 2% 连续加到 6%，刺破了一个由热钱和财阀交叉持股吹起来的全面泡沫。</li><li><strong>日本这次&quot;扛不住&quot;，区别于 1971、1978 两次升值</strong>：外汇管制被拆、产业升级在 80 年代戛然而止、半导体被系统性拆解、苏联解体让它失去前哨价值。</li><li><strong>日本的问题对中国是&quot;感冒&quot;，不是&quot;心脏病&quot;</strong>。中国的差别在于：清醒的自我认知、对金融深化的审慎、经济纵深、以及&quot;做好自己的事情&quot;的长期策略。</li></ol>
+<hr>
+<h2 id="02-japan-lesson-4">三、论证主线（带时间戳）</h2>
+<h3 id="02-japan-lesson-5">3.1 当下：日本正在&quot;出局&quot;（00:10–00:13）</h3>
+<ul><li>今年以来全球主要国家密集访华：<strong>联合国五常来了四个，G7 来了六个——日本没来</strong>。&quot;赢球不可怕，缺谁谁尴尬。&quot;</li><li>5 月日元死守 <strong>160</strong>，日本央行据其看到的数据<strong>花了 700 多亿美元</strong>；市场还在幻想今年再加一次息。讲者的判断：<strong>&quot;加息一旦兑现，160 这个位置就肯定守不住。&quot;</strong></li><li>类比很精妙：<strong>&quot;熊市里出利空不跌，可能是见底了；牛市里见利好不涨，那是出问题了。&quot;</strong></li><li>再加上中东冲击对日本经济的重击——&quot;书家跟我说，赶紧讲，再不讲可能来不及了。&quot;</li></ul>
+<h3 id="02-japan-lesson-6">3.2 中国看日本的三个阶段（00:13–00:15）</h3>
+<div class="tw"><table><thead><tr><th>阶段</th><th>关注点</th></tr></thead><tbody><tr><td>2008 年以前</td><td><strong>学习</strong>：年功序列、互相参股、福利体系、经济规划，亚行/世行/IMF 文献一大堆</td></tr><tr><td>2010 年之后</td><td>中国 GDP 超过日本，&quot;光环被抹掉&quot;，开始<strong>审视问题</strong></td></tr><tr><td>2023 年以来</td><td>大量经济学家做<strong>中日对比</strong>（多与资产负债表衰退绑定）</td></tr></tbody></table></div>
+<p>这三个阶段本身就是中日经济力量对比、以及中国人心理状态变化的记录。</p>
+<h3 id="02-japan-lesson-7">3.3 起点：黑船与&quot;一元政治&quot;（00:16–00:17）</h3>
+<p>明治以前到 1930–40 年代那一轮高速发展，与战后那一轮&quot;其实很相似&quot;：<strong>都是强烈一元政治的后果，是全球霸主地缘策略的经济结果。</strong></p>
+<h3 id="02-japan-lesson-8">3.4 战后十年：从&quot;彻底砸烂&quot;到&quot;反悔&quot;（00:17–00:25）★</h3>
+<div class="tw"><table><thead><tr><th>时间</th><th>事件</th><th>讲者的解读</th></tr></thead><tbody><tr><td>1945</td><td>中美苏已有协议，各自去日本拆工厂（中国拆得很多，苏联拆得很多，美国&quot;没太看得上&quot;）</td><td>战后处置从一开始就是大国分账</td></tr><tr><td>1945-11</td><td>盟军司令部发布<strong>财阀解体指令</strong></td><td>清算发动战争的财阀</td></tr><tr><td>1946</td><td><strong>玻利报告</strong>：日本军国主义的经济支撑完全来自财阀，财阀聚敛财富、民生困苦</td><td>于是华盛顿给麦克阿瑟的指令是&quot;<strong>彻底砸烂</strong>&quot;</td></tr><tr><td>1947</td><td><strong>《经济力量过度排除法》</strong>，列明要拆 <strong>325 家</strong>财阀</td><td>最终<strong>只拆了 11 家</strong></td></tr><tr><td>1948</td><td><strong>考夫曼报告</strong>（大律师）：把财阀都拆了、财富都分了，&quot;这不就跟苏联一样了、不就赤化了&quot;</td><td>意识形态考量，不是经济考量</td></tr><tr><td>1948-10</td><td>辽沈战役将开，国安会<strong>命令停止惩罚</strong>，否定前令</td><td>冷战优先</td></tr><tr><td>1948-12</td><td>&quot;圣诞经变&quot;：7 名甲级战犯被绞死，19 名…；同时放出黑社会头目维持黑市秩序</td><td>&quot;市场已经运转不起来了&quot;</td></tr></tbody></table></div>
+<p>只拆 11 家的三个原因：<strong>冷战开始、解放战争转折、财阀&quot;阴阳两本账&quot;</strong>（明面那本交给盟军司令部，背后那本司令部掌握不了）；此外盟军只能拿掉顶层，<strong>技术官僚与技术治理框架仍沿用日本原有体系</strong>。</p>
+<h3 id="02-japan-lesson-9">3.5 道奇路线与朝鲜战争：真正的启动键（00:25–00:30）</h3>
+<ul><li>1949 年，底特律银行家<strong>约瑟夫·道奇</strong>赴日，做两件事：①重整混乱经济、规范美援物资、清理复兴金融金库（这笔钱原本&quot;以各种方式都到财阀手里&quot;）；②在布雷顿森林体系下给出 <strong>1 美元 = 360 日元</strong>的固定汇率。</li><li>当时的通胀到什么程度：<strong>&quot;坐火车出站时能买一斤橘子，到终点站同样的钱只能买一个橘子。&quot;</strong></li><li>1950 年朝鲜战争爆发，前面所有规范化动作突然生效：<strong>汇率让日本货超级便宜</strong>，而美国需要一个近前哨，&quot;补给线不能太长&quot;，于是订单大量给到日本。</li><li>数据：外汇储备 1949/50 年约 <strong>2 亿美元</strong> → 1953 年 <strong>9 亿多美元</strong>；三年拿到美国订单约 <strong>30 几亿美元</strong>。1955 年恢复到战前最高水平。</li></ul>
+<blockquote>讲者的结论：<strong>&quot;整个日本经济完全取决于美国人的思想状态，甚至要服从美国人意识形态的需要，经济独立性非常差。&quot;</strong>（约 00:30）</blockquote>
+<h3 id="02-japan-lesson-10">3.6 黄金二十年：一次被低估的国家工程（00:31–00:35）</h3>
+<ul><li><strong>国民收入倍增计划</strong>（1960–1970）：基础设施投入十年达 8 倍、科技投入 6 倍、教育投入 4 倍；配套全面产业规划与完整福利制度。</li><li>结果：产业不断升级、全国产业均衡、供求相对平衡；1964 东京奥运会极大提升国民信心与国际认知。</li><li><strong>技术转让几乎不受限</strong>：美国国家学术出版社报告口径——<strong>1951–1984 年，170 亿美元获得 4 万份技术转让合同</strong>；50 年代贝尔实验室刚做出集成电路，<strong>日本用 2.5 万美元就拿到晶体管专利授权</strong>（中国在集成电路方向上的突破要到 60 年代）。</li><li>产业台阶：<strong>纺织 → 钢铁 → 家电 → 汽车 → 电子</strong>，&quot;一个台阶一个台阶非常坚实地上行&quot;。</li></ul>
+<h3 id="02-japan-lesson-11">3.7 双螺旋：产业升级一步，协定升级一步（00:36–00:40）★</h3>
+<div class="tw"><table><thead><tr><th>产业</th><th>日本攻势</th><th>美国反应</th></tr></thead><tbody><tr><td>纺织</td><td>女式衬衫 1 美元一件，打崩美国纺织业</td><td>1957《日美纺织品协定》，日本&quot;自愿&quot;限制出口</td></tr><tr><td>钢铁</td><td>产量超美</td><td>钢铁协会诉讼 → 1969 同意对美出口减 20%，72–74 不断延长，83 特殊钢协定，<strong>84 年立法限定市场份额 5.8%</strong></td></tr><tr><td>彩电</td><td>1977 年占美国进口 <strong>90%</strong></td><td>1977《日美彩电协定》：三年自愿限制 + 赴美组装</td></tr><tr><td>汽车</td><td>对美出口猛增</td><td>1981 自愿限制 + 鼓励车企赴美设厂</td></tr><tr><td>半导体</td><td>1986 年份额全球第一</td><td>见 3.9</td></tr></tbody></table></div>
+<blockquote><strong>&quot;只要美国有需要，它就需要无偿地做一些奉献。以前奉献的是出口额和产能，现在川普要求的是 5500 亿美元。&quot;</strong>（约 00:40）</blockquote>
+<figure class="fig"><img src="../figs/m02-dual-helix.jpg" alt="图｜为什么说日本：三轮打压、金融开放、广场协议" loading="lazy"><figcaption>图｜为什么说日本：三轮打压、金融开放、广场协议</figcaption></figure>
+<h3 id="02-japan-lesson-12">3.8 三次升值：前两次扛住了，第三次没有（00:41–00:52）</h3>
+<div class="tw"><table><thead><tr><th>时间</th><th>事件</th><th>结果</th></tr></thead><tbody><tr><td>1971</td><td>布雷顿森林体系解体 → <strong>史密森协定</strong>：360 → 308</td><td>1973 年浮动后到 220–250，&quot;升了 50%&quot;</td></tr><tr><td>1971–73</td><td>贸易顺差<strong>仍在增长</strong></td><td>因为产业还在升级，新产品对冲了汇率冲击；进口换汇压力反而下降</td></tr><tr><td>1976–78</td><td>美国又喊&quot;日元太便宜&quot; → 升到 <strong>180</strong></td><td>日本已有经验，再次降息 + 扩张内需，顺差继续增长</td></tr><tr><td>1985</td><td><strong>广场协议</strong></td><td>美国要 10–20%，日本自己算完账说&quot;20% 没问题&quot;，美国人都惊了：&quot;怎么这么好说话&quot;</td></tr></tbody></table></div>
+<p>日本这次没料到的两件事：</p>
+<ol><li><strong>1980 年修订外汇法</strong>打开货币自由兑换，但仍保留&quot;实际需求原则&quot;（换汇须有贸易背景）；</li><li><strong>1984 年美方设&quot;日元美元委员会&quot;，强拆资本流动障碍</strong>，两个原则一起破冰——&quot;这个坑早就挖好了&quot;。</li></ol>
+<p>于是同一套&quot;升值 + 降息 + 扩张&quot;的老办法，这次变成了<strong>热钱涌入</strong>：</p>
+<ul><li>股市、地产&quot;三年不回头上行&quot;，&quot;卖掉东京可以买下美国&quot;；</li><li>财阀<strong>交叉持股</strong>导致&quot;左脚踩右脚&quot;：你股票涨 → 我盈利升 → 我股票涨 → 你盈利升。</li><li>讲者对日本国民性的点评很尖：<strong>&quot;日本人非常相信形而上的东西&quot;</strong>——甲午赌赢、日俄赌赢，于是珍珠港也敢赌；1971 行、1978 行，1985 就&quot;还是行&quot;。</li></ul>
+<h3 id="02-japan-lesson-13">3.9 崩盘与&quot;失去的 30 年&quot;（00:54–00:57）</h3>
+<ul><li>1988 年底日本当局已经慌了，&quot;毫无疑问的泡沫&quot;；里根经济学带来原教旨自由主义浪潮，&quot;独立的央行才有货币信用&quot;成为主流。</li><li>1988 年底新任央行行长<strong>三重野康</strong>，1989 年几个月内把利率从 <strong>2% 加到 6%</strong> → 股债地产同时崩。</li><li><strong>&quot;所谓失去的 30 年是从这里开始的，不是从广场协议开始的。&quot;</strong> 广场协议创造了一个巨大泡沫，泡沫被热钱反复加持，1989 年被刺破。</li></ul>
+<h3 id="02-japan-lesson-14">3.10 为什么这次不一样：四个结构性差异（00:57–00:59）★</h3>
+<ol><li><strong>外汇管制被取消</strong>（前两次没有）；</li><li><strong>产业升级在 80 年代末戛然而止</strong>；</li><li><strong>美国系统性拆解日本半导体</strong>——&quot;这是后面整个日本产业遭遇灭顶之灾的、遥遥领先的预言&quot;；</li><li><strong>苏联解体，日本没用了</strong>——&quot;作为远东对抗社会主义阵营的经济前哨，它失去了作用&quot;。</li></ol>
+<blockquote>&quot;在冷战周期里，它可以无偿从美国获得一切；苏联解体之后，所有新的产业、新的业态，都跟日本彻底无关了。&quot;</blockquote>
+<h3 id="02-japan-lesson-15">3.11 半导体：一份完整的&quot;拆解说明书&quot;（00:59–01:06）</h3>
+<div class="tw"><table><thead><tr><th>阶段</th><th>手段</th></tr></thead><tbody><tr><td>1986</td><td>日本 DRAM 份额首超美国居全球第一 → 美国要求<strong>对第三国出口设最低价格</strong>（禁止低价竞争）+ 开放日本市场</td></tr><tr><td>1991</td><td>续签时改为<strong>硬指标：美国半导体在日本份额必须 20% 以上</strong>，并被迫开放 VLSI 项目核心专利</td></tr><tr><td>1985</td><td>东芝被控向苏联秘密出口高精度机床 → <strong>2–5 年对美出口禁令 + 巨额罚款</strong>（日本出口几乎全去美国，等于要命）；东芝后被拆解，并被要求加入美国主导的战斗机研发项目&quot;平息事态&quot;</td></tr><tr><td>后续</td><td>对 3 亿美元电子产品征收 <strong>100% 惩罚性关税</strong>；把产能与技术转移到韩国、中国台湾</td></tr></tbody></table></div>
+<p>结果：<strong>1990 年日本占全球半导体 49%，2000 年前后只剩 20%（有口径说 10%）</strong>；1990 年全球前十有 6 家日本企业、前三全是日本（NEC、东芝、日立），到 2020 年<strong>前十一家都没有</strong>。</p>
+<figure class="fig"><img src="../figs/m02-semicond.jpg" alt="图｜时代的切片：半导体产业——从世界第一到被按住" loading="lazy"><figcaption>图｜时代的切片：半导体产业——从世界第一到被按住</figcaption></figure>
+<h3 id="02-japan-lesson-16">3.12 新世纪的挣扎：为什么&quot;越投入越亏&quot;（01:07–01:18）</h3>
+<ul><li>手机：索尼爱立信、早期全面屏（多普达）——&quot;落日的余晖&quot;；</li><li>面板：<strong>等离子技术指标优于液晶，却输了</strong>。讲者的解释是&quot;小国逻辑&quot;：把所有专利攥在手里，等于把所有路口都建了收费站，&quot;那没人来走这条路&quot;；</li><li>电池：早期最先进技术也在日本人手里，最终同样失守；</li><li>汽车（不讲新能源也成立）：<strong>丰田盈利大幅下降、本田几十年来首次亏损、日产压力极大</strong>。原因不是不努力，而是两层绑定：</li></ul>
+<ol><li><strong>产业链上下游绑定</strong>——新能源车设计必须迁就燃油车配套体系，效率必然低；</li><li><strong>政治绑定</strong>——甩开上下游就会失业，在票选政治下&quot;这就是自杀&quot;。</li></ol>
+<p>→ <strong>&quot;所有的创新都是无效的，谁在创新上投入越大，亏得越狠。&quot;</strong></p>
+<ul><li>摩托车（张雪机车 vs 雅马哈）：车手的原话是——改进意见<strong>一个月内</strong>能看到新配件装车；在雅马哈车队时，<strong>几个月能有一份文书反馈就该谢天谢地</strong>，多数回复是&quot;你不懂工业、不懂技术&quot;。</li></ul>
+<p>→ 讲者的提炼：<strong>&quot;资源导向还是市场导向，过程导向还是结果导向&quot;</strong>，效率差在这里。</p>
+<h3 id="02-japan-lesson-17">3.13 收束：其兴也勃焉，其亡也忽焉（01:19–01:23）</h3>
+<ul><li>日本成功的地方（非贸易壁垒保护市场、产业规划促进发展）与失败的地方<strong>都在表层</strong>；</li><li><strong>底层是&quot;所有的一切都不是自主&quot;</strong>——&quot;君以此兴，必以此亡&quot;；</li><li>产业规划在<strong>跟随阶段</strong>效率极高，在<strong>真正需要创新时</strong>认知表现出很强的局限——&quot;它找不到全球产业的新方向&quot;；</li><li>关于&quot;金融深化&quot;的一句重话：<strong>它的精髓是那句不能说出口的——&quot;实体产业服务于金融&quot;，一旦脱离经济的基本供需逻辑，很多金融现象就把人绕进去了。</strong></li></ul>
+<h3 id="02-japan-lesson-18">3.14 中国为什么不会重演（01:23–01:30）★</h3>
+<div class="tw"><table><thead><tr><th>维度</th><th>日本</th><th>中国</th></tr></thead><tbody><tr><td>自我认知</td><td>60–70 年代高速发展后&quot;飘了&quot;，赌国运</td><td>一直清醒：房地产一有泡沫苗头就出手，2019 年&quot;房住不炒&quot;主动挤爆，跌 20–30% 后企稳</td></tr><tr><td>金融深化</td><td>1980/1984 主动拆掉资本管制</td><td>长期审慎；2016–17 外储半年从 4 万亿掉到 3 万亿的教训；人民币国际化走<strong>货币互换支持贸易</strong>的路径</td></tr><tr><td>纵深</td><td>无资源、无市场、无货币，全靠美国赋予</td><td>有经济纵深、有完整产业体系</td></tr><tr><td>政治条件</td><td>票选政治绑死产业调整</td><td>党的领导 + 长期策略</td></tr></tbody></table></div>
+<p>讲者的比喻很传神：<strong>资产负债表衰退对日本是&quot;心脏病 + 肝硬化 + 肾衰竭的人得了一场感冒&quot;，对中国是&quot;气血旺盛的上升期得了一场感冒&quot;。</strong></p>
+<p>精神基础那一段，他引的是人民英雄纪念碑碑文——<strong>&quot;争取民族独立和人民自由幸福&quot;</strong>：&quot;没有民族独立，就没有人民自由幸福&quot;；开国领袖给这个国家留下的是<strong>独立自主、为人民服务、实事求是、自信自强</strong>。</p>
+<h3 id="02-japan-lesson-19">3.15 答问：美国路径依赖、日本汇率、27–28 年&quot;掰一下&quot;（01:41–02:26）</h3>
+<ul><li><strong>美国在用对付日本的手段对付中国，但&quot;中国出的题都是新问题&quot;</strong>：国会一直要求人民币升值，但 2020–21 年若再升 10–20%，中国 GDP 总量就超过美国了，于是这事&quot;一下就停了&quot;；&quot;现在是<strong>中国在给美国出题</strong>&quot;。</li><li><strong>&quot;做好自己的事情&quot;</strong>：他数过，2020 年以来中央在六次各种会议上讲过这句话。</li><li><strong>日元被打穿对美国有好处吗</strong>：短期可以&quot;牺牲日本、不牺牲美国&quot;；但日本是&quot;美国兜里的东西&quot;，牺牲它等于自己回旋余地变小——<strong>&quot;短期与长期利益的交换&quot;</strong>。</li><li><strong>百年变局的底层是供应链主导权转移</strong>（他去年新年献词的原话）；西方不愿正视，就会&quot;出越来越多稀奇古怪的问题&quot;。</li><li><strong>杰弗里·萨克斯</strong>的例子：给俄罗斯做休克疗法，关键时刻跑到英国、美国、日本要资源，全被糊弄——&quot;他见识了这套体系的虚伪，于是变成非主流&quot;。</li><li><strong>唱空者的逻辑</strong>：波动率下降、换手结构更健康，&quot;外资都还没来，怎么会在外资来之前让市场跌？&quot;</li><li><strong>27–28 年&quot;掰一下&quot;</strong>：不是掰手腕，是<strong>趋势逻辑变化</strong>——&quot;我们当前的趋势逻辑跟美国比较像，就像 70–80 年代我们跟苏联的逻辑比较像，那需不需要掰一下？需要。&quot;归根结底会体现在<strong>人的问题</strong>上（局级、处级执行层）。</li><li><strong>美国 AI 泡沫</strong>：年初新年献词就提示这个风险，&quot;它越不出问题，我越担心&quot;；流动性整体是紧的、不是松的。</li></ul>
+<hr>
+<h2 id="02-japan-lesson-20">四、关键概念与说法</h2>
+<div class="tw"><table><thead><tr><th>概念</th><th>含义</th></tr></thead><tbody><tr><td><strong>资产负债表衰退</strong></td><td>辜朝明提出：资产价格下行、负债刚性 → 净资产加速缩水 → 全体收缩</td></tr><tr><td><strong>一元政治的经济结果</strong></td><td>日本两次高速发展都是全球霸主地缘策略的产物</td></tr><tr><td><strong>自愿出口限制（VER）</strong></td><td>日本被迫&quot;自己限制自己&quot;的协定模式，从纺织一路到汽车</td></tr><tr><td><strong>实际需求原则</strong></td><td>1980 年日本外汇法保留的换汇贸易背景要求，1984 年被美方拆除</td></tr><tr><td><strong>左脚踩右脚</strong></td><td>财阀交叉持股下股价与盈利互相抬升的循环</td></tr><tr><td><strong>收费站逻辑</strong></td><td>日本把专利全攥在手里（如等离子），结果没人走这条路</td></tr><tr><td><strong>资源导向 vs 市场导向</strong></td><td>日本车企/摩托车企效率落差的根源</td></tr><tr><td><strong>感冒 vs 心脏病</strong></td><td>同一场资产负债表衰退，对不同体质的经济体杀伤力完全不同</td></tr></tbody></table></div>
+<hr>
+<h2 id="02-japan-lesson-21">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>判断</th><th>依据</th></tr></thead><tbody><tr><td>日元 160 一旦加息兑现就守不住</td><td>5 月已花 700 多亿美元护盘，市场仍在等加息</td></tr><tr><td>日本已&quot;出局&quot;于全球主流博弈</td><td>G7 六国访华、日本缺席</td></tr><tr><td>日本汽车产业将全面失守</td><td>产业链与政治双重绑定，创新投入越大亏损越重</td></tr><tr><td>日本利率上行是&quot;真正可怕的事&quot;</td><td>国债约为 GDP 的 260%，GDP 几乎不增长</td></tr><tr><td>中国不会重演&quot;失去的 30 年&quot;</td><td>清醒认知 + 金融审慎 + 经济纵深 + 长期策略</td></tr><tr><td>27–28 年&quot;掰一下&quot;，体现在人的层面</td><td>趋势逻辑切换需要一代执行层更替</td></tr><tr><td>美国 AI 泡沫是今年最大未兑现风险</td><td>流动性整体偏紧，泡沫仍在进行中</td></tr></tbody></table></div>
+<hr>
+<h2 id="02-japan-lesson-22">六、未展开与留白</h2>
+<ul><li>明治维新以前的历史&quot;大差不差&quot;，从战后讲起即可；</li><li>日元汇率的具体点位与时间表只给方向，不给交易建议；</li><li>半导体之后的下一个战场（AI）留给 6 月 9 日的产业课；</li><li>军事对比只做定性（&quot;你日本是什么水平的船、什么水平的弹&quot;），不做推演。</li></ul>
+<hr>
+<h2 id="02-japan-lesson-23">七、与其他讲次的接点</h2>
+<div class="tw"><table><thead><tr><th>接点</th><th>内容</th></tr></thead><tbody><tr><td>← 本册 01 首节</td><td>同一套&quot;供给端 + 货币&quot;框架；本讲把&quot;周期性 vs 趋势性&quot;落到日本身上</td></tr><tr><td>→ 本册 05 讲讲通胀</td><td>日本&quot;利率上行 + 通胀起来&quot;是通胀一讲的重要反面样本</td></tr><tr><td>→ 本册 06 观察</td><td>&quot;量变到质变&quot;的方法，在这里表现为&quot;前两次升值扛得住，第三次扛不住&quot;</td></tr><tr><td>→ 新技术新产业 02 半导体</td><td>本讲把日本半导体被拆解讲到 1990 年 49% → 2000 年 10%，下一册接着讲中国的&quot;重建与引领&quot;</td></tr><tr><td>→ 历史专题 02 日本</td><td>轩逸从政治机制讲&quot;无人负责体制&quot;，陈鹏从经济机制讲&quot;被养大的经济体&quot;，两讲互为表里</td></tr></tbody></table></div>
+<hr>
+<h2 id="02-japan-lesson-24">八、一句话记住这一讲</h2>
+<blockquote><strong>日本的失败不是&quot;被广场协议打垮&quot;，而是&quot;从来没有自主过&quot;——它的每一次繁荣都来自别人的需要，所以别人的需要一变，它连挣扎的资格都没有。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

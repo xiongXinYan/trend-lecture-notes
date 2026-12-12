@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 · 红旗还能多久：一次&amp;quot;攻守易位&amp;quot;的现场记录 · Macro &amp; Market Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>04 红旗还能多久</span>
+  <span class="nav"><a href="03-market-divergence.html">← 上一讲</a><a href="05-inflation.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="04-red-flag-1">04 · 红旗还能多久：一次&quot;攻守易位&quot;的现场记录</h1>
+<blockquote>日期：2026-08-11　|　时长：约 113 分钟　|　讲者：陈鹏（&quot;彭哥&quot;）；主持人代为开场（小司因航班延误未到） 系列位置：第 03 讲讲的是上半年的分化，这一讲接的是<strong>7 月那场超预期的下跌</strong>。标题取自毛泽东 1930 年《星星之火，可以燎原》式的追问——讲者自述，这个标题是 8 月初市场最低点时<strong>特意加上、并且因此把同一篇文章发了两遍</strong>的。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#04-red-flag-2">一、讲座定位：为什么非要用这个标题</a></li><li><a href="#04-red-flag-3">二、核心命题</a></li><li><a href="#04-red-flag-4">三、论证主线（带时间戳）</a></li><li><a href="#04-red-flag-14">四、关键概念与术语订正</a></li><li><a href="#04-red-flag-15">五、讲者的判断与预测</a></li><li><a href="#04-red-flag-16">六、未展开与留白</a></li><li><a href="#04-red-flag-17">七、与其他讲次的接点</a></li><li><a href="#04-red-flag-18">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="04-red-flag-2">一、讲座定位：为什么非要用这个标题</h2>
+<p>讲者开场就把动机说了（03:01–04:51）：</p>
+<blockquote>&quot;8 月初的时候，基本上是市场最低点。市场最低点一定是情绪的最低点，这个是有因果关系的。在情绪的最低点和市场的低位的时候，我们就写了一篇文章……后来我想了一下，这个标题还是要把它加上，因为情绪太悲观了，比较极致、比较极限。我们还是希望这个标题能够更能够激发一些联想。&quot;</blockquote>
+<p>而更重要的是一句方法论上的自我定位（05:19–05:48）：</p>
+<blockquote>&quot;朋友们应该会知道，<strong>我们其实很少做这种判断</strong>。我们基本上都会讲&#x27;长期趋势没有问题，短期有哪些因素会有一些扰动&#x27;……但是这一次，我是觉得市场在一个非常非常重要的关键点上。&quot;</blockquote>
+<p>所以这是一次例外——<strong>他给了一个点位判断</strong>：8 月初那个低点，&quot;在后面一个相当长的时间里面，可能就是一个比较确认的低点了&quot;。</p>
+<hr>
+<h2 id="04-red-flag-3">二、核心命题</h2>
+<ol><li><strong>7 月的下跌不是中国的问题，是一条&quot;美国 → 韩国 → A 股&quot;的传导链</strong>。美国 6 月就开始调整，韩国 7 月腰斩，A 股跟随；而扳机是 7 月 16 日中国大模型在公开榜单上登顶。</li><li><strong>美股 AI 的两大基础假设在同一周被同时否掉</strong>：7 月 1 日 Meta 出售算力（否掉&quot;无限投入&quot;），7 月 16 日中国模型词元调用登顶（否掉&quot;垄断收入&quot;）。<strong>假设一变，估值就得重算</strong>——SpaceX 上市半个多月腰斩就是同一个机制的演示。</li><li><strong>韩国是这轮里最脆弱的一环</strong>：它只有三星与海力士两家，又叠加了<strong>高杠杆资金 + 国际热钱</strong>，&quot;把最脆弱的两个基础凑在一起&quot;，所以跌得最凶。但这是资金问题，不是底层逻辑问题。</li><li><strong>A 股自己的那个坑是长鑫上市抽水</strong>。一天成交 2 万亿的市场，被抽走 2000–3000 亿，短期冲击必然剧烈——所以&quot;长鑫上市前那一周杀得最凶&quot;。</li><li><strong>跟跌没有必要，甚至方向相反</strong>。因为&quot;他们出了问题，是因为我们做得很好&quot;——他们不好，可能意味着我们更好（自主产业链份额替代）。</li><li><strong>2026 年 7 月是&quot;攻守易位&quot;的节点</strong>。三个证据：AI 产业话语权的争夺（世界人工智能大会）、对&quot;产能过剩&quot;论的系统批驳（商务部白皮书）、以及对欧盟与美国的反制裁（尤其制裁 RBA）。</li><li><strong>干预改变不了趋势</strong>。日元是最干净的案例：长期供求由产业竞争力决定，干预只在暴涨暴跌时有效。</li></ol>
+<hr>
+<h2 id="04-red-flag-4">三、论证主线（带时间戳）</h2>
+<h3 id="04-red-flag-5">3.1 传导链：美国领跌，韩国腰斩，A 股跟随（07:47–11:23）★</h3>
+<p>讲者用四张图（纳指、韩国指数、中证 500、科创版）指出一个时序：</p>
+<blockquote>&quot;美国调整的趋势 6 月份就已经展开了……这一轮的调整美国是领先的。美国带动韩国，韩国带动了我们。&quot;（10:00–10:24）</blockquote>
+<p><strong>为什么 7 月突然断崖？</strong> 讲者的归因很具体：</p>
+<blockquote>&quot;7 月 16 号那一轮下行，是我们的 Kimi 3 发布了。然后 Kimi 3 在一些公开的平台上跑出了一个特别好的成绩……同时词元调用的数据也出来了。那么对于美国的整个 AI 的物质体系是一个非常严重的冲击，这个冲击基本上就把韩国带崩了，把我们也给带崩了。&quot;（10:24–11:23）</blockquote>
+<p><strong>韩国到底跌了多少</strong>（28:46–31:51）：</p>
+<blockquote>&quot;韩国这个市场在整个 7 月份基本上跌了一半，从 9000 多点跌到 5000 来点。&quot;</blockquote>
+<p>讲者对这个市场结构的判断很锋利：</p>
+<blockquote>&quot;韩国市场相对于一个小市场，一共有两个公司，一个是三星，一个是海力士。它们用高杠杆资金和国际热钱支持，说实话是最脆弱的一种基础。它是把最脆弱的两个基础凑在一起，所以美股的下行导致它心理上有点波动之后，它迅速就被拉爆了。&quot;</blockquote>
+<p>他还顺手接了一个流传很广的段子（29:15–30:26）：有韩国年轻人靠高杠杆买 AI 股，&quot;很少的投入就迅速挣到了一年的收入&quot;，然后出去旅游、在街上欢呼拥抱——&quot;感觉有一种进入了人类黄金时代的错觉&quot;。而对照是日本：1985 年底到 1988 年底被国际热钱冲击，三年特别狂热，1989 年热钱一撤，&quot;真的就是失去了 30 年&quot;。</p>
+<hr>
+<h3 id="04-red-flag-6">3.2 美国的三重宏观裂缝（11:23–15:51）</h3>
+<div class="tw"><table><thead><tr><th>裂缝</th><th>具体</th><th>讲者的解读</th></tr></thead><tbody><tr><td><strong>地缘与油价</strong></td><td>6 月签了备忘录（&quot;选在凡尔赛宫签，那个地方签的合约看起来效果都不咋地&quot;），7 月又打起来；油价 7 月下旬一路上行，又碰了一下 <strong>100 美元</strong></td><td>通胀预期强烈，但&quot;非常模糊&quot;——因为特朗普今天说要打、明天说不要打，&quot;把整个预期搞得非常模糊&quot;</td></tr><tr><td><strong>联储取消前瞻指引</strong></td><td>新任主席否掉了&quot;从格林斯潘 2000 年前后开始&quot;坚持几十年的政策——<strong>以后不给利率指引了</strong>。7 月底议息会议 <strong>6 比 3</strong>，三人强烈要求加息</td><td>内部分歧极其严重，已进入两难。讲者的比喻很到位：<strong>&quot;我要修南墙，我可以明确告诉你我要修南墙；但现在的情况是我修南墙时不能提前告诉你我到底是拆东墙、拆西墙还是拆北墙，所以我就不能给你前瞻指引。&quot;</strong>（14:56）</td></tr><tr><td><strong>长端利率</strong></td><td>基准利率不动，但 <strong>30 年期美债收益率创近 20 年新高</strong>（上一次这么高是 07 年），一度破 <strong>5.2%</strong>；美国国债 7 月突破 <strong>40 万亿</strong></td><td>&quot;这个东西在 A 股上其实已经试过很多次了&quot;——长端失控对估值资产的杀伤是通用的</td></tr></tbody></table></div>
+<figure class="fig"><img src="../figs/m04-cracks.jpg" alt="图｜七月两个标志性事件：反内卷预期与行业展望" loading="lazy"><figcaption>图｜七月两个标志性事件：反内卷预期与行业展望</figcaption></figure>
+<hr>
+<h3 id="04-red-flag-7">3.3 两大假设同时被否：这轮的核心（16:19–25:36）★</h3>
+<p>讲者把美股 AI 的估值拆成两个基础假设，然后指出 7 月这两条<strong>同时</strong>被动摇：</p>
+<p><strong>假设一：我可以无限投入，因为我的能力没有上限</strong></p>
+<blockquote><strong>7 月 1 日，Meta 宣布出售 AI 算力和模型的使用权。</strong>（16:46–17:41）</blockquote>
+<p>为什么这是&quot;轩然大波&quot;：</p>
+<blockquote>&quot;Meta 作为 AI 最大的三个或五个玩家之一，对外部客户出售 AI 算力……第一，大家会质疑你这个算力是不是过剩了；第二，大家会质疑你那个&#x27;无限投入&#x27;的假设是不是站不住脚了。是不是你已经扛不住这样的投入了，所以需要通过算力的出售和出租来弥补自己投入的现金流？&quot;</blockquote>
+<p><strong>假设二：我的未来是垄断的，所以收入没有上限</strong></p>
+<blockquote><strong>7 月 16 日，Arena.ai（开源模型评价平台）上，中国模型的词元调用与能力跑分迅速登顶。</strong>（18:11–20:00）</blockquote>
+<p>讲者把这条&quot;信心崩塌&quot;的路径讲得很细，值得完整保留：</p>
+<blockquote>&quot;之前大家的概念是：中国的 AI 确实便宜，大家已经认账了，但还是认为你功能差一点意思。二三年、二四年的时候很多人说差两年，而且差距还会越来越大、永远也赶不上；到去年的时候基本上说还有个半年的差距，但半年因为发展速度非常快，所以半年的差距已经足够大了，所以我们维持这个价格差没有任何问题。那么到我们的能力和参数都已经登顶了之后，现在即使是我看见的最嘴硬的一些媒体或者从业人员，基本上的概念是说中国的 AI 能力和美国仍然有差距，<strong>差距在两三个月</strong>。所以这个东西对他们的信心打击是非常大的。&quot;</blockquote>
+<p><strong>价格与份额的硬数据</strong>：</p>
+<div class="tw"><table><thead><tr><th>指标</th><th>数据</th></tr></thead><tbody><tr><td>Kimi 词元调用价格</td><td>约为美国同级产品的 <strong>40%</strong></td></tr><tr><td>美国公司反应</td><td>7 月下旬多家下调价格</td></tr><tr><td>OpenRouter 上经中国模型处理的词元比例（<strong>仅美国公司</strong>）</td><td><strong>58%</strong>，1 月以来翻了三倍；3 月已超美国模型；7 月第一周曾达 <strong>63%</strong></td></tr></tbody></table></div>
+<blockquote>&quot;不是说中国公司，不是说全球所有企业，而是<strong>美国公司</strong>在 OpenRouter 上经由中国 AI 模型处理的词元比例达到 58%……就是在美国的市场上，我们甚至都已经有一个令人瞩目的市场占有率了。&quot;（20:58–21:28）</blockquote>
+<p><strong>估值重算的现场演示</strong>（22:23–23:21）：</p>
+<blockquote>7 月 10 日长十乙网系回收成功 → SpaceX &quot;开开心心地上市&quot;（发行 150–170，最高冲到 200 多）→ <strong>半个多月腰斩</strong>。 &quot;长十乙成功回收只能说是我们追赶道路上走了一半，事实上和它的差距仍然是存在的。即使是在这样一个情况下，SpaceX 基本上腰斩了。<strong>所以对于垄断前景的预期的变化，就会导致估值发生这么重大的一个变化。</strong>&quot;</blockquote>
+<p><strong>两场 AI 大会的对照</strong>（23:21–25:11）——讲者在这里给了一个很有力的判断：</p>
+<blockquote>&quot;很多人会认为来参加我们 AI 大会的都是一些小国家、穷国家，好像边缘国家；美国也开了个人工智能大会，好像全是发达国家。但是我觉得，他们那个没有我们这个重要。<strong>因为我们不是靠着我们的霸权把这帮人拉来开会的，而美国是靠着霸权去把那些人拉来开会的。</strong>所以来我们这开会的都是认认真真要做生意、要搞 AI 的，而去美国那边开会的大部分都是美国的一些小弟，要去走个面的。&quot;</blockquote>
+<p>还有第二层，更硬：</p>
+<blockquote>&quot;人工智能未来是个基础设施，基础设施的整个产业规模和产业标准的制定其实是和<strong>接入的人口</strong>相关的。我们这边接入的人口是全球一半，他们那边接入的人口是全球的五分之一左右，五分之一可能都未必到。&quot;</blockquote>
+<p><strong>讲者的自我检讨</strong>（25:36–26:29）：年初新年献词已经写了&quot;泡沫的高点永远难以预知，但 AI 估值的风险是我们在 2026 年高度关注的风险点&quot;——</p>
+<blockquote>&quot;但是因为这个风险点在 5 月、6 月、7 月连着磨了三个月，说实话把我们磨得有点皮了。6 月份美国 AI 开始有下行的时候，我那时候其实还是有点紧张的，还认真观察了一下，好像对我们的影响和冲击不大。那么 7 月份，<strong>说实话我们这么高度关注，仍然低估了它的影响</strong>。&quot;</blockquote>
+<p><strong>成本的算术</strong>（26:29–27:50）：成本指数攀升意味着&quot;你会更快地撞到你能够接受的成本上限&quot;——美国 GDP 一年 30 万亿，消费端&quot;三八二十四、二十五万亿&quot;，再加政府开支和工业，&quot;能够投入到 AI、投入到算力上，我觉得真的是 2 万亿、3 万亿就顶天了&quot;。而指数式的投入意味着&quot;明年最多到后年&quot;就到位——<strong>&quot;以美国现在的模式来讲，他投入到上限，他的能力就到了上限。&quot;</strong></p>
+<hr>
+<h3 id="04-red-flag-8">3.4 A 股自己的那个坑：长鑫抽水（31:51–34:46）★</h3>
+<p>讲者先承认了 A 股跌幅超出预期，然后拆出本地因素：</p>
+<blockquote>&quot;其实在我们下行的第一周，我身边很多投资者都在想是不是到底了、是不是可以考虑买入了……但是大家都在想、都在嚷嚷，都不动手。那是为什么呢？其实就是大家都憋着一个点：<strong>长鑫一上市可能会抽个两三千亿。</strong>&quot;（32:18–32:47）</blockquote>
+<p>实际数据：<strong>第一天抽了两千亿</strong>，&quot;比我想象的情况还要轻一些&quot;。但对一个日成交 2 万亿的市场，&quot;一天抽两千亿甚至三千亿的资金要抽离，对市场肯定是会有一个短期里面相当强的冲击&quot;。</p>
+<p><strong>所以两个低点很清楚</strong>（33:45–34:14）：</p>
+<ol><li><strong>长鑫上市前那一周</strong>——&quot;应该是我们下杀杀得最凶的这一周&quot;，很多朋友客户跑来问，他的回答是&quot;底基本上就在这一周&quot;；</li><li><strong>长鑫上市后第二、第三天</strong>。</li></ol>
+<blockquote>&quot;基本上当长鑫上市抽资金这件事结束了之后，我们就知道整个我们的下行大概率应该就结束了。但是因为长鑫抽离资金这件事和韩国市场被拉爆的恐慌情绪<strong>共振</strong>了，所以就导致 A 股的下行确实超越了我们的预期。&quot;</blockquote>
+<p><strong>长鑫带来的两个利空</strong>（35:12–37:52）：</p>
+<div class="tw"><table><thead><tr><th>利空</th><th>内容</th><th>讲者的评价</th></tr></thead><tbody><tr><td>存储格局变化</td><td>长鑫从没什么市占率，到现在市场预期&quot;迅速达到 8% 甚至 10% 甚至更高&quot;——&quot;以前三家分这个蛋糕，现在突然多了一家，而且多了一家就是能够把一个蓝海变成红海的这么一家企业&quot;</td><td>担心是正常的，&quot;但考虑到整个存储行业未来几年有非常大、非常快的扩张空间，<strong>他们的绝对销售收入和利润在未来两三年里没问题</strong>&quot;</td></tr><tr><td>美国贸易副代表公开表态</td><td>说三星和海力士&quot;应该给我们分钱&quot;，因为他们从中国挣了这么多钱</td><td>&quot;这是美国一贯比较不要脸的表述&quot;，本来可预期；而且韩国股票的<strong>主权折扣本来就打进去了</strong>（&quot;韩国股票整体估值一直都是偏低的&quot;）</td></tr></tbody></table></div>
+<p>结论：<strong>&quot;从基本面上，跌一跌有道理，跌这么多没道理……更多的还是资金面的问题，是杠杆和体量的问题，不是产业逻辑、不是底层逻辑的问题。&quot;</strong></p>
+<hr>
+<h3 id="04-red-flag-9">3.5 跟跌没必要：他们不好，可能意味着我们更好（37:52–42:32）★</h3>
+<p>讲者给了三层理由：</p>
+<p><strong>① 成本上他们扛不住</strong>——&quot;我们的成本显然比他们低&quot;； <strong>② 垄断达不到</strong>——&quot;他们原来预期是垄断的那个，现在看起来这个垄断肯定达不到&quot;； <strong>③ 产业逻辑根本不在一条线上</strong>（38:43–39:13）：</p>
+<blockquote>&quot;我们给出来的方向比美国给出来的方向要有说服力得多。因为我们是<strong>以合作共赢、兼容并包为基础</strong>的产业逻辑，而他们是<strong>以封闭和垄断为基础</strong>的产业逻辑。&quot;</blockquote>
+<p>所以他对&quot;跟跌&quot;的定性非常不客气：</p>
+<blockquote>&quot;他们出了问题，是因为我们做得很好。在他们出了问题而我们做得很好的一个情况下，我们去跟随他们下跌……<strong>我觉得这个下跌毫无疑问就是提供机会的。</strong>&quot;（39:13）</blockquote>
+<p>他打了个历史比方（39:13–40:00）：解放战争刚开始时很多人不看好共产党，&quot;但打了几仗之后，发现这个确实有点说不过去了&quot;。</p>
+<p><strong>而&quot;他们不好&quot;甚至可能是&quot;我们会更好&quot;</strong>（40:35–42:32）：</p>
+<blockquote>&quot;我们在这个基础上就可以建设自主的产业链，我们自主产业链现在的市场份额还很低，那么未来的市场份额那就会高到哪去了。&quot;</blockquote>
+<p>现场案例：北大的半导体群里，中微公司尹志尧发了一个视频——日本又断供了某项先进的芯片清洗设备。&quot;整个群一片欢腾，大家纷纷热烈祝贺，恭喜尹总，因为把这个市场就相当于让出来、让给中微公司了。&quot;</p>
+<blockquote>&quot;所以他们不好，很有可能是因为我们很好，或者是很有可能会造就我们很好。所以我们的这个逻辑和他们这个逻辑真的是没什么共振的理由。&quot;</blockquote>
+<hr>
+<h3 id="04-red-flag-10">3.6 政策自信的三个证据（42:32–66:19）★</h3>
+<p>讲者认为 7 月发生的不只是市场波动，还有一组<strong>政策语言的变化</strong>。</p>
+<p><strong>证据一：我们能给出清晰指引，他们不能</strong>（42:32–45:42）</p>
+<blockquote>&quot;他们不能给指引，是因为给指引会限制他们自己的行动，因为他们需要在两难甚至三难、四难的环境里做政策取舍。到我们这儿这个事情就简单了——幸福的家庭都是一样的，不幸的家庭各有各的不幸。&quot;（42:52）</blockquote>
+<p>对照清单：</p>
+<div class="tw"><table><thead><tr><th>美国</th><th>中国</th></tr></thead><tbody><tr><td>取消前瞻指引，6:3 分裂</td><td>政治局会议明确强调<strong>逆周期调节</strong></td></tr><tr><td>无法说明先拆哪面墙</td><td>央行工作会议：继续<strong>适度宽松</strong>的货币政策、<strong>保持流动性充裕</strong>；并且&quot;<strong>及时谋划出台务实管用的增量政策</strong>&quot;；&quot;发挥两项资本市场支持货币政策工具的作用，稳定和增强资本市场信心&quot;</td></tr></tbody></table></div>
+<p><strong>为什么我们能？</strong> 讲者把它接到百年变局的物质基础上（43:49–44:47）：</p>
+<blockquote>&quot;供应链的主导权、全球产业的主导权已经转移了……从 1770 年代开始，产业链的主导权从来一直都在西方手里，大概 100 年、200 年、300 年，第一次产业链的主导权不在西方手里了。谦虚地说（已经转移），自信地说就是<strong>主导权已经在我们手里了</strong>。&quot; &quot;所以我们的政策就会有一个明确的指向，我们的政策就有很好的可预测性。而他们东西不在手里，政策就很难有一个明确的指向，就需要做各种各样的权衡。&quot;</blockquote>
+<p><strong>证据二：对&quot;产能过剩&quot;论的系统批驳</strong>（45:42–53:13）</p>
+<p>这条线的起点是 2023 年耶伦提出&quot;产能过剩&quot;，而讲者认为真正的转折点是一件产品：</p>
+<blockquote>&quot;标志性的事件就是 23 年下半年华为 Mate 60 推出来。那款手机推出来就意味着中国至少在电子产业的产业链基本完整了……美国商务部长刚好来访问，本来是要挥舞大棒搞各种各样的制裁，这个东西一出来蒙了，都不知道说啥了，语无伦次讲了点什么然后就走了。所以当时好多网友做的图都是说<strong>雷蒙多是 Mate 60 手机的最佳代言人</strong>。&quot;（46:16–47:22）</blockquote>
+<p>然后是商务部那份《关于所谓产能过剩问题的中方立场》，讲者认为写得非常好，理由是它把三件事说清了：</p>
+<ol><li><strong>补贴是公平的</strong>——&quot;我们补贴电动车，我们也补贴了特斯拉，没有因为特斯拉是美国公司就歧视它。但是你美国搞了一大堆产业补贴，中国企业去你那儿，你会给同样的标准吗？别说中国了，你连韩国、连台湾，去美国做产业投资，都拿不到和美国企业同等级的补贴。&quot;</li><li><strong>贸易顺差不是产能过剩</strong>——&quot;我们是有贸易顺差，但是是因为我们水平高、能力强。&quot;</li><li><strong>不是中国冲击，是中国机遇</strong>——&quot;我们往孟加拉、巴基斯坦、印度、土耳其出口了一大堆纺织机械，然后就导致人家的纺织产业做起来了，很好地承接了我们的产能。&quot;</li></ol>
+<p>讲者自己的反问更冲（49:45–50:56）：</p>
+<blockquote>&quot;我说你来给讲讲，波音空客产能过剩不过剩？法国德国本土市场、美国本土市场能不能够销纳波音空客的产能？如果不能销纳，你们波音空客是不是也赶紧控产吧。&quot; &quot;那你美国人为啥要给比亚迪搞这么多非关税的壁垒呢？他品质又差、质量又低、技术也不行，那你为啥要害怕呢？为啥要限制他呢？&quot;</blockquote>
+<p>还有一句关于印度的（52:47）：&quot;你印度想在边境上跟中国搞对抗，你还不是要用中国的盾构机？你用这些东西、买这些东西的时候，你咋就不说产能过剩了？&quot;</p>
+<p><strong>证据三：7 月的反制裁，攻守易位</strong>（60:28–66:19）</p>
+<p>讲者把中国过去二十年的反制模式总结为&quot;对等报复 + 姿态防守&quot;：</p>
+<blockquote>&quot;之前是这样的：他们制裁我们，我们就抗议；再制裁我们，我们就搞一个对抗性的制裁。你制裁我 2000 亿，我制裁你 1500 亿；你制裁我个棉花，我制裁你个葡萄酒。基本上都是这样一个对等的。<strong>我们要向世界说明我们是被动的、我们是防守的，而且说实话我们也没有那样的自信，说我们可以打出去、我们打出去的收益能高于成本。</strong>&quot;（60:56–61:47）</blockquote>
+<p>而 7 月的两件事不一样：</p>
+<div class="tw"><table><thead><tr><th>对象</th><th>对方的动作</th><th>我们的反应</th></tr></thead><tbody><tr><td><strong>欧盟</strong></td><td>制裁了我们 14 家&quot;一看注册资本金可能都不一定能超过一百万、不超五百万&quot;的贸易公司——&quot;主要是为了搞俄罗斯，甚至都不是为了搞我们&quot;</td><td><strong>我们也制裁了欧洲 14 家企业与实体</strong>，而且&quot;可圈可点、如雷贯耳&quot;：莱茵金属、意大利的实验室……&quot;他们可能是踩了一下我们脚趾头，我们就一刀照着人家大动脉就戳过去了。然后我们说我们正当防卫&quot;（62:56–63:24）</td></tr><tr><td><strong>美国</strong></td><td>还没正式制裁，只是在说要对光模块、新疆产能之类动手</td><td>我们制裁了美国五六家机构，其中最关键的是 <strong>RBA</strong></td></tr></tbody></table></div>
+<p>RBA 这一段是全场最有信息量的一处（64:20–65:50）：</p>
+<blockquote>&quot;RBA 是专门服务于美国的制裁、去搞行业行为准则的机构。这个机构负责<strong>将美国的单边制裁内化为供应链合规标准，迫使全球企业排查并且切断与新疆企业的合作</strong>。然后我们直接制裁了——谁跟这个企业打交道，我们就收拾哪个企业，哪个企业在中国就违法了。所以所有的企业都不允许和 RBA 打交道的时候，RBA 就没法去判断你是不是符合他的行为准则。那么就会事实上导致美国的很多企业必须要违反美国的法律，才能够和我们的企业做生意。&quot;</blockquote>
+<blockquote>&quot;这个事基本上的概念就是：你不要再搞我了，你再搞我我就掀桌子。你不是想脱钩吗？你弄来弄去、哼哼唧唧的，又要脱钩又不要脱钩，那么我们干脆脱钩算了。你要是有种，你就说我们这个制裁会导致你们所有的企业非法；你那些企业要想不违法，就不能和中国做任何生意——那么就事实上实现了脱钩。<strong>那么这个政策出来，美国人怂了。</strong>&quot;（65:20–66:19）</blockquote>
+<p>讲者据此给了一个时间点判断：<strong>&quot;这个攻守的逆转的节点，应该就是今年的 7 月。&quot;</strong></p>
+<p>补一段他看建军纪念活动的感受（66:19–68:13）：&quot;即使我对我们的部队特别有信心、也有一定的了解，看完还是觉得挺震撼的。你看完就能理解，为什么硅谷那个帕兰提尔（做 AI、帮乌克兰搞无人机战术的公司）现在上蹿下跳——<strong>他们之所以能做得成，是因为他们的对手是俄罗斯。他们的对手如果是我们，我们是一个另一个维度的军队。</strong>&quot;</p>
+<figure class="fig"><img src="../figs/m04-confidence.jpg" alt="图｜商务部部长文件：所谓「产能过剩」" loading="lazy"><figcaption>图｜商务部部长文件：所谓「产能过剩」</figcaption></figure>
+<hr>
+<h3 id="04-red-flag-11">3.7 日元：干预改变不了趋势（68:41–79:57）★</h3>
+<p>有读者问日元汇率，讲者给了一套非常干净的框架：</p>
+<p><strong>长期供求由什么决定</strong>（70:29–72:19）：</p>
+<blockquote>&quot;干预只改变了短期的供求，改变不了长期的供求。长期的供求是由长期因素决定的，<strong>最长周期的是产业的竞争力</strong>。&quot;</blockquote>
+<p>他列出三层：</p>
+<div class="tw"><table><thead><tr><th>层级</th><th>因素</th><th>时效</th></tr></thead><tbody><tr><td>最长</td><td><strong>产业竞争力</strong></td><td>决定趋势方向</td></tr><tr><td>中</td><td>购买力平价、利率平价、资产价值评价</td><td>决定中枢</td></tr><tr><td>最短</td><td><strong>干预</strong></td><td>只影响极短周期</td></tr></tbody></table></div>
+<blockquote>&quot;如果你不改变利率平价、不改变购买力平价、不改变产业竞争力，那么你的干预就扭转不了这个趋势。&quot;</blockquote>
+<p><strong>干预什么时候有效</strong>（72:19–73:48）：</p>
+<blockquote>&quot;如果干预是在暴涨暴跌的时候——暴涨的时候让它冷静一些，暴跌的时候让它冷静一些——往往比在缓缓上行、稳定上行的趋势里干预效果会好得多。因为干预对抗的是短期情绪，情绪释放的时候你对抗它一下，情绪过去了，你的干预就有效。<strong>但日元汇率的贬值不是个情绪问题，你看它一点情绪都没有。</strong>它在每次干预之前都是非常稳定、非常坚定地走自己的趋势。所以说完全没有情绪，全是价值。&quot;</blockquote>
+<p><strong>三个历史案例</strong>：</p>
+<div class="tw"><table><thead><tr><th>案例</th><th>结果</th><th>讲者的读法</th></tr></thead><tbody><tr><td>索罗斯狙击英镑</td><td>&quot;索罗斯其实没掉多少钱&quot;，赢得很轻松</td><td>英格兰银行判断&quot;我们底层逻辑不对&quot;，&quot;真的去对抗索罗斯、拿钱打水漂，那其实就是对抗趋势，我们没必要&quot;（74:14）</td></tr><tr><td>1997 泰国</td><td>泰铢 97 年就开始贬值，泰国政府干预，&quot;几百亿美金的外汇储备，一年的时间基本上消耗掉了&quot;，98 年&quot;啪一下就崩了&quot;</td><td>当年几百亿相当于今天两三千亿的规模，&quot;你那么大一个资金量，干预都挽救不了趋势&quot;</td></tr><tr><td>2026 年这次</td><td>效果比上次好</td><td><strong>因为美日联动了</strong>——但&quot;大家各怀鬼胎&quot;</td></tr></tbody></table></div>
+<p><strong>美国为什么愿意帮</strong>（76:27–76:57）：</p>
+<blockquote>&quot;他之所以愿意花这个钱，是因为他不希望日本卖美国国债。因为 7 月底的时候 30 年期国债利率都已经破 5.2% 了，日本再一卖，利率再往上干个 30、50 个点，那联储就真的坐不住了。而且美国国债 7 月份突破 40 万亿，后续再发行的成本到底怎么算？<strong>所以说真的算不过账来。现在是美国自己不想加息，但天天逼着日本加息。</strong>&quot;</blockquote>
+<p><strong>日本的长期处境</strong>（77:58–79:26）：讲者的判断是&quot;我们在尝试给日本去工业化&quot;——对约 <strong>40 家</strong>日本核心企业、<strong>1600 项</strong>两用物项实施管制，&quot;一两年或者两三年的时间，把日本的工业能力压制在一个相对低的水平上&quot;。</p>
+<p>他还接回了第 02 讲的框架：<strong>日本经济的底层逻辑是一个冷战工具</strong>——&quot;当冷战工具在冲突的前沿具有重要性的时候，它就发展得很好；它丧失了那个重要性，就丧失了发展的空间。这是半殖民地主权缺失的一个经济体，回到一个主权缺失的经济体所正常的状态而已。&quot;（68:41–69:11）</p>
+<figure class="fig"><img src="../figs/m04-jpy.jpg" alt="图｜题外话：日元汇率——两次干预与两次效果" loading="lazy"><figcaption>图｜题外话：日元汇率——两次干预与两次效果</figcaption></figure>
+<hr>
+<h3 id="04-red-flag-12">3.8 扣题：红旗能打多久（80:00–85:47）★</h3>
+<p>讲者用两段毛泽东的话回答这个标题。</p>
+<p><strong>第一段：1935 年瓦窑堡会议</strong>——&quot;可能是红军最危急的时候，刚刚到陕北，刚刚开始搞抗日民族统一战线，国家威望、自己的实力也前所未有的低&quot;：</p>
+<blockquote>&quot;我们中华民族有同自己的敌人血战到底的气概，有在自力更生的基础上光复旧物的决心，有自立于世界民族之林的能力。&quot;</blockquote>
+<p>讲者的用法很朴素（80:58–81:57）：</p>
+<blockquote>&quot;我们不仅仅是在投资，我们在生活上、工作上、学习上，真的会经常碰到各种各样的问题，都会有自己难过的坎。那个时候我们其实需要问自己的是：<strong>我们自己是不是在趋势上？我们的底层逻辑是不是对的？</strong>如果我们的底层逻辑是对的，我们就坚信我们一定有办法。&quot; 然后他点名了一种他最看不上的论述：&quot;有一些知名的学者、经济学家，动不动就是投降论，动不动就是说年轻人洗洗睡吧，动不动就是以后就安史之乱。&quot;</blockquote>
+<p><strong>第二段：1945 年，抗战眼看要胜利</strong>——很多党内军内同志开始考虑编制问题（&quot;国民党那边有编制，我们共产党这边没有编制&quot;），于是有人跑了：</p>
+<blockquote>&quot;天要下雨，他硬要跑，那有什么办法？就让他跑掉吧。党员中间的动摇分子，他们在革命热闹的时候来凑热闹，在困难的时候就跑了。<strong>要跑就跑，我们开欢送会。今天一些人跑了，明天有一些不怕困难的人又来了。</strong>&quot;（82:57–83:23）</blockquote>
+<p>讲者把这个逻辑直接搬到市场上（84:18）：</p>
+<blockquote>&quot;每天 2 万亿的交易，有 2 万亿的卖盘，还有 2 万亿的买盘。我们想想，我们这些买盘是对的，还是那些卖盘是对的？我们这些买盘是长期考量的，还是那些卖盘是长期考量的？把这个事想明白，其实我们当然就应该有信心。&quot;</blockquote>
+<p>落点（84:47–85:47）：</p>
+<blockquote>&quot;红旗能打多久？只要我们的底层逻辑没有问题，我们站在我们自己的趋势上，我们站在自己的浪潮里……百年未有之大变局这个大变局到底是有利于我们的还是不利于我们的，我觉得大家现在越来越清晰、越来越有数。而且我们在讲 7 月份<strong>攻守的态势，2026 年 7 月份我觉得已经逆转了</strong>。这就是为什么我们在 8 月份的展望文章里会说，当前我们这个市场，是未来一个很长时间周期里面一个非常非常明确的地点。&quot;</blockquote>
+<hr>
+<h3 id="04-red-flag-13">3.9 两个追加问题：美国崩不崩，与&quot;事实脱钩&quot;（89:34–106:14）</h3>
+<p><strong>问一：美国会不会在崩之前就放水？</strong></p>
+<p>讲者的回答分三层：</p>
+<ol><li><strong>观察周期太短</strong>。&quot;对这位新联储主席，观察周期还是太短……包括之前的伯南克、耶伦，他们在任上的作为有可能和之前做理论、做研究或者在商业机构里的观点一致，也有可能不一致。&quot;</li><li><strong>放不放水不是真问题</strong>。&quot;他们出的问题不是放水或者不放水的问题，他们的问题是需要把注意力从&#x27;放水还是不放水&#x27;这一个简单的政策上扭转开，真正去注视他们更底层的问题。&quot;</li><li><strong>正常逻辑应该是什么</strong>（92:24–93:43）：&quot;一个比较正常的、通过付短期成本去取长期收益的、符合我们中国文化的一个长周期的认知逻辑，其实应该是——<strong>不要怕它崩</strong>。我们把它收得紧一点，其实是有利于建设它的供给端，有利于发挥它的产业政策。嘣嘣嘣的不要管它，无非是华尔街那帮人多挣几个钱、少挣几个钱的问题。<strong>但是我很怀疑他们的体制导致他们做不到这一点。</strong>&quot;</li></ol>
+<p>他还补了一层政治学解释（94:09–95:05）：<strong>让它先崩再去救，社会共识反而更容易凝聚</strong>——&quot;现在美国社会已经撕裂到一定的地步，有点共识挺难的。如果是它没出问题你就去救它，那对于左派、对于很多底层其实是非常不公平的，就会受到反噬。&quot;</p>
+<p><strong>问二：中美是不是已经脱钩了？</strong></p>
+<p>讲者的观点很干脆（96:02–99:51）：</p>
+<blockquote>&quot;我们事实上已经和美国脱钩了。&quot;三条依据： 1. <strong>资本项目管制</strong>：&quot;大概 17 年以来，我们资本项目是管制的，今年以来尤其加强——中央给这些有钱人的态度基本上就是&#x27;你如果还想把钱往外乱投&#x27;……现在大家看见了，其实也是为你的钱负责任。&quot; 2. <strong>货币政策完全独立</strong>：&quot;我管你愿意放水还是愿意收缩，你爱怎么着怎么着。我们肯定是一个长周期稳定的低利率政策，持续地用这个政策去释放我们的需求。&quot; 3. <strong>汇率不再被动</strong>：&quot;以前一说美国加息，我们这边就要贬值。你去看看今年的人民币汇率——<strong>我们没有因为美国今天紧我们就要贬值，也没有因为明天美国又松了就要升值。</strong>&quot;</blockquote>
+<p>还有一段关于美债上限空间的量化推算（101:01–105:50），值得单独记：</p>
+<div class="tw"><table><thead><tr><th>推算</th><th>内容</th></tr></thead><tbody><tr><td>假设</td><td>美元是全球货币，美债发行空间&quot;无限&quot;——但全球 GDP 有上限</td></tr><tr><td>全球政府债务总盘子</td><td>约 <strong>100–120 万亿美元</strong></td></tr><tr><td>两年前的估算</td><td>假设其他国家都不发债，全部额度让给美国，约 <strong>55–60 万亿美元</strong></td></tr><tr><td>需要扣掉的</td><td>中国能给出的 <strong>5–10 万亿</strong>空间已不存在（资本管制 + 明确与美元脱钩）→ 约 <strong>50 万亿上下</strong></td></tr><tr><td>还要再扣的</td><td>&quot;其他国家发得还狠一点&quot;——因为&quot;美国是除中国以外所有国家里面几乎状态最好的&quot;，所以别国发债的诉求比美国更强</td></tr><tr><td>美国当前发行速度</td><td>一年 <strong>2 万多亿</strong></td></tr><tr><td>结论</td><td>&quot;<strong>还有 3 到 5 年</strong>，美国就会进入一个发债也会比较艰难的状态&quot;</td></tr></tbody></table></div>
+<hr>
+<h2 id="04-red-flag-14">四、关键概念与术语订正</h2>
+<div class="tw"><table><thead><tr><th>讲者口语</th><th>应为</th><th>说明</th></tr></thead><tbody><tr><td>Kimi3 / key me / K3</td><td><strong>Kimi K3</strong>（月之暗面）</td><td>7 月 16 日引发传导链的模型</td></tr><tr><td>磁源调用 / 词愿调用 / 币源</td><td><strong>词元调用</strong>（token 调用量）</td><td>现在通用口径</td></tr><tr><td>Arena.ai</td><td><strong>LMArena / Arena 类评测平台</strong></td><td>开源模型能力榜</td></tr><tr><td>长实已 / 常识已</td><td><strong>长十乙</strong>（长征十号乙）</td><td>7 月 10 日网系回收成功</td></tr><tr><td>往细回收</td><td><strong>网系回收</strong></td><td>—</td></tr><tr><td>科幻版</td><td><strong>科创版</strong>（科创板）</td><td>文中四张图之一</td></tr><tr><td>中正500</td><td><strong>中证 500</strong></td><td>—</td></tr><tr><td>RBA</td><td><strong>Responsible Business Alliance</strong>（负责任商业联盟）</td><td>把美国单边制裁内化为供应链合规标准</td></tr><tr><td>帕兰提尔</td><td><strong>Palantir</strong></td><td>帮乌克兰做无人机战术的美国 AI 公司</td></tr><tr><td>瓦瑶堡会议</td><td><strong>瓦窑堡会议</strong>（1935）</td><td>讲者引毛泽东语录出处</td></tr><tr><td>中联经济书记</td><td>疑为<strong>美联储主席</strong>（上下文为&quot;美国那个…书记出来了&quot;，转写不清）</td><td>指新任联储主席</td></tr><tr><td>CPA</td><td>疑为 <strong>CPI</strong></td><td>&quot;非农就业有点差，CPI 也往上抬了抬&quot;</td></tr><tr><td>庚 / 有名的庚</td><td><strong>梗</strong></td><td>&quot;当时有很多很有名的梗&quot;</td></tr><tr><td>建军99年</td><td>应为<strong>建军百年相关纪念/阅兵影像</strong></td><td>转写不清，讲者指他观看的军队影像</td></tr><tr><td>产能过程</td><td><strong>产能过剩</strong></td><td>—</td></tr><tr><td>五十万亿、六十万亿</td><td>指<strong>美债可发行空间</strong>的估算区间</td><td>见 3.9 表</td></tr></tbody></table></div>
+<p>新引入的分析工具：</p>
+<ul><li><strong>AI 估值的两大假设</strong>：无限投入（能力无上限）+ 垄断（收入无上限）。<strong>假设一动，估值必重算。</strong></li><li><strong>&quot;他们不好是因为我们好&quot;</strong>：产业竞争中的镜像关系，不是共振关系。</li><li><strong>前瞻指引的消失 = 政策空间不足的信号</strong>：给不出指引，是因为不能说先拆哪面墙。</li><li><strong>干预的三层时效</strong>：产业竞争力（趋势）&gt; 平价关系（中枢）&gt; 干预（情绪）。<strong>&quot;日元贬值没有情绪，全是价值。&quot;</strong></li><li><strong>攻守易位判据</strong>：从&quot;对等报复 + 自我辩解为防守&quot;转为&quot;直接打击对方执法工具（RBA）&quot;。</li></ul>
+<hr>
+<h2 id="04-red-flag-15">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>8 月初那个低点</td><td>&quot;后面相当长时间里比较确认的低点&quot;，且已给出明确表态（少见的点位判断）</td></tr><tr><td>7 月下跌的性质</td><td>资金与情绪层面（韩国杠杆、长鑫抽水、AI 估值重算），<strong>不是底层逻辑变化</strong></td></tr><tr><td>A 股与美股的关系</td><td>不必然共振；&quot;有可能他们涨我也涨、他们跌我也跌，但这个事不必然&quot;（99:23–100:00）；长期看是<strong>微弱负相关到不相关</strong></td></tr><tr><td>美股 AI</td><td>两大假设已破，估值要重算；SpaceX 腰斩是样本</td></tr><tr><td>长鑫</td><td>短期抽水与存储格局冲击，中长期存储行业扩张足够，<strong>两三年内三星海力士的收入利润没问题</strong></td></tr><tr><td>攻守节点</td><td><strong>2026 年 7 月</strong>（反制裁 RBA 是标志）</td></tr><tr><td>美国放水</td><td>观察周期太短；&quot;放不放水不是真问题&quot;；体制原因导致正确方案执行不了</td></tr><tr><td>美债</td><td>可发行空间 3–5 年内会收窄到&quot;发债比较艰难&quot;的程度</td></tr><tr><td>中美关系</td><td><strong>事实上已脱钩</strong>（资本管制、货币独立、汇率不再被动）</td></tr><tr><td>日元</td><td>干预改变不了趋势；日本处在&quot;去工业化&quot;过程中（40 家企业、1600 项管制）</td></tr><tr><td>日债风险</td><td>日本&quot;早晚&quot;会卖美债，&quot;卖完了之后再摆烂&quot;</td></tr><tr><td>菲尔兹奖</td><td>中国会&quot;非常多&quot;——研究能力不差，原来差的是产业前沿定义权</td></tr><tr><td>理论课</td><td>想讲，但&quot;市场天天有事&quot;，理论只能往后推（88:09）</td></tr></tbody></table></div>
+<hr>
+<h2 id="04-red-flag-16">六、未展开与留白</h2>
+<ol><li><strong>&quot;长鑫抽水 2000–3000 亿&quot;的机制没有拆</strong>。是打新冻结资金、还是存量资金迁移？没说。这直接影响&quot;抽完就结束&quot;这个判断的可靠性。</li><li><strong>&quot;微弱负相关到不相关&quot;的量化依据没有给</strong>。讲者说&quot;前两年认真算过这个账&quot;，但本讲只给了结论与方向。</li><li><strong>&quot;攻守易位&quot;只靠一个案例（RBA）支撑</strong>。欧盟 14 家、美国 5–6 家机构的完整清单与后续效果，没有跟进。</li><li><strong>美国 AI 估值的&quot;重算&quot;没有给新锚</strong>。假设破了之后合理估值是多少？全部留白。</li><li><strong>&quot;指数式投入明年后年就到上限&quot;用的是粗略口径</strong>（30 万亿 GDP 减去消费与政府开支）。这个减法很粗，没考虑折旧、企业投资结构等。</li><li><strong>对日本&quot;去工业化&quot;的判断只有管制项数</strong>（40 家、1600 项），没有量化影响。</li><li><strong>主持人开场提到的&quot;要吐槽机构投资者&quot;最后没讲</strong>（107:40）——&quot;算了，我觉得挺无聊的&quot;。</li><li><strong>本讲没有讲&quot;如果 8 月初不是底，下一道防线在哪&quot;</strong>。判断给了，证伪条件没给。</li></ol>
+<hr>
+<h2 id="04-red-flag-17">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 03《取次花丛且回顾》</strong>：那一讲是&quot;上半年怎么分化&quot;，这一讲是&quot;7 月为什么跌&quot;。两讲的框架完全相同（货币 → 汇率 → 产业主线），<strong>甚至连&quot;AI 估值是 2026 年最大风险点&quot;这句年初判断都是同一句</strong>。区别是第 03 讲还在预警，第 04 讲已经在收尾。</li><li><strong>↔ 02《知兴替，明得失》</strong>：本讲的日元部分（干预三层时效、泰国 97、索罗斯与英格兰银行）是第 02 讲&quot;日本是冷战工具&quot;的直接续篇。讲者自己说：&quot;日元汇率从经济学视角而言，是个蛮有意思的话题。&quot;</li><li><strong>↔ 05《讲讲通胀》</strong>：本讲里油价碰 100 美元、&quot;通胀预期非常模糊&quot;是那一讲的引子。</li><li><strong>↔ 政策册 03《百年未有之大变局》</strong>：张子彤给了&quot;霸权税&quot;的模型与&quot;遏制四阶段&quot;，陈鹏给的是<strong>这套模型在市场上的体感</strong>——&quot;他们不好是因为我们好&quot;正是霸权税税率下滑的微观表现。<strong>一册给结构，一册给行情。</strong></li><li><strong>↔ 政策册 02《国有经济》</strong>：陈鹏讲&quot;攻守易位&quot;的三个证据里，第二个（产能过剩批驳）与第三个（反制裁）都是<strong>国家能力的具体运用</strong>，正是张子彤所说&quot;有效市场 + 有为政府&quot;的对外版本。</li><li><strong>↔ 新技术册 02/03（半导体、商业航天）</strong>：中微尹志尧那条&quot;日本断供 → 群内欢腾&quot;的细节，与伊凡第 02 讲的设备国产化、第 03 讲的&quot;卡脖子在设备&quot;完全对得上。</li></ul>
+<hr>
+<h2 id="04-red-flag-18">八、一句话记住这一讲</h2>
+<blockquote><strong>7 月那场跌，跌的不是中国的产业，是美国 AI 的两个假设（无限投入、永远垄断）——而这两条恰好是被我们捅破的；所以跟跌没有道理，攻守也已经换了位置。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

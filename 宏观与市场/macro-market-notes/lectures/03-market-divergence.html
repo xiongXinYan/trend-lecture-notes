@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 · 取次花丛且回顾，半承朝露半蒙尘：2026 上半年市场复盘 · Macro &amp; Market Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>03 取次花丛且回顾</span>
+  <span class="nav"><a href="02-japan-lesson.html">← 上一讲</a><a href="04-red-flag.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="03-market-divergence-1">03 · 取次花丛且回顾，半承朝露半蒙尘：2026 上半年市场复盘</h1>
+<blockquote>日期：2026-07-07　|　时长：约 144 分钟　|　讲者：陈鹏（&quot;彭哥&quot;），主持人小司 系列位置：前两讲讲的是&quot;工具&quot;（首节的供给端/货币框架、第 02 讲的日本对照），这一讲是把工具拿到<strong>当期账本</strong>上跑一遍。上半场陈鹏讲央行、指数与行业，下半场是两人的对谈——从物理学聊到稀土罐子，再从信创聊到人民币资产重估。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#03-market-divergence-2">一、讲座定位：一次&quot;复盘&quot;，不是&quot;预测&quot;</a></li><li><a href="#03-market-divergence-3">二、核心命题</a></li><li><a href="#03-market-divergence-4">三、论证主线（带时间戳）</a></li><li><a href="#03-market-divergence-14">四、关键概念与术语订正</a></li><li><a href="#03-market-divergence-15">五、讲者的判断与预测</a></li><li><a href="#03-market-divergence-16">六、未展开与留白</a></li><li><a href="#03-market-divergence-17">七、与其他讲次的接点</a></li><li><a href="#03-market-divergence-18">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="03-market-divergence-2">一、讲座定位：一次&quot;复盘&quot;，不是&quot;预测&quot;</h2>
+<p>标题取自元稹《离思》——原句是&quot;取次花丛懒回顾，半缘修道半缘君&quot;。讲者把它改成&quot;<strong>且回顾</strong>，半承朝露半蒙尘&quot;：</p>
+<blockquote>&quot;你从这个花丛里面走过去，你永远看到有开得特别鲜艳的、还有带着朝露的，你也永远会看见地上有一些掉在泥土里的、沾满了灰尘的。其实即使是在最好的这个春天，我们也会看见很多……其实这也是市场今年上半年一个特别强烈的分化的写照。&quot;（约 05:29–05:58）</blockquote>
+<p>所以这一讲的任务很明确：<strong>解释为什么同一个 4000 点，有人收获财富、有人收获智慧、有人收获新高的狂欢、有人收获逆向的忍耐。</strong> 讲者不预测点位，他要给的是&quot;这个分化是怎么被制造出来的&quot;。</p>
+<hr>
+<h2 id="03-market-divergence-3">二、核心命题</h2>
+<ol><li><strong>市场的中枢已经从&quot;多部委&quot;变成&quot;央行&quot;</strong>。2024 年以前处在供给端建设周期，发改委、财政部、证监会都能深度影响市场；2024 年之后转入需求端建设，<strong>市场的核心在央行，央行的核心在利率</strong>。</li><li><strong>货币政策的最后一块绊脚石在 2026 年 3 月被搬开了</strong>。潘功胜明确表态&quot;无意通过汇率贬值获得贸易竞争优势&quot;，意味着&quot;宽松必然导致贬值&quot;这个质疑被官方拆掉——而这正是此前制约持续宽松的最大障碍。</li><li><strong>利率走廊收窄 = 对长期低利率的第二次确认</strong>。从&quot;下 30／上 40–70 点&quot;收窄到&quot;上 25／下 25&quot;，是比例性调整，也是姿态性确认；而它发生在美联储转鹰、美国利率上行的同一时间，所以更重要的含义是：<strong>中国货币政策已经获得了完全独立的自主空间。</strong></li><li><strong>每一轮行情都有一个明确主题，轮动顺序是&quot;分红 → 微盘 → 主线&quot;</strong>。牛市初期没有主线时，分红最有说服力；流动性充裕但没方向时，微盘弹性最大；主线一旦形成，资金就从微盘、上证 50、沪深 300 里撤出，涌向主线。</li><li><strong>这一轮的主线是&quot;中国制造业的重估&quot;，不是&quot;科技股的炒作&quot;</strong>。光模块涨，不是因为&quot;光模块被宠了&quot;，而是因为舞台的这束光刚好打在它身上；制造业沿微笑曲线向两端爬升，本身就应该被重新估值。</li><li><strong>科技股的高估值要看利润增速，不是看静态 PE</strong>。思特威从 1000 倍 PE 走到 60 倍，靠的不是股价跌，是利润从 1000 多万涨到 4 亿。</li><li><strong>美国 AI 资本主线的问题是估值，不是方向</strong>。它依赖两个假设——&quot;通用 AGI 替代一切思考&quot;和&quot;赢者通吃&quot;——而这两个假设都不成立：成本指数上行、能力线性上行。</li></ol>
+<hr>
+<h2 id="03-market-divergence-4">三、论证主线（带时间戳）</h2>
+<h3 id="03-market-divergence-5">3.1 基调：为什么现在必须从央行讲起（07:28–09:37）</h3>
+<p>讲者用一张大家熟悉的图做锚：过去 20 年，<strong>中国指数是周期性的，美国指数是趋势性的</strong>。趋势性市场的投资者只需要做一件事——猜联储的利率；而周期性市场的投资者要盯一长串部委。</p>
+<blockquote>&quot;24 年以前我们还在供给端的建设周期里，可能需要考虑的因素就非常非常多，发改委、财政部、包括证监会，那个时候都能对市场发挥非常深的影响。但是 24 年之后我们慢慢转入了需求端建设，我们就会看到市场的核心在央行，央行的核心在利率。&quot;（约 07:58–08:28）</blockquote>
+<h3 id="03-market-divergence-6">3.2 央行四条线索（10:05–22:00）★</h3>
+<p><strong>① 1 月工作会议：把&quot;物价&quot;写进货币政策目标</strong></p>
+<blockquote>继续实施适度宽松的货币政策，灵活运用降准降息工具，保持流动性充裕，并将<strong>促进物价合理回升</strong>作为重要考量。（约 10:05）</blockquote>
+<p>讲者强调这不是新话——2024 年 1 月就提过&quot;推动价格温和回升&quot;，两者一脉相承。</p>
+<p><strong>② 3 月中国发展高层论坛：汇率立场（本讲最关键的一句）</strong></p>
+<blockquote>&quot;中国没有必要也无意通过汇率贬值获得贸易竞争优势，将保持人民币汇率在合理均衡水平上基本稳定。&quot;（约 11:27）</blockquote>
+<p>为什么这句分量这么重？讲者把前后逻辑接上了：</p>
+<blockquote>&quot;之前很长一段时间里，对于我们宽松货币政策的一个非常严重的质疑，就是我们的宽松会引发人民币贬值……但是我们每一次货币宽松了之后，不仅没有观察到贬值，反而观察到人民币升值了。&quot;（约 11:51–12:34）</blockquote>
+<p>于是结论是：<strong>&quot;阻挡我们持续稳定宽松的最大的绊脚石，已经在 3 月份的表态里面被搬掉了。&quot;</strong>（13:31）</p>
+<p><strong>③ 6 月陆家嘴论坛：利率走廊收窄 + 非银流动性支持工具</strong></p>
+<div class="tw"><table><thead><tr><th>项目</th><th>变化</th><th>讲者的解读</th></tr></thead><tbody><tr><td>利率走廊</td><td>原&quot;下 30 点、上 40–70 点&quot; → <strong>上 25／下 25</strong></td><td>低利率环境下按比例收窄是&quot;理所应当&quot;；反过来看，就是对<strong>长期低利率的又一次确认</strong>（14:00–15:29）</td></tr><tr><td>非银流动性支持工具</td><td>年初会议已明示，这次给了明确名称</td><td>不只是资本市场，也覆盖债市与非银资产——&quot;一个非常全面的、全方位的金融体系兜底支持工具&quot;（18:11）</td></tr></tbody></table></div>
+<p>而关键的对照发生在同一时间窗（15:57–17:21）：<strong>新任美联储主席凯文·沃什上任后首先做了鹰派表态</strong>，第一次议息会议也偏紧。在这个背景下，中国明确表态维持长期低利率——</p>
+<blockquote>&quot;这个说明我们的货币政策已经获得了一个完全独立的自主的空间……将来一旦海外以美元为基础的资产估值出现问题，我们可以确认它不会冲击到我们以人民币为基准的资产市场。这个看起来是于无声处听惊雷。&quot;（约 16:52–17:21）</blockquote>
+<p><strong>④ 十五规划：措辞里多了四个字</strong></p>
+<p>规划表述是：完善中央银行制度，构建科学稳健的货币政策体系，完善基础货币投放机制，健全市场化利率形成调控和传导机制，<strong>保持社会融资规模、货币供应量增长同经济增长、价格总水平预期目标相匹配</strong>。</p>
+<p>讲者抓住的正是&quot;和价格总水平&quot;这半句（19:36–21:23）：</p>
+<blockquote>&quot;我们的社融规模、货币供应量增长是去匹配经济增长的……我们没有那么多去考虑所谓价格总水平。这次为什么写进去？因为我们正处于从通缩环境进入健康价格状态的过程中，意味着我们现在对于价格问题的重视超过了以往。&quot;</blockquote>
+<p>而且他补了一层：<strong>这里的&quot;价格&quot;包含资产价格</strong>——股价、房价、日用品价都在内。所以&quot;央行对市场的呵护是持续、稳定地给出来的&quot;，指数整体上行&quot;是当然可期待的&quot;。</p>
+<figure class="fig"><img src="../figs/m03-pboc.jpg" alt="图｜上行基调：央行给出清明稳定预期" loading="lazy"><figcaption>图｜上行基调：央行给出清明稳定预期</figcaption></figure>
+<h3 id="03-market-divergence-7">3.3 指数的三轮轮动（22:25–34:20）★</h3>
+<p>这是全场数据最密的一段，讲者用 25H1 / 25H2 / 26H1 三栏对照：</p>
+<div class="tw"><table><thead><tr><th>期间</th><th>领涨</th><th>领跌/落后</th><th>讲者的解释</th></tr></thead><tbody><tr><td><strong>2024 年</strong>（货币政策逆转年）</td><td>上证 50 <strong>+15.42%</strong>、沪深 300 <strong>+14.68%</strong></td><td>—</td><td>牛市初期没有主线，<strong>分红最有说服力</strong>；分红 7–10% 对融资成本 2–3%，是极清楚的套利</td></tr><tr><td><strong>2025 年</strong></td><td>创业板 <strong>+49.57%</strong>、科创板 <strong>+46.3%</strong>、<strong>微盘股 +70%</strong></td><td>—</td><td>流动性已确认充裕，&quot;没方向的钱&quot;在微盘找到最大弹性（市值十几亿、流通盘更小，一拥就飞）</td></tr><tr><td><strong>2026 上半年</strong></td><td>科创综指 <strong>+53.99%</strong>、创业板 <strong>+35.58%</strong></td><td>上证 50、微盘股</td><td>主线已在科技上成型，资金撤离&quot;不那么漂亮&quot;的指数</td></tr></tbody></table></div>
+<p>行业层面几乎是一条直线（32:25–33:52）：<strong>25H1 电子与有色已经走出来，25H2 仍是这两个，26H1 电子仍第一、有色在多数行业负收益时仍为正。</strong></p>
+<p>讲者由此给出一条可操作的判读规则（28:39–29:07）：</p>
+<blockquote>&quot;如果看到有分红特征的指数有比较强劲的表现，其实我们就应该知道一件事：货币政策肯定是逆转了。货币政策逆转往往就意味着新的一轮行情要展开。在这个时候认认真真去思考它的主线是什么，就已经是非常恰当的时机。&quot;</blockquote>
+<p><strong>关于上证 50 的一个细节</strong>（25:21–26:44）：第一大权重是贵州茅台（约 8.9%），前十大里唯一&quot;沾上新时代&quot;的是<strong>寒武纪</strong>。而讲到后来，新一版前十大已经换血——茅台、<strong>兆易创新</strong>、中国平安、<strong>寒武纪</strong>、招商银行、紫金矿业、<strong>澜起科技</strong>、<strong>中微公司</strong>、<strong>海光信息</strong>、长江电力。讲者的结论是：</p>
+<blockquote>&quot;有筛选机能的指数，长周期里面就是跑偏一段时间，它自然而然会跑回来，会对自己有一个修复。&quot;（26:44）</blockquote>
+<figure class="fig"><img src="../figs/m03-rotation.jpg" alt="图｜指数的分化特征：各指数在不同年份的相对强弱" loading="lazy"><figcaption>图｜指数的分化特征：各指数在不同年份的相对强弱</figcaption></figure>
+<h3 id="03-market-divergence-8">3.4 五轮周期复盘：讲者的私人账本（34:20–49:21）★</h3>
+<p>这一段是全场最有&quot;手感&quot;的部分，因为他把每一轮的<strong>底层变量</strong>都指出来了：</p>
+<div class="tw"><table><thead><tr><th>年份</th><th>主线</th><th>底层变量</th></tr></thead><tbody><tr><td><strong>06–07</strong></td><td>有色金属</td><td>金砖国家（尤其中国）的<strong>巨量劳动力融入全球经济循环</strong> → 既定的劳动力要匹配既定的资本和资源 → <strong>资本与资源相对稀缺</strong></td></tr><tr><td><strong>09</strong></td><td>资产价值重估</td><td>银行、地产、煤炭——08 年被杀得最凶的，反弹最清晰</td></tr><tr><td><strong>15</strong></td><td>小盘股</td><td>大众创业万众创新 + 场外融资一度 1:10，但<strong>没有形成清晰主线</strong> → 20 亿以下市值第一个涨停就买</td></tr><tr><td><strong>19</strong></td><td>蓝筹 / 地产链</td><td>18 年贸易战&quot;打赢了&quot;的认知 + <strong>忽视 35 个卡脖子项目</strong> → 默认供给端无问题、需求端很强</td></tr></tbody></table></div>
+<p><strong>06 年那段有个很精彩的故事</strong>（38:48–41:30）：2005 年三季度，他在季报里写下&quot;劳动力融入全球循环→资本与资源稀缺&quot;的判断，然后算了驰宏锌锗 2006 年的业绩，估出每股约 6 元——按当时 12–13 元股价，只有 2 倍 PE。投资总监（他师兄）当场说：&quot;<strong>有 6 块钱的业绩我把头割给你</strong>，就算真有 6 块，公司也一定会藏利润，能报 3 块就不错。&quot;</p>
+<p>结果 2006 年实际 6.9 元；若按当年真实金属价格重算，应有 9 元——<strong>公司确实藏了 3 块多</strong>。师兄的经验是对的，他的方向也是对的。后面那一截他没赚到，因为&quot;涨幅太大，我不敢信&quot;。</p>
+<p><strong>08 年那段是全场最重的一句自我批评</strong>（42:51–44:15）：</p>
+<blockquote>&quot;08 年市场为什么这么暴跌？最核心的原因是美国已经出了这么严重的危机、这么大的风险，我们 08 年还进行了两三次暴力加息。美国的泡沫都已经崩了，我们因为还没跌，在那个位置上搞暴力加息……市场从 6000 点跌到 1600 点确实也是蛮正常的。这是我们用自己很惨痛的教训，要让大家真的深刻地意识到，央行的动作对于资本市场有多么核心、多么底层的作用。&quot;</blockquote>
+<p><strong>19 年那段则是对&quot;茅台信仰&quot;的解构</strong>（47:27–54:37）：</p>
+<ul><li>18–19 年那一轮地产疯狂上行，&quot;很多公司很多股票其实都没有意识到，它们运行的底层逻辑其实是<strong>政商关系</strong>&quot;——&quot;说难听一点，就是国有资源兑现&quot;。</li><li>所以&quot;那时候茅台这么好，现在茅台这么差&quot;：<strong>茅台到底是消费品，还是特定政商环境 + 强劲地产周期的一个表征？</strong></li><li>对段永平的批评很直接（49:21）：&quot;老段在美国待的时间太长了……在中国经济底层逻辑发生根本变革的这个周期里，他其实没有在国内待着，所以他意识不到逻辑已经变了。他还带着原有那个时代的记忆回来看茅台。&quot;</li><li>对茅台估值的质问（52:17–54:11）：<strong>如果一个消费品的估值依赖于产品价格不断提升，那它和钢铁、水泥、矿产资源有什么区别？那就该用周期品的估值去要求它，凭什么给 30、40、50 倍 PE？</strong></li><li>落点很克制：零售价从 900 多拱到 3000 多，现在逐步回落，&quot;<strong>产品价格有非常强烈的周期属性</strong>&quot;；若回到 1450/1430，茅台仍然是很好的消费品，但&quot;现在还没回来&quot;。</li></ul>
+<figure class="fig"><img src="../figs/m03-cycles.jpg" alt="图｜每一轮行情都有很强的时代特征" loading="lazy"><figcaption>图｜每一轮行情都有很强的时代特征</figcaption></figure>
+<h3 id="03-market-divergence-9">3.5 科技主线的三重支撑（55:08–64:30）</h3>
+<p>讲者认为主线不是无源的，它有三重支撑：</p>
+<p><strong>① 央行：五篇大文章</strong>（63:34–64:30） 科技金融、绿色金融、普惠金融、养老金融、数字金融。他指出一个被忽略的细节：<strong>只有&quot;科技金融&quot;带明确行业属性</strong>，其余三篇是社会属性，数字金融讲的是央行自己的技术框架。所以&quot;产业上的明确指向，只有科技金融&quot;。</p>
+<p><strong>② 证监会：一年三次同向表态</strong>（61:39–62:40） 1 月工作会议（提升多层次股权市场包容性和适应性、启动深化创业板改革、推动科创板改革落地）；3 月两会新闻发布会（对关键核心技术领域科技型企业<strong>常态化实施上市融资、并购重组绿色通道</strong>）；6 月陆家嘴论坛。</p>
+<p><strong>③ 产业：需求超预期撞上&quot;有限短板 + 无限资金&quot;</strong>（55:39–60:54）</p>
+<ul><li>AI 带来<strong>超预期需求</strong> → <strong>超预期毛利</strong> → 上市公司业绩<strong>超预期的双击</strong>。</li><li>光模块这类环节，中国一堆公司都能做好（中际旭创、新易盛、东山精密、天孚通信），&quot;但越南做不出来、印度做不出来、墨西哥土耳其都做不出来&quot;——<strong>门槛对我们是低的，对别人是高的</strong>。</li><li>更关键的结构：<strong>&quot;我们补的短板很有限，而资金是无限的。&quot;</strong> 大量资金涌向有限的短板，涨幅不奇怪。</li><li>存储：长江存储、长鑫正在艰难爬坡时，全球突然短缺。讲者提到一个风向标级的信息——<strong>连苹果都在回头与长江存储、合肥长鑫商量，中国市场销售的 iPhone 是否采用它们的存储器件</strong>。他的概括很锋利：<strong>&quot;全球的短缺会逼迫他们来扶持我们。&quot;</strong></li><li>半导体材料与设备还有<strong>&quot;三联击&quot;</strong>：需求提升 + 份额提升 + 毛利提升。</li></ul>
+<h3 id="03-market-divergence-10">3.6 估值：思特威与商业航天（71:25–80:28）★</h3>
+<p>有听众问&quot;几百倍的估值可怕不可怕&quot;，讲者用两个案例回答。</p>
+<p><strong>案例一：思特威（CMOS 图像传感器）</strong></p>
+<div class="tw"><table><thead><tr><th>年份</th><th>利润</th><th>市值</th><th>静态 PE</th></tr></thead><tbody><tr><td>2023</td><td>1000 多万</td><td>100 多亿</td><td><strong>约 1000 倍</strong></td></tr><tr><td>2024</td><td><span class="nw">4 亿</span></td><td>200 多亿</td><td>约 60 倍</td></tr><tr><td>2025</td><td><span class="nw">10 亿</span></td><td><span class="nw">300 亿</span></td><td>更低</td></tr></tbody></table></div>
+<p>支撑这个路径的是产业判断（73:27–75:48）：CMOS 全球份额是<strong>索尼 60%、三星 20%、中国（韦尔、思特威等）合计 20%</strong>，行业特征是&quot;谁技术最好谁拿最大份额&quot;。2023 年下半年，国内厂商技术水平已经<strong>非常接近</strong>索尼——那么份额一定会扩张，份额扩张则毛利扩张、研发投入增强，&quot;一旦贴近最领先水平，几乎一定就会达到最领先水平&quot;。</p>
+<blockquote>&quot;我们在几百倍、一千倍市盈率去买上市公司的时候，其实并没有特别大的心理障碍。因为未来我们会看到有些公司的市盈率其实是迅速降低的。&quot;（75:48）</blockquote>
+<p><strong>案例二：商业航天（2025 年 10 月）</strong></p>
+<p>当时的处境是：几乎所有商业航天股票趴在最底部，静态估值 100–200 倍，<strong>但成交量极小</strong>。</p>
+<p>讲者的两条买入理由是（76:44–77:11）：</p>
+<ol><li>未来一定有巨大成长空间；</li><li><strong>&quot;该卖的人早就卖清了，而且卖清了很长时间&quot;</strong>——那时候想找一个有意义的卖家都未必找得到。</li></ol>
+<p>触发点是可观察的硬数据：<strong>几个发射中心的排期在 2025 年四季度一下频密了好几倍。</strong> 到 11–12 月市场也观察到排期频密，浪潮起来，&quot;筹码抢都抢不着，大涨停满都不一定买得着&quot;；到 12 月底至 1 月，反而卖得开开心心。</p>
+<p>他自己加了一道防线（77:39）：&quot;这不是说我们过往都做得很好，我们过往还有很多做得糟心的、后来看来很可笑的例子。&quot;</p>
+<p><strong>估值的分母也在变</strong>（82:36–83:53）：利率 5–7% 时 10 倍 PE 才算合理；现在理财 1% 都拿不到、融资成本 2–3%、两融 3% 出头——<strong>在一个有强独立货币政策的市场里，不该拿美国 4–5% 基础利率市场的 PE 来对标。</strong> &quot;他们 20、30 倍是合理的，我们 20、30 倍就是整体偏低。&quot;</p>
+<h3 id="03-market-divergence-11">3.7 AI 泡沫：两个不成立的假设（87:15–92:45）★</h3>
+<p>讲者认为美国以 AI 为核心的资本市场主线<strong>会有问题，但问题不在 AI 有没有未来，而在估值</strong>——因为两个前提假设站不住：</p>
+<p><strong>假设一：&quot;通用 AGI 能替代几乎人的一切思考&quot;</strong> 它的成本是<strong>指数上行</strong>的，能力是<strong>线性上行</strong>的。算一笔账（88:15–89:45）：美国 GDP 约 30 万亿，今年 AI 相关投资零零总总可能接近 1 万亿；翻一番到 2 万亿，能力只提升百分之十几二十；要到 <strong>GDP 全规模</strong>（全美国人一切产出都投进 AI）才可能让能力翻一番——而&quot;仍然离整个市场的期待差很远&quot;。</p>
+<blockquote>&quot;当你看到一个产品性能是线性提升、成本是指数提升的时候，你就知道它的上限其实已经离得很近了。&quot;</blockquote>
+<p><strong>假设二：&quot;赢者通吃&quot;</strong> &quot;谁的大模型跑出来就形成绝对垄断&quot;——从现在的情况看，&quot;这个可能性也不太存在&quot;。</p>
+<p>而中国的相对位置，讲者用一个历史类比讲得很干脆（90:28）：<strong>&quot;就像当年毛主席下决心搞原子弹时说的——没有那个东西，人家就说你不算数。&quot;</strong> 而且我们不只是做，&quot;还做得蛮好&quot;；更关键的是<strong>成本比美国低很多、能力却接近</strong>——</p>
+<blockquote>&quot;那这完全是一个数学问题，就意味着我们未来的上限一定比他高。&quot;（91:21）</blockquote>
+<p>结论有分寸：美国 AI 泡沫&quot;未来总要在某一个时间点爆出来&quot;，会冲击那些&quot;以美国 AI 投资需求作为终端销售&quot;的公司；但对<strong>我们自己整体的产业链，甚至还是一个正面的促进</strong>。</p>
+<h3 id="03-market-divergence-12">3.8 对谈：物理学、工程与&quot;冗余能力&quot;（93:16–110:00）</h3>
+<p>下半场是两人对谈，几个回合都很有料。</p>
+<p><strong>回合一：为什么日美的&quot;自我调节能力&quot;在减弱</strong>（97:04–98:30） 陈鹏的答案是可支配资源：</p>
+<blockquote>&quot;他想保美股，他的美元就不容易保得住；他想通胀，他的 GDP 增速就不行；他想要 GDP 增速，他的通胀就未必能控制……核心而言就是他资源不够了。资源充分是什么样的状态？就是像我们这样——<strong>能够在低利率下面低通胀</strong>，就意味着我们资源是够的，甚至叫富裕的。&quot;</blockquote>
+<p>他还提到自己 2025 年新年献词的判断：<strong>供应链的主导权已经转移，但他们不愿意承认；越不承认，就越要从别处撕资源来把这个事盖上——其他方面的问题就越来越严重。</strong></p>
+<p><strong>回合二：物理学 30 年没有进展，所以胜负在工程</strong>（102:24–108:38）</p>
+<p>小司问：中国制造 2025 十年解决了&quot;科技问题&quot;的一部分，是不是进入工程加速阶段？陈鹏的回答从物理学出发：</p>
+<blockquote>&quot;科学这个东西不是给你一个无限的未来，科学的问题是告诉你<strong>你的边界在哪里</strong>。……很多人认为科学是无限的，并不是。&quot;</blockquote>
+<p>所以真正决定胜负的是<strong>把已被建设得很好的科学框架运用好</strong>。他用稀土分离把这件事讲透了（106:13）：</p>
+<blockquote>&quot;道理都明白了，但是它连续有 20 个罐，每个罐有 10 个参数，一共有几千万个组合。你怎么在这些组合里面找到最有效率、成本最低的那个？……难道是因为我们在基础研究方向上有什么领先吗？没什么领先。包括他们的光刻机，基础理论上有什么领先？我们都掌握。无非是所有工艺参数的匹配、设备的相互匹配、整条产线的建设。&quot;</blockquote>
+<p>结论一句话：<strong>&quot;真正意义上的壁垒和门槛，真的就是时间、人力、金钱。&quot;</strong> 而&quot;以前高端产业到处都是洞，是因为每一个点都需要投很多钱，你没有那么多钱可投；现在我们的点是有限的&quot;（107:42–108:09）。</p>
+<p><strong>回合三：国内需求才是更大的空间</strong>（109:08–110:00）</p>
+<blockquote>&quot;对于现在所谓半导体、科技股、AI 相关硬件投入，我觉得在美国的需求以外，现在更应该关注的是<strong>我们国内的需求</strong>。我们好多东西市占率 10% 几、20%，这些领域我们干到 80% 去吧？国内干到 80%，就意味着全球他们就没法跟我们打了，那我们在全球还有个几倍的空间。&quot;</blockquote>
+<h3 id="03-market-divergence-13">3.9 收尾：三个切入点与人民币资产（117:08–139:51）</h3>
+<p>小司的总结部分给了三个&quot;切入点&quot;（130:00–135:34）：</p>
+<ol><li><strong>货币</strong>（第一切入点必然是货币）；</li><li><strong>货币的来源与节奏</strong>——能不能印得出钱，看<strong>汇率稳不稳得住</strong>；</li><li><strong>转型期的阶段判断</strong>——&quot;流动性是不是大部分恢复了？结构性调整是不是刚找出一个线头？大家着什么急啊？&quot;</li></ol>
+<p>他还补了一条自己反复讲过的框架：<strong>924 之前的降息降准叫&quot;适度补充流动性，别崩了&quot;；924 之后所有的降息降准本质是&quot;产业政策配套&quot;</strong>——也就是增量资金的分配，钱印出来先流到什么地方去。</p>
+<p>关于&quot;中国没有科技股&quot;这个流行说法，他给了两段很尖的观察：</p>
+<ul><li><strong>信创投资的账</strong>（125:26–127:02）：某大型国企产业基金当年投信创、投军工，&quot;被骂成狗&quot;，觉得&quot;中国干这种东西有美国的就可以了&quot;。结果一共投 9 家，七八年上了 5 家，还有 3 家明确要上。他的判断是：&quot;如果我们当年信创真的被搞穿了，现在会非常被动。<strong>有的时候这是国运——但国运也是建立在一批有识之士绷住脸、当时把这个事干出来了。</strong>&quot;</li><li><strong>&quot;冗余能力&quot;</strong>（120:32–123:05）：上大学时有想法做不出来，因为十个步骤里有三个（甚至七个）是瓶颈；当年国产替代做不了，只能做逆向工程做到 80%。<strong>中国制造 2025 十年做的事，是把最高端那些卡脖子环节从 0.3/0.4/0.5 干到 0.8/0.9，个别到 1.0</strong>——&quot;意味着我们在整个全产业链上几乎没有短板了&quot;。所以美国为什么死掐<strong>设备</strong>：因为&quot;一旦到了纯工程领域，谁也拦不住&quot;。</li></ul>
+<p>最后落到中特估（135:34–138:47）：</p>
+<blockquote>&quot;以人民币计价资产的重新计价是一个大事、漫长过程，伴随这一轮经济体制转型（对内）与全球金融秩序重构（对外），至少要 5 到 10 年。我们判断不了 5 到 10 年的细节，只需要判断一个方向：<strong>人民币计价资产到现在到底是偏贵还是偏便宜？我仍然认为哪怕到今天都太便宜了，都是被低估的。</strong>&quot;</blockquote>
+<p>附加两条：<strong>港股被低估</strong>；房子相对贵，但估值&quot;可能仍然低&quot;——两年前他说的是&quot;房子贵，其他更便宜&quot;。</p>
+<hr>
+<h2 id="03-market-divergence-14">四、关键概念与术语订正</h2>
+<div class="tw"><table><thead><tr><th>讲者口语</th><th>应为</th><th>说明</th></tr></thead><tbody><tr><td>韩国际 / 韩无忌</td><td><strong>寒武纪</strong></td><td>上证 50 前十大权重中&quot;唯一沾上新时代&quot;的那只</td></tr><tr><td>赵毅创新</td><td><strong>兆易创新</strong></td><td>新版上证 50 权重股</td></tr><tr><td>蓝企科技</td><td><strong>澜起科技</strong></td><td>同上</td></tr><tr><td>中技 / 新医生 / 东山 / 天福</td><td><strong>中际旭创 / 新易盛 / 东山精密 / 天孚通信</strong></td><td>光模块产业链举例</td></tr><tr><td>长新</td><td><strong>长鑫（合肥长鑫）</strong></td><td>与长江存储并列的存储厂商</td></tr><tr><td>维尔科技 / 好威集团</td><td><strong>韦尔股份</strong></td><td>CMOS 全球份额中的中国厂商</td></tr><tr><td>斯德威 / 斯特威</td><td><strong>思特威</strong></td><td>CMOS 案例，非推荐</td></tr><tr><td>科强总</td><td><strong>克强</strong>（&quot;大众创业万众创新&quot;）</td><td>2015 年行情背景</td></tr><tr><td>保银红利</td><td><strong>宝盈红利</strong></td><td>讲者 2005 年任职产品</td></tr><tr><td>持红新者 / 成功金者</td><td><strong>驰宏锌锗</strong></td><td>2006 年有色案例</td></tr><tr><td>微小曲线</td><td><strong>微笑曲线</strong></td><td>制造业向两端延伸</td></tr><tr><td>新闻观测体验</td><td>疑为<strong>光刻</strong>（&quot;除光刻一项之外&quot;）</td><td>讲者列举唯一仍有明显差距的环节，转写不清</td></tr><tr><td>达里奥尔</td><td><strong>达利欧（Ray Dalio）</strong></td><td>《原则》</td></tr><tr><td>原枕</td><td><strong>元稹</strong></td><td>《离思》作者</td></tr></tbody></table></div>
+<p>新引入的分析工具：</p>
+<ul><li><strong>&quot;分红 → 微盘 → 主线&quot;三段轮动</strong>：判断牛市处于哪一期的可操作信号。</li><li><strong>货币政策的&quot;绊脚石&quot;框架</strong>：汇率贬值担忧是宽松的最大制约，一旦官方表态拆除，宽松空间打开。</li><li><strong>利率走廊收窄 = 低利率确认</strong>：绝对利率下台阶时，走廊按比例收窄是必然，也是姿态。</li><li><strong>&quot;三联击&quot;</strong>：需求 + 份额 + 毛利同时提升。</li><li><strong>&quot;冗余能力&quot;</strong>：技术积累到某个阈值后，想法到工程实现的路径不再被瓶颈卡死——这是产业加速的判据。</li><li><strong>壁垒 = 时间 × 人力 × 金钱</strong>：反驳&quot;我们基础研究不行所以上不去&quot;的通用答案。</li></ul>
+<hr>
+<h2 id="03-market-divergence-15">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>指数</td><td>整体上行&quot;毫无疑问、非常可以期待&quot;，但<strong>强烈分化</strong>将持续</td></tr><tr><td>中证 500</td><td>在所有&quot;带数字的&quot;宽基里应是比较强的指数——它是&quot;中国制造业优秀公司的集合&quot;（70:51）</td></tr><tr><td>上证 50</td><td>与市场偏离度&quot;后面不会偏离这么高&quot;，因为新经济公司会被调入（26:44）</td></tr><tr><td>高估值</td><td>不必过度担心 PE，但要建立在&quot;未来一两年能看到 10–20 倍 PE&quot;的确认上</td></tr><tr><td>宏观</td><td>&quot;今年对经济最大的冲击已经出现了&quot;，甚至算利好；没有悲观理由（83:53–86:47）</td></tr><tr><td>美国 AI</td><td>泡沫在估值，不在方向；爆掉会冲击&quot;以美国 AI 需求为终端销售&quot;的公司，对中国产业链甚至正面</td></tr><tr><td>中国 AI</td><td>成本低很多 + 能力接近 → &quot;数学上上限更高&quot;</td></tr><tr><td>人民币资产</td><td>至今仍被低估；港股被低估；重估是 5–10 年的过程，只需判断方向</td></tr><tr><td>转型期位置</td><td>&quot;还没到中后期&quot;——流动性大部分恢复了，但结构性调整&quot;刚找出一个线头&quot;（134:55）</td></tr><tr><td>物理学</td><td>30 年没有实质进展，所以竞争落在工程与应用（103:21）</td></tr></tbody></table></div>
+<hr>
+<h2 id="03-market-divergence-16">六、未展开与留白</h2>
+<ol><li><strong>&quot;价格总水平&quot;写进规划的实际含义没有量化</strong>。讲者说它包含资产价格，但没说权重、没说进不进 CPI 口径、也没说央行会怎么操作。</li><li><strong>非银流动性支持工具的机制完全没讲</strong>。只说了&quot;全方位兜底&quot;，规模、触发条件、覆盖范围都是空白。</li><li><strong>&quot;制造业重估&quot;缺少估值锚</strong>。他说大量优秀制造业公司估值很低、正在向微笑曲线两端爬，但没给衡量标准——重估到什么水平算合理？</li><li><strong>美国 AI 泡沫&quot;什么时候爆&quot;没有时间判断</strong>。只给了条件（成本指数 vs 能力线性），没给触发点。</li><li><strong>中特估只给了方向</strong>（&quot;仍是低估&quot;），没给方法。这和他前一讲（政策册 02）的结论一致——学界还没拿出逻辑自洽的新估值体系。</li><li><strong>&quot;中国没有科技股&quot;这个问题被抛出但没有正面回答</strong>。小司明确说&quot;我也没有标准答案，大家思考&quot;。</li><li><strong>对段永平、对茅台的评价带有个人色彩</strong>。讲者自己也补了一句&quot;这不应该讲到这，大家只当我没说&quot;——涉及具体上市公司评价，属于个人观点。</li></ol>
+<hr>
+<h2 id="03-market-divergence-17">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 首节《说好的利空去哪了》</strong>：首节立的是&quot;供给端 / 货币&quot;框架，本讲是它在半年尺度上的应用。<strong>同一套工具，换了一个时间窗口。</strong></li><li><strong>↔ 02《知兴替，明得失》</strong>：日本一讲论证&quot;日本的一切都不是自主&quot;；本讲用&quot;货币政策完全独立的自主空间&quot;做了正面对照——<strong>这正是中国与日本最本质的差别</strong>。</li><li><strong>↔ 04《红旗还能多久》</strong>：本讲的&quot;可支配资源&quot;论（想保美股就保不住美元）是那一讲的核心变量，这里已经先讲了一半。</li><li><strong>↔ 05《讲讲通胀》</strong>：本讲反复出现&quot;从通缩环境进入健康价格状态&quot;，并提到陈鹏&quot;想把弗里德曼这些东西给大家讲一讲&quot;——<strong>通胀那一讲就是这条线的正式展开。</strong></li><li><strong>↔ 07《认知与市场》</strong>：本讲下半场关于&quot;中国没有科技股&quot;的讨论、&quot;关于科技的惯性偏见&quot;，是那一讲&quot;叙事是有主权的&quot;的引子。</li><li><strong>↔ 新技术新产业册（伊凡）</strong>：陈鹏在 76:44–79:25 讲的商业航天买点，与伊凡第 03 讲《商业航天：雄心与软肋》是同一件事的两面——<strong>一个从交易看，一个从产业看。</strong></li></ul>
+<hr>
+<h2 id="03-market-divergence-18">八、一句话记住这一讲</h2>
+<blockquote><strong>同一个 4000 点，有人看见朝露、有人看见尘土——因为这一轮不是&quot;普涨的牛市&quot;，是一条主线（制造业重估）在把资金从旧指数里抽走；而判断这条主线能不能走，先看央行，再看汇率，最后看产业里那块短板有多短。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

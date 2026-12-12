@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 · 说好的利空去哪了：一次被集体证伪的看空 · Macro &amp; Market Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>01 说好的利空去哪了</span>
+  <span class="nav"><a class="off" href="#">← 上一讲</a><a href="02-japan-lesson.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="01-where-did-bad-news-go-1">01 · 说好的利空去哪了：一次被集体证伪的看空</h1>
+<blockquote>日期：2026-04-28　|　时长：约 134 分钟　|　讲者：陈鹏（&quot;彭哥&quot;，北大；本册常驻主讲） 系列位置：趋势知识圈第三套课的开场首课。前两讲（行业课、买方课）之外，这一讲负责把&quot;看市场的底层逻辑&quot;先立起来。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#01-where-did-bad-news-go-2">一、讲座定位：用一次&quot;打脸现场&quot;讲清底层框架</a></li><li><a href="#01-where-did-bad-news-go-3">二、核心命题</a></li><li><a href="#01-where-did-bad-news-go-4">三、论证主线（带时间戳）</a></li><li><a href="#01-where-did-bad-news-go-17">四、关键概念与说法</a></li><li><a href="#01-where-did-bad-news-go-18">五、讲者的判断与预测</a></li><li><a href="#01-where-did-bad-news-go-19">六、未展开与留白</a></li><li><a href="#01-where-did-bad-news-go-20">七、与其他讲次的接点</a></li><li><a href="#01-where-did-bad-news-go-21">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="01-where-did-bad-news-go-2">一、讲座定位：用一次&quot;打脸现场&quot;讲清底层框架</h2>
+<p>这一讲没有体系化的教科书结构，而是抓住一个正在发生的样本：<strong>3 月中东开战 → 全市场机构一致唱空 → 4 月市场却一路上行</strong>。讲者把机构报告的原文、自己的月报、随后的经济数据逐条对照，用&quot;预测—证伪&quot;的方式说明一件事：</p>
+<blockquote><strong>多数利空不是事实，是情绪的自我实现；判断市场要回到最底层的两条逻辑——供给端是否完整，货币是周期性还是趋势性。</strong></blockquote>
+<hr>
+<h2 id="01-where-did-bad-news-go-3">二、核心命题</h2>
+<ol><li><strong>三月的下跌没有事实基础</strong>。以华泰 3 月 14 日&quot;全球滞胀&quot;报告为代表的一路看空，存在一个巨大逻辑缺陷：中国是全球经济的重要组成部分，<strong>&quot;中国的通胀在哪里？中国的停滞又在哪里？&quot;</strong></li><li><strong>中国的供给端已经完整</strong>，因此货币政策可以从&quot;三年到四年的周期性宽松—收缩&quot;切换为&quot;趋势性宽松&quot;，A 股也有条件从&quot;周期性表现&quot;走向&quot;趋势性表现&quot;。</li><li><strong>唱空中国的机构预测，二十年来系统性失败</strong>——从 2000 年的《中国即将崩溃》到 2023 年拜登的&quot;滴答作响的定时炸弹&quot;，再到克鲁格曼 2025 年的公开认输。</li><li><strong>西方的问题在供给端与基础教育</strong>，不在需求端；这决定了它的&quot;再工业化&quot;在二三十年内看不到希望。</li><li><strong>国九条十年一轮</strong>：2004 股权分置改革、2014 注册制与多层次市场（融资端）、2024 分红回购与限制减持（投资端）——<strong>未来十年是二级市场投资者的红利周期</strong>。</li></ol>
+<hr>
+<h2 id="01-where-did-bad-news-go-4">三、论证主线（带时间戳）</h2>
+<h3 id="01-where-did-bad-news-go-5">3.1 现场复盘：三月的看空链条（00:07–00:12）</h3>
+<ul><li>开战之初，卖方&quot;一路看空&quot;；<strong>3 月 14 日华泰证券发布&quot;全球滞胀与市场承压&quot;报告</strong>，是整月影响最大的一篇。</li><li>讲者点出一个灰色机制：<strong>&quot;他先上我这儿讲了……那我不妨先卖了，等他们卖了再说。&quot;</strong> 有影响力的机构发声，本身会制造抛压。</li><li>到 3 月 20 几日，A 股已是全球<strong>最先反弹</strong>的市场；但 3 月底仍有中金等机构说&quot;A 股港股对悲观情形定价仍不充分&quot;&quot;要按轮次跌&quot;。</li></ul>
+<h3 id="01-where-did-bad-news-go-6">3.2 4 月 2 日月报：把&quot;滞胀论&quot;顶回去（00:20–00:26）★</h3>
+<p>讲者的原话逻辑：</p>
+<ol><li>中国是不是全球经济的重要组成部分？是。</li><li>那中国的通胀在哪里？中国的停滞又在哪里？——3 月 CPI 连续两个月在健康区间，环比 2 月还微弱下行，<strong>而且这个健康不是油价砸出来的</strong>。</li><li>既然中国没有滞胀，讲&quot;全球滞胀&quot;为什么不把中国拿出来说一说？</li></ol>
+<p>月报里的另外两条支撑：</p>
+<ul><li><strong>发改委的油价调控</strong>展示了能力与态度：由央企承担一部分输入型价格冲击，&quot;整个社会就运行在一个更健康的状态下&quot;——他把这称作&quot;社会主义优越性的一个重要方面&quot;。</li><li>央行月中表态支持资本市场、债券市场、外汇市场；3 月 31 日季度报告仍定调在十五五框架内维持<strong>适度宽松</strong>。</li></ul>
+<p>结论原文：<strong>&quot;4 月市场将大概率构建长期明确的底部，成为未来一年甚至两年里最好的加仓调整周期。&quot;</strong> 文章底下有人留言&quot;市场都跌成狗了，你还在这吹牛市&quot;——4 月 3 日成了当月最低点。</p>
+<figure class="fig"><img src="../figs/m01-march.jpg" alt="图｜我们的观点回顾：情绪、观点和展望" loading="lazy"><figcaption>图｜我们的观点回顾：情绪、观点和展望</figcaption></figure>
+<h3 id="01-where-did-bad-news-go-7">3.3 数据验尸：三月经济数据全面证伪看空（00:28–00:33）</h3>
+<div class="tw"><table><thead><tr><th>指标</th><th>读数</th><th>讲者的解读</th></tr></thead><tbody><tr><td>CPI</td><td>1.2，连续两月健康，环比 2 月微降</td><td>油价冲击最大时 CPI 仍健康 → 冲击未传导</td></tr><tr><td>PPI</td><td><strong>41 个月后首次转正</strong></td><td>主要由<strong>金属价格</strong>上行推动，<strong>能源价格同比仍下降</strong> → &quot;健康的不能再健康&quot;</td></tr><tr><td>一季度 GDP</td><td>达到政府工作报告区间（4.5–5%）的<strong>上限</strong></td><td>定区间时已考虑外部冲击，结果仍打到上限</td></tr><tr><td>出口</td><td>1–2 月增速约 20%；3 月在航运受阻、外需疲软下仍 <strong>+2.x%</strong></td><td>&quot;超过我一个比较乐观的人最乐观的预期&quot;</td></tr><tr><td>规上工业增加值</td><td>3 月单月约 6.7%</td><td>工业体系运行&quot;非常健康&quot;</td></tr></tbody></table></div>
+<h3 id="01-where-did-bad-news-go-8">3.4 美国这一侧：流动性已经在紧（00:15–00:19）</h3>
+<ul><li>油价上行 → 美国石油资本没有&quot;低价供国内&quot;的义务 → 刚有起色的通胀&quot;一定会进入难以遏制的水平&quot;。</li><li>川普强烈要求降息（AI 投资、国债付息都靠低利率），但他提名的联储主席候选人在国会质询中<strong>&quot;一个降息的字都不敢说&quot;</strong>，全程强调鹰派。</li><li>两个被忽视的信号：<strong>大型私募（贝莱德等）流动性出现问题</strong>；美股上涨<strong>集中度是 1929 年以来百年最高</strong>——&quot;指数被推起来了，但钱非常紧，热点扩散不了&quot;。</li><li>讲者给了一个不作数的判断：<strong>美股可能在构建周线级别高点</strong>，5、6 月若出现一根大周线阴线，&quot;美国市场都会有点严重的问题&quot;。</li></ul>
+<h3 id="01-where-did-bad-news-go-9">3.5 二十年的唱空史：为什么他们总是错（00:33–00:48）</h3>
+<div class="tw"><table><thead><tr><th>时间</th><th>唱空者</th><th>说法</th><th>结果</th></tr></thead><tbody><tr><td>2000 起</td><td>章家敦（律师，非经济学家）</td><td>《中国即将崩溃》，&quot;最多五年&quot;</td><td>2001–2006 年均增速 10%+，2008 办奥运</td></tr><tr><td>2010–2015</td><td>克鲁格曼</td><td>汇率操纵、硬着陆、撞墙</td><td>均未兑现</td></tr><tr><td><span class="nw">2023-08-10</span></td><td>拜登</td><td>&quot;ticking time bomb&quot;（滴答作响的定时炸弹），GDP 增速将降到 2%</td><td>2023 全年 5.62%；外资下调 0.3–0.5 个百分点后集体踏空</td></tr><tr><td>2025-10</td><td>克鲁格曼（纽约时报）</td><td><strong>&quot;这场竞赛基本上已经结束了&quot;&quot;到 2028 年美国将远远落后&quot;</strong></td><td>彻底认输</td></tr></tbody></table></div>
+<p>讲者对 2023 年的复盘尤其细：</p>
+<ul><li>拜登唱空 → 外资撤离，<strong>2023 下半年约 1–2 万亿人民币（2–3 千亿美元）资金外流</strong>，房地产加速下行；</li><li>但同期<strong>产业升级集中兑现</strong>：华为 Mate60 全自主（雷蒙多访华当天发布）、&quot;35 个卡脖子项目&quot;从 2023 年上半年解决 20 项左右，到 2024 年上半年<strong>只剩光刻机</strong>；</li><li>结论：<strong>&quot;很多人是在 3000 点以下卖的，现在 4000 点要不要买回来？&quot;</strong></li></ul>
+<figure class="fig"><img src="../figs/m01-history.jpg" alt="图｜更早的历史：疫情初起、贸易战、恒大与 2022 年的冲击" loading="lazy"><figcaption>图｜更早的历史：疫情初起、贸易战、恒大与 2022 年的冲击</figcaption></figure>
+<h3 id="01-where-did-bad-news-go-10">3.6 框架一：西方只看需求端，中国在补供给端（00:49–00:52）</h3>
+<ul><li>西方长期站在全球最先进生产力上，<strong>供给端没有问题，所以经济学只研究需求端</strong>，对发展中国家的供给端问题&quot;视而不见&quot;。</li><li>当中国开始主导供应链（2023 下半年），这套框架无法解释，只能&quot;通过意识形态和理论框架直接否定对手，来假装解决了自己的问题&quot;。</li><li>讲者的建议很实用：<strong>把他们所有说法与结论记录在案</strong>，过三个月、六个月回看，就知道荒谬在哪。</li></ul>
+<figure class="fig"><img src="../figs/m01-two-frames.jpg" alt="图｜为什么会这样（二）：西方经济学只看需求端" loading="lazy"><figcaption>图｜为什么会这样（二）：西方经济学只看需求端</figcaption></figure>
+<h3 id="01-where-did-bad-news-go-11">3.7 框架二：周期性与趋势性（01:09–01:14）★ 全讲最重要的一页</h3>
+<p>他反复展示那张&quot;2000 年后上证与标普&quot;对比图：</p>
+<div class="tw"><table><thead><tr><th></th><th>中国（过去 20 年）</th><th>美国（过去 20 年）</th></tr></thead><tbody><tr><td>供给端</td><td>不完整，供给跟不上需求</td><td>完整且主导全球</td></tr><tr><td>货币政策</td><td><strong>周期性</strong>：松 → 观察 → 通胀 → 过热 → 收紧 → 见底 → 再松，约 3–4 年一轮</td><td><strong>趋势性</strong>：长期宽松</td></tr><tr><td>市场表现</td><td>跟随货币政策的周期性波动，3–4 年一个低点</td><td>趋势性上行</td></tr></tbody></table></div>
+<p><strong>转折点</strong>：供给端完整了 → 可以执行趋势性货币政策 → <strong>&quot;未来 20 年我们会走右边这张图&quot;</strong>。</p>
+<p>反过来，美国因为供给端跟不上需求端，<strong>&quot;利率很高、通胀仍难控制&quot;→ 必然回到周期性货币政策</strong>（日本、欧洲也在出现同样现象）。</p>
+<h3 id="01-where-did-bad-news-go-12">3.8 制度侧：为什么说&quot;我们正在成为秩序的维护者&quot;（00:56–01:05）</h3>
+<ul><li>挑战者成本极高：一战、二战的秩序挑战者都失败了；中国是现有秩序的最大受益者，也正在成为最大维护者，&quot;西方自己要破坏，就由他们去承担挑战者的成本&quot;。</li><li><strong>修昔底德陷阱的话术已经退潮</strong>：去年九三阅兵前流行&quot;新崛起大国必与霸主一战&quot;（隐含&quot;你打不过我&quot;），阅兵之后说法变成&quot;美国成了挑战者&quot;，于是没人再提。</li><li>硬实力优先于软实力：资源有限时，&quot;我一定要把软实力建设在硬实力的基础上&quot;；所谓&quot;巧实力&quot;是&quot;没把账算清楚&quot;。</li><li>民族独立是人民自由幸福的前提：日本、韩国&quot;碰到挑战时，美国给的产业说拿走就拿走&quot;；韩国至今在争战时军队指挥权；拉美被 CIA 与强权废掉后&quot;只能躺平&quot;。</li><li>长期策略的价值：一带一路（2013–14 年他自己也在嘲讽&quot;大撒币&quot;）、疫情管控，都是&quot;短期承担更大成本、追求长期更大回报&quot;，而这需要长期执政才做得到。</li></ul>
+<h3 id="01-where-did-bad-news-go-13">3.9 美国这一侧的结构性死结（01:04–01:05、01:41–01:44）</h3>
+<ul><li><strong>基础教育</strong>：他孩子在美上学多年的观察——&quot;和我们理解的西方基础教育完全不一样&quot;；工人&quot;连数都数不清楚&quot;，再工业化&quot;就不可能&quot;；而改造基础教育需要重新培养老师、重写大纲，<strong>坚持二三十年</strong>，&quot;现行政治体系里没有哪个政治家做得到&quot;。</li><li><strong>理论重构</strong>：世界银行 1990 年代报告力推华盛顿共识（&quot;产业政策不是好东西&quot;）；<strong>2026 年 3 月世行报告改写为&quot;政府干预若运用得当，可以成为经济成功的关键要素，产业政策应被纳入所有国家的政策工具箱&quot;</strong>。</li><li>讲者的判断：<strong>&quot;有效市场 + 有为政府，我们领先了全球 20 年。&quot;</strong> 被人数落了 20 年，也就领先了 20 年。</li></ul>
+<h3 id="01-where-did-bad-news-go-14">3.10 回到市场：三个支撑（01:16–01:24）</h3>
+<p><strong>① 国九条十年一轮</strong></p>
+<div class="tw"><table><thead><tr><th>版本</th><th>主线</th><th>谁赚钱</th></tr></thead><tbody><tr><td>2004</td><td>股权分置改革</td><td>06–07 年全市场红利</td></tr><tr><td>2014</td><td>注册制、多层次资本市场</td><td><strong>融资端</strong>：大股东、PE、再融资、FA</td></tr><tr><td>2024</td><td>多分红、多回购、限制乱减持</td><td><strong>投资端</strong>：二级市场投资者，政策管十年</td></tr></tbody></table></div>
+<p><strong>② 增长中枢</strong>：他同意林毅夫&quot;5% 没问题、潜在空间 8%&quot;的看法——过去 5% 里含房地产拖累，剔除后增速应在 7% 以上。</p>
+<p><strong>③ 低利率 + 低通胀的组合</strong>：这是过去 20 年只有美国才有的状态；中国进入需求端建设后也具备，&quot;宽松的流动性会在整个时间周期里一直保护我们&quot;。</p>
+<p><strong>中证 500 的逻辑</strong>：人民币成为流动性中心 → 重估中国优势产业（制造业）→ 中证 500 是优秀制造业的大集合，<strong>通胀复苏中制造业弹性最大</strong>。&quot;央行在发钱的时候，别去抢别人兜里的钱，弄个盆接住就行。&quot;</p>
+<figure class="fig"><img src="../figs/m01-market.jpg" alt="图｜中证 500 三条主线的交汇点" loading="lazy"><figcaption>图｜中证 500 三条主线的交汇点</figcaption></figure>
+<h3 id="01-where-did-bad-news-go-15">3.11 答问环节：外资、香港、算力（01:26–01:58）</h3>
+<ul><li><strong>外资会不会回来</strong>：欧洲的钱&quot;毫无疑问&quot;会回来。他举两个例子说明&quot;控住资源≠控住收益&quot;：伊拉克被完全控制，买油照买；波音空客被完全控制，川普访华仍要求中国买飞机——&quot;他也产能过剩&quot;。</li><li><strong>委内瑞拉反例</strong>：美国拿下后，3 月通胀 6%、福利下行（石油收入政府只拿到 25%），墨西哥湾炼厂接连爆炸（&quot;多少年没炼过那种油&quot;）——&quot;看起来成本很低的事，长期在严重消耗美国的声誉&quot;。</li><li><strong>香港的钱</strong>：&quot;你们为什么愿意来香港？因为香港是连接中国和世界的窗口——你本质上认为中国会做好，那钱囤在香港算怎么回事？早晚的事。&quot;</li><li><strong>算力会不会加剧贫富分化</strong>：在美国会，在中国不会——<strong>&quot;算力是最重要的基础设施&quot;</strong>（他 2023 年客户月报就写了）；基础设施属性决定了它在中国是分配问题，不是阶级问题。DeepSeek V4 完全基于国产算力框架调教，&quot;这不是公司行为，是国家行为&quot;。</li><li><strong>类比</strong>：05–06 年的钢铁——全球看是夕阳产业，当年却&quot;跟印钞机一样，涨十倍八倍不稀奇&quot;；14/28 纳米今天也不算先进，但&quot;只要我们要弄起来&quot;。</li></ul>
+<h3 id="01-where-did-bad-news-go-16">3.12 主持人收尾：方向确定，节奏很慢（02:01–02:05）</h3>
+<p>小司的三句话，恰好是本讲的注脚：</p>
+<ol><li><strong>&quot;回到钱的逻辑上来，回到货币的逻辑上来&quot;</strong>——迷糊时回到这里，很多问题就清楚了；</li><li><strong>确定性越强的时候，节奏往往越慢</strong>，推荐读《矛盾论》《实践论》《论持久战》；</li><li><strong>超额收益在主线赛道上</strong>，而主线的特征是&quot;看起来还没那么好&quot;——从政策方向、产业方向、过去一两年的&quot;打钱逻辑&quot;里找，不要瞎找。</li></ol>
+<hr>
+<h2 id="01-where-did-bad-news-go-17">四、关键概念与说法</h2>
+<div class="tw"><table><thead><tr><th>概念</th><th>含义</th></tr></thead><tbody><tr><td><strong>恐慌情绪的自我实现</strong></td><td>下跌没有事实基础，靠情绪与机构观点互相强化</td></tr><tr><td><strong>滞胀论的逻辑缺陷</strong></td><td>讲&quot;全球滞胀&quot;却不解释中国——中国是全球经济的重要组成部分</td></tr><tr><td><strong>周期性 / 趋势性货币政策</strong></td><td>供给端不完整→周期性；供给端完整→趋势性</td></tr><tr><td><strong>国九条十年一轮</strong></td><td>04 股权分置、14 融资端、24 投资端</td></tr><tr><td><strong>滴答作响的定时炸弹</strong></td><td>拜登 2023-08-10 对中国经济的定性</td></tr><tr><td><strong>35 个卡脖子项目</strong></td><td>《科技日报》连载清单，2023H2–2024H1 集中突破，只剩光刻机</td></tr><tr><td><strong>秩序维护者 vs 挑战者</strong></td><td>中国正从受益者变为维护者，挑战者成本由西方承担</td></tr><tr><td><strong>算力是基础设施</strong></td><td>决定 AI 在中国是&quot;分配问题&quot;而非&quot;分化问题&quot;</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-where-did-bad-news-go-18">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>判断</th><th>依据</th></tr></thead><tbody><tr><td>4 月是未来一两年最好的加仓窗口</td><td>3 月数据全面证伪看空；风险点（伊朗）已被充分认知</td></tr><tr><td>未来 20 年 A 股走&quot;趋势性&quot;而非&quot;周期性&quot;</td><td>供给端完整 → 趋势性货币政策</td></tr><tr><td>美股可能在构建周线级别高点，5–6 月是观察窗口</td><td>流动性紧、集中度百年最高</td></tr><tr><td>未来十年是二级市场投资者的红利周期</td><td>2024 国九条管十年，转向投资端</td></tr><tr><td>美国再工业化在二三十年内无望</td><td>基础教育与工人素质的结构性约束</td></tr><tr><td>外资（尤其欧洲）会逐步回来</td><td>中东事件后&quot;很多事情在逐渐明朗&quot;</td></tr><tr><td>中证 500 是这一轮最稳的宽基表达</td><td>制造业弹性 + 流动性重估</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-where-did-bad-news-go-19">六、未展开与留白</h2>
+<ul><li>中东战局本身（伊朗能否被打服）不讲，&quot;那是国际关系课的事&quot;；</li><li>具体个股、行业不推荐，&quot;这种场合讲个股不合适&quot;；</li><li>基金/指数增强的挑选方法只指向公众号，未在课内展开；</li><li>算力与 AI 的产业细节留给 5 月 7 日的新技术课。</li></ul>
+<hr>
+<h2 id="01-where-did-bad-news-go-20">七、与其他讲次的接点</h2>
+<div class="tw"><table><thead><tr><th>接点</th><th>内容</th></tr></thead><tbody><tr><td>→ 本册 02 知兴替</td><td>同一位讲者，把&quot;资产负债表衰退&quot;接到日本，回答&quot;我们会不会走日本的路&quot;</td></tr><tr><td>→ 本册 05 讲讲通胀</td><td>本讲反复提 CPI/PPI 与滞胀，第五讲把通胀单独拆开讲</td></tr><tr><td>→ 本册 06 观察</td><td>同一套&quot;回到钱&quot;的框架，用四渡赤水讲&quot;量变到质变&quot;</td></tr><tr><td>→ 政策与理论 01</td><td>本讲引用&quot;十五五框架内适度宽松&quot;，那册讲规划文本</td></tr><tr><td>→ 新技术新产业 01</td><td>结尾把 AI 与算力交给伊凡，&quot;DeepSeek V4 是国家行为&quot;成为下一册的伏笔</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-where-did-bad-news-go-21">八、一句话记住这一讲</h2>
+<blockquote><strong>利空最响的时候，先问一句：它的事实基础在哪？如果找不到，那它大概率只是情绪在给自己找理由——而情绪总会过去，供给端和货币才留得下来。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

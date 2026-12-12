@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geopolitics Lecture Notes · 国际关系系列总图</title>
+<style>
+:root{
+  --bg:#0e1116; --bg2:#151a22; --card:#1b212b; --line:#2b3442;
+  --ink:#e8edf4; --dim:#98a4b5; --faint:#6b7787;
+  --accent:#d9a441; --accent2:#7fa7c9; --warn:#c9705c; --ok:#6fa97f;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:radial-gradient(1200px 600px at 20% -10%,#1d2530 0%,var(--bg) 55%) no-repeat,var(--bg);
+  color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Source Han Sans SC",-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:56px 28px 90px}
+header{border-bottom:1px solid var(--line);padding-bottom:34px;margin-bottom:12px}
+.home{display:inline-block;margin-bottom:16px;font-size:12.5px;color:var(--faint);text-decoration:none;
+  font-family:-apple-system,sans-serif;opacity:.85}
+.home:hover{color:var(--accent);opacity:1}
+.kicker{font-size:12px;letter-spacing:.32em;color:var(--accent);text-transform:uppercase;margin-bottom:14px;font-family:-apple-system,sans-serif}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.25;margin:0 0 16px;font-weight:600;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{color:var(--dim);max-width:760px;font-size:15.5px;margin:0}
+.meta{margin-top:22px;display:flex;gap:26px;flex-wrap:wrap;font-size:13px;color:var(--faint);font-family:-apple-system,sans-serif}
+.meta b{color:var(--ink);font-weight:600}
+
+section{margin-top:64px}
+h2{font-size:13px;letter-spacing:.26em;color:var(--accent2);font-weight:600;
+   text-transform:uppercase;font-family:-apple-system,sans-serif;margin:0 0 26px;
+   display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* 时间轴 */
+.timeline{position:relative;padding-left:0}
+.tl-row{display:grid;grid-template-columns:150px 1fr;gap:26px;position:relative}
+.tl-row + .tl-row{margin-top:0}
+.tl-date{text-align:right;padding:26px 24px 26px 0;font-family:-apple-system,sans-serif;
+  font-size:12.5px;color:var(--faint);letter-spacing:.06em;border-right:1px solid var(--line);position:relative}
+.tl-date b{display:block;color:var(--ink);font-size:17px;letter-spacing:0;margin-bottom:2px}
+.tl-date::after{content:"";position:absolute;right:-5px;top:34px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--accent)}
+.tl-body{padding:22px 0 22px 6px}
+.tl-body h3{margin:0 0 6px;font-size:20px;font-weight:600}
+.tl-body .sub{color:var(--accent);font-size:13px;font-family:-apple-system,sans-serif;letter-spacing:.04em;margin-bottom:10px}
+.tl-body p{margin:0;color:var(--dim);font-size:14.5px}
+.tl-body .tag{display:inline-block;margin-top:12px;font-size:11.5px;color:var(--faint);
+  border:1px solid var(--line);border-radius:2px;padding:2px 9px;font-family:-apple-system,sans-serif}
+
+/* 三工具 */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px 22px}
+.tool .n{font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--faint);margin-bottom:12px}
+.tool h4{margin:0 0 10px;font-size:17px;font-weight:600;color:var(--accent)}
+.tool p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.7}
+.tool .use{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint)}
+
+/* 康波阶梯 */
+.ladder{display:flex;align-items:flex-end;gap:10px;margin-top:8px;height:230px}
+.step{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px}
+.bar{width:100%;background:linear-gradient(180deg,#2b3442,#1b212b);border:1px solid var(--line);
+  border-radius:3px 3px 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:10px;
+  font-family:-apple-system,sans-serif;font-size:15px;font-weight:600;color:var(--ink);letter-spacing:.04em}
+.bar span{writing-mode:vertical-rl;opacity:.5;font-size:11px;font-weight:400;margin-top:6px}
+.step.done .bar{background:linear-gradient(180deg,#3a4454,#232b36)}
+.step.now .bar{background:linear-gradient(180deg,rgba(217,164,65,.28),rgba(217,164,65,.06));
+  border-color:var(--accent);color:var(--accent);box-shadow:0 0 40px -12px rgba(217,164,65,.5)}
+.step .yr{font-family:-apple-system,sans-serif;font-size:14px;letter-spacing:.05em;color:var(--dim)}
+.step.now .yr{color:var(--accent);font-weight:600}
+.step .ev{font-size:11.5px;color:var(--faint);text-align:center;line-height:1.5;max-width:150px}
+
+/* 接线图 */
+.wires{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.wire{background:var(--card);border-left:2px solid var(--accent2);border-radius:0 4px 4px 0;padding:20px 22px}
+.wire h4{margin:0 0 8px;font-size:15.5px;font-weight:600;color:var(--accent2)}
+.wire p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.72}
+
+/* 表格 */
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:-apple-system,"Segoe UI",sans-serif}
+th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);color:var(--faint);
+   font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+td{padding:12px;border-bottom:1px solid #212832;color:var(--dim);vertical-align:top}
+td:first-child{color:var(--ink)}
+tr:hover td{background:#181e27}
+
+/* 结论 */
+.concl{background:linear-gradient(135deg,#1b212b,#151a22);border:1px solid var(--line);
+  border-radius:5px;padding:34px 36px}
+.concl ol{margin:0;padding-left:22px}
+.concl li{margin-bottom:16px;font-size:15px;color:var(--dim);line-height:1.8}
+.concl li:last-child{margin-bottom:0}
+.concl b{color:var(--ink)}
+.concl .q{color:var(--accent);font-style:italic}
+
+/* 文件清单 */
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.file{display:block;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:4px;
+  text-decoration:none;color:inherit;transition:.18s}
+.file:hover{border-color:var(--accent);transform:translateY(-2px)}
+.file .fn{font-size:14px;margin-bottom:4px}
+.file .fd{font-size:12px;color:var(--faint);font-family:-apple-system,sans-serif}
+
+footer{margin-top:80px;padding-top:26px;border-top:1px solid var(--line);font-size:12px;color:var(--faint);
+  font-family:-apple-system,sans-serif;line-height:1.8}
+
+@media(max-width:760px){
+  .tools{grid-template-columns:1fr}
+  .tl-row{grid-template-columns:1fr;gap:0}
+  .tl-date{text-align:left;border-right:none;border-bottom:1px solid var(--line);padding:16px 0 10px}
+  .tl-date::after{display:none}
+  .ladder{height:190px}
+  .wrap{padding:36px 18px 60px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="home" href="../../首页.html">← 全部专题</a>
+  <div class="kicker">趋势知识圈儿 · 国际关系方向</div>
+  <h1>若干讲，<em>一条线</em><br>从伊朗到法国</h1>
+  <p class="lede">同一位讲者，七个月内，六个国家的专题课，外加一场"选举之后"的追加推演。它们看起来是六次国别分析，实际上是一个问题的六次演算；第七讲则把这套算法搬回美国本土：<strong>1991 年建立的那套秩序，正在以什么方式散架，散架到哪一步了。</strong></p>
+  <div class="meta">
+    <div>讲者 <b>轩逸</b></div>
+    <div>时间 <b>2026.05 — 2026.11</b></div>
+    <div>已收录 <b>7 讲</b></div>
+    <div>合计 <b>803 分钟</b></div>
+  </div>
+</header>
+
+<section>
+  <h2>时间线</h2>
+  <div class="timeline">
+    <div class="tl-row">
+      <div class="tl-date"><b>05.26</b>2026</div>
+      <div class="tl-body">
+        <h3>01 · 伊朗</h3>
+        <div class="sub">工具与方法论的地基</div>
+        <p>先讲"什么叫国际关系"，再讲国家。用现实主义、自由主义、马克思主义三把尺子量同一个伊朗——结论不变，但路径完全不同。这一讲定下了整个系列的语法。</p>
+        <span class="tag">116 分钟 · 5【趋势知识圈儿】</span>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-date"><b>06.30</b>2026</div>
+      <div class="tl-body">
+        <h3>02 · 日本</h3>
+        <div class="sub">一个"没有下决心的人"的国家</div>
+        <p>从唐制律令一直讲到高市早苗。核心发现：日本每次剧变都由"一小撮不理智的激进者"推动，因为它的体制里从来没有一个能说"停"的人。</p>
+        <span class="tag">110 分钟 · 10【趋势知识圈儿】</span>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-date"><b>08.04</b>2026</div>
+      <div class="tl-body">
+        <h3>03 · 俄乌</h3>
+        <div class="sub">三方各自三十六计</div>
+        <p>四派美国人、三派俄国人、一派欧盟人。战争没有主角，只有算计；而所有算计的落点都在同一个窗口。本系列结构最完整的一讲。</p>
+        <span class="tag">141 分钟 · 15【趋势知识圈儿】</span>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-date"><b>09.08</b>2026</div>
+      <div class="tl-body">
+        <h3>04 · 移民及白人</h3>
+        <div class="sub">从足球说到 1968</div>
+        <p>"2007 年之后没有白人后卫了，制造白人后卫的那个阶级没有了。"一支足球队的变化，牵出 1968 年那场意识形态战争的完整账单。</p>
+        <span class="tag">124 分钟 · 20【趋势知识圈儿】</span>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-date"><b>10.13</b>2026</div>
+      <div class="tl-body">
+        <h3>05 · 中期选举</h3>
+        <div class="sub">一场"结果不重要"的选举</div>
+        <p>不讲谁会赢，讲怎么判断。五个议题标签、四个结果、一句总纲："现在是世界秩序在支配美国，而不是美国在支配世界秩序。"</p>
+        <span class="tag">127 分钟 · 24【趋势知识圈儿】</span>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-date"><b>11.03</b>2026</div>
+      <div class="tl-body">
+        <h3>06 · 法国</h3>
+        <div class="sub">革命老区的 1789 时刻</div>
+        <p>把前五讲的所有概念压进一个国家做压力测试。结论锋利：这一波更接近 1789 和 1917，而不是 1848 和 1968——因为现在是战争时期。</p>
+        <span class="tag">123 分钟 · 27【趋势知识圈儿】</span>
+      </div>
+    </div>
+    <div class="tl-row">
+      <div class="tl-date"><b>11.24</b>2026</div>
+      <div class="tl-body">
+        <h3>07 · 中期选举之后</h3>
+        <div class="sub">两党换血，与特朗普的墙角</div>
+        <p>05 讲推演"四种结果"，这一讲是结果落地后的第二次推演：民主党五派谁赢了、共和党四支谁活下来、特朗普为什么只剩对外一条路。一句方法论收尾——"同忧者相亲，同欲者相赠"。</p>
+        <span class="tag">62 分钟 · 30【趋势知识圈儿】</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>方法论底座 · 三件工具</h2>
+  <div class="tools">
+    <div class="tool">
+      <div class="n">TOOL 01</div>
+      <h4>现实主义</h4>
+      <p>决定国家地位的不是政体，而是工业能力、资源、生产能力，以及<strong>使用这些能力的意图与组织</strong>。</p>
+      <div class="use">伊朗"具备超级大国实力" · 日本"体量不足却无主权" · 阿联酋"库存外包，意愿不在自己手里"</div>
+    </div>
+    <div class="tool">
+      <div class="n">TOOL 02</div>
+      <h4>自由主义</h4>
+      <p>谁在维持秩序、谁在破坏秩序、成本由谁垫付。讲者用它推翻了一个流行叙事：西方去工业化不是"傻"，是被 1968 年的意识形态压力逼出来的拆招。</p>
+      <div class="use">伊朗是贸易秩序的"负面国家" · 全球化的成本由地下社会垫付</div>
+    </div>
+    <div class="tool">
+      <div class="n">TOOL 03</div>
+      <h4>马克思主义</h4>
+      <p>约 60 年一轮的康波，决定革命窗口。核心命题：<strong>全球化受益方，必然在自己的内部生产出掘墓人。</strong></p>
+      <div class="use">"越接近康波节点，现实主义就越好用"——因为此时人们不再看愿景，只看库存</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>全系列的共同骨架 · 康波阶梯</h2>
+  <div class="ladder">
+    <div class="step done"><div class="ev">法国大革命<br>维也纳体系</div><div class="bar" style="height:26%">1789<span>四轮之一</span></div><div class="yr">1789</div></div>
+    <div class="step done"><div class="ev">欧洲革命<br>柏林会议</div><div class="bar" style="height:38%">1848<span>四轮之二</span></div><div class="yr">1848</div></div>
+    <div class="step done"><div class="ev">十月革命<br>联合国体系</div><div class="bar" style="height:52%">1917<span>四轮之三</span></div><div class="yr">1917</div></div>
+    <div class="step done"><div class="ev">五月风暴<br>苏联解体 / 华盛顿共识</div><div class="bar" style="height:70%">1968<span>我们活在这一格</span></div><div class="yr">1968</div></div>
+    <div class="step now"><div class="ev">各讲所指<br>《法国》：战争时期的革命</div><div class="bar" style="height:96%">2028<span>？</span></div><div class="yr">2028 ?</div></div>
+  </div>
+  <p style="margin-top:22px;color:var(--dim);font-size:14.5px;max-width:820px">
+    不同地区，多次指向同一个窗口。<strong style="color:var(--ink)">2027–2028</strong>，这不是巧合，而是讲者全部讲次的共同"预言坐标"。
+  </p>
+</section>
+
+<section>
+  <h2>接线图 · 各讲如何彼此呼应</h2>
+  <div class="wires">
+    <div class="wire">
+      <h4>伊朗 ↔ 俄乌</h4>
+      <p>2023-10-07 不是起点，是<b>第二次开辟的战场</b>。哈马斯与真主党在袭击前都去过莫斯科，而那天恰好是普京生日。伊朗战场与乌克兰战场，是同一套压力系统的两个出口。</p>
+    </div>
+    <div class="wire">
+      <h4>日本 ↔ 俄乌</h4>
+      <p>"无人负责体制"的两次验证。日本：90% 时间保守 + 1% 时间由激进者推动。俄国：统俄党、大陆军、皇俄各做各的，最后把国家带进一个没人真正决定的结局。</p>
+    </div>
+    <div class="wire">
+      <h4>移民 ↔ 法国</h4>
+      <p>同一个 1968，两张账单。在美国表现为 MAGA 与万斯，在法国表现为梅朗雄与勒庞——都是"去工业化 → 无用阶级 → 财政危机 → 街头"的同一条链。</p>
+    </div>
+    <div class="wire">
+      <h4>中期选举 → 法国</h4>
+      <p>中期选举一讲的结尾只留了一句话："这不是偶然，这是康波已经开始了，法国已经点上了。"下一讲用 123 分钟把这句兑现。</p>
+    </div>
+    <div class="wire">
+      <h4>伊朗 ↔ 中期选举</h4>
+      <p>伊朗战争是中期选举的<b>第一号议题标签</b>——它同时打击共和党的爱国选民、福音派、摇摆州的中东移民，是特朗普最大的政治包袱。</p>
+    </div>
+    <div class="wire">
+      <h4>全部讲次 → 同一句总纲</h4>
+      <p>"现在是世界秩序在支配美国，而不是美国在支配世界秩序。"这一句出现在中期选举一讲，但它实际上是全系列共同的方法论前提。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>全系列的共同结论</h2>
+  <div class="concl">
+    <ol>
+      <li><b>中国是唯一没有下场的大国。</b><span class="q">"这场大洗牌中，中国一定是最有实力、最有信心活到最后的。"</span></li>
+      <li><b>机遇大于风险，但代价必须说清楚。</b><span class="q">"抗日战争对中华民族是利好，但谁也不想再来一次。"</span></li>
+      <li><b>对个人的要求只有一句：</b>不下牌桌、卡住位置、不犯大错。</li>
+      <li><b>方法上：远离碎片化信息，建立体系化判断。</b>这也是整个系列的方法论承诺——<span class="q">"坚定信心，开拓视野"</span>。</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>文件清单</h2>
+  <div class="files">
+    <a class="file" href="README.html"><div class="fn">总纲 · README</div><div class="fd">HTML 阅读版 · 先读这个</div></a>
+    <a class="file" href="lectures/01-iran.html"><div class="fn">01 · 伊朗</div><div class="fd">方法论地基</div></a>
+    <a class="file" href="lectures/02-japan.html"><div class="fn">02 · 日本</div><div class="fd">无人负责体制</div></a>
+    <a class="file" href="lectures/03-russia-ukraine.html"><div class="fn">03 · 俄乌</div><div class="fd">三方各自算计</div></a>
+    <a class="file" href="lectures/04-immigration-and-whites.html"><div class="fn">04 · 移民及白人</div><div class="fd">1968 总开关</div></a>
+    <a class="file" href="lectures/05-midterms.html"><div class="fn">05 · 中期选举</div><div class="fd">五个议题标签</div></a>
+    <a class="file" href="lectures/06-france.html"><div class="fn">06 · 法国</div><div class="fd">1789 时刻</div></a>
+    <a class="file" href="lectures/07-post-midterms-two.html"><div class="fn">07 · 中期选举之后</div><div class="fd">两党换血</div></a>
+    <a class="file" href="appendix/glossary.html"><div class="fn">附录 · 术语表</div><div class="fd">概念索引</div></a>
+    <a class="file" href="LICENSE-NOTES.html"><div class="fn">使用声明</div><div class="fd">立场与边界 · 请先读</div></a>
+  </div>
+  <p style="margin-top:18px;color:var(--faint);font-size:12.5px;font-family:-apple-system,sans-serif">
+    源文件为 Markdown，位于 <code>lectures/*.md</code> 与 <code>README.md</code>；本页所有链接指向 HTML 版本，可离线直接打开。
+  </p>
+</section>
+
+<footer>
+  全部内容基于七个本地视频的离线语音转写（faster-whisper small，中文，VAD 分段）整理。<br>
+  讲者的判断带有明确政治立场（自述为列宁主义者），本笔记如实记录其观点与论证结构，不代表对其结论的背书。<br>
+  时间戳可用于回看核对。
+</footer>
+
+</div>
+</body>
+</html>
