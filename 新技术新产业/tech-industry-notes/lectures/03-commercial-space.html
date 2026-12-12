@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 · 商业航天：雄心与软肋 · Tech &amp; Industry Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>03 商业航天：雄心与软肋</span>
+  <span class="nav"><a href="02-semiconductors.html">← 上一讲</a><a href="04-waic-ai.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="03-commercial-space-1">03 · 商业航天：雄心与软肋</h1>
+<blockquote>日期：2026-07-14　|　时长：约 153 分钟　|　讲者：尹路（《财经》资深产业记者，长期跟踪航天与动力电池）× 伊凡（主持） 系列位置：前两讲从&quot;算法&quot;讲到&quot;算力&quot;，这一讲第一次把镜头推到<strong>物理世界</strong>——火箭、卫星、轨道、海上回收平台。讲者开场就交代了自己的角色：<strong>&quot;我主要是当嘴替来的&quot;</strong>——不是行业内部人，但&quot;接触这个行业的人比较多，特别是在饭桌上说的话可以多聊两句&quot;。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#03-commercial-space-2">一、讲座定位：一次&quot;算账&quot;的行业解剖</a></li><li><a href="#03-commercial-space-3">二、核心命题</a></li><li><a href="#03-commercial-space-4">三、论证主线（带时间戳）</a></li><li><a href="#03-commercial-space-14">四、关键概念与术语订正</a></li><li><a href="#03-commercial-space-15">五、讲者的判断与预测</a></li><li><a href="#03-commercial-space-16">六、未展开与留白</a></li><li><a href="#03-commercial-space-17">七、与其他讲次的接点</a></li><li><a href="#03-commercial-space-18">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="03-commercial-space-2">一、讲座定位：一次&quot;算账&quot;的行业解剖</h2>
+<p>尹路给这一讲定的调子不是宏大叙事，而是算账：</p>
+<blockquote>&quot;能不能成本往下走，能不能形成商业闭环，能不能有可持续的付费客户，以及能不能盈利……算小账、算大账、算技术账、算成本账、算安全账，都得算。这个算账是贯彻在整个商业航天当中的每一个环节。&quot;（约 06:24–06:55）</blockquote>
+<p>所以他做的第一件事是<strong>拆概念</strong>——很多人把三个词混为一谈：</p>
+<div class="tw"><table><thead><tr><th>概念</th><th>定义</th><th>起点</th></tr></thead><tbody><tr><td><strong>商业发射</strong></td><td>用谁的火箭都行，国家队也可以，甚至搭几百克的小微卫星也算</td><td><strong>1985 年</strong>中国就已开始（国际商业发射服务）</td></tr><tr><td><strong>商业火箭</strong></td><td>特指以商业逻辑研制的火箭</td><td>大致从 <strong>SpaceX</strong> 开始</td></tr><tr><td><strong>商业航天</strong></td><td>完整闭环：制造—发射—运营—付费</td><td><strong>最近这几年</strong>，星链在天上真的开始收钱了</td></tr></tbody></table></div>
+<blockquote>&quot;很多人把商业火箭等同于商业航天，绝对不是。它只是商业航天的一个必要条件，是其中多个环节当中的一个环节。&quot;（约 08:34–09:01）</blockquote>
+<hr>
+<h2 id="03-commercial-space-3">二、核心命题</h2>
+<ol><li><strong>长十乙的&quot;网系回收&quot;不是 SpaceX 的模仿，而是一次复杂性转移</strong>。SpaceX 把复杂性留在火箭上（着陆腿、两吨死重、毫秒级关机），中国把复杂性移到船上（钢缆、卷扬机、阻尼、悬停）。<strong>前者减重、后者减险</strong>，是两种工程哲学。</li><li><strong>首次发射即回收，是全世界第一次</strong>。SpaceX 从首飞到首次回收隔了很多年，蓝色起源是第二次发射才回收，长十乙是<strong>第一个&quot;首次发射即入轨＋回收&quot;</strong>。</li><li><strong>中国商业航天已经过了&quot;能不能造&quot;的阶段，卡在&quot;闭环能不能串起来&quot;</strong>。卫星制造已进入中国的舒适区（1→n 的扩散式创新），火箭发动机仍与 SpaceX 有明显差距，但<strong>最难的是运营端——谁来做那个付费的&quot;冤大头&quot;</strong>。</li><li><strong>星链模式在中国跑不通，但&quot;占坑&quot;必须做</strong>。中国移动通信条件太好、人口密度太高，卫星宽带共享带宽不经济；真正跑得通的是<strong>原有卫星通信场景的升级</strong>（远洋、勘探、外航）。而 GW/千帆必须早打，是为了<strong>频轨资源和 6G 星地一体</strong>。</li><li><strong>最大的软肋是人才，而且是&quot;看得见却找不到方向&quot;的那种软肋</strong>。航天人才无法速成，靠传帮带；民营公司不愿培养（不经济），体制内培养又面临&quot;为他人做嫁衣&quot;。</li><li><strong>太空算力的瓶颈不是能源，是散热</strong>。太空只有辐射散热这一种方式、效率最低；一颗机柜要配 70 米光伏帆 + 几十平米散热板——所以<strong>轨道数据中心必须等星舰这种百吨级运力</strong>。</li><li><strong>太空经济的分工已经写好了：基础设施国营，应用民营。</strong> 这是中国互联网经济验证过的模型。</li></ol>
+<hr>
+<h2 id="03-commercial-space-4">三、论证主线（带时间戳）</h2>
+<h3 id="03-commercial-space-5">3.1 开场案例：长十乙首飞与网系回收（10:00–30:00）★</h3>
+<p><strong>事实层</strong>：2026 年 7 月 10 日，长十乙首飞，同步完成<strong>海上平台网系回收</strong>的技术验证。</p>
+<p><strong>三个&quot;第一&quot;的分量</strong>（10:48）：</p>
+<blockquote>&quot;它是第一个首次发射即回收的。SpaceX 从第一次发射到它第一次回收中间隔了很多年；蓝色起源是第二次发射才实现回收。长十乙是第一个首次发射即实现入轨加回收。&quot;</blockquote>
+<p><strong>两种回收方式的工程差异</strong>——这是全场技术含量最高的一段：</p>
+<div class="tw"><table><thead><tr><th></th><th>着陆腿（SpaceX／蓝箭）</th><th>网系回收（长十乙）</th></tr></thead><tbody><tr><td>复杂性位置</td><td><strong>全在火箭上</strong></td><td><strong>全在船上（平台）</strong></td></tr><tr><td>姿态控制</td><td>极苛刻：推力大一点小一点都危险；<strong>着地那一刹那必须瞬间关机</strong>（早 0.1 秒砸地、晚 0.1 秒失控）</td><td>宽松得多：<strong>可以悬停</strong>，发动机在恒定推力下工作，挂钩先挂上、再关机、钢缆缓冲</td></tr><tr><td>死重</td><td>着陆腿＋挡开机构＋机械加强，&quot;多出来将近两吨&quot;</td><td>火箭不带这些，<strong>每次发射都受益</strong>（有效载荷占比更高）</td></tr><tr><td>代价</td><td>—</td><td><strong>回收船极贵</strong>，全是定制、造得慢</td></tr><tr><td>失败案例</td><td>蓝箭最后一次着陆点火<strong>差 0.3 秒</strong>、推力不达标，落在着陆区旁 40 米硬着陆带（13:06）</td><td>—</td></tr></tbody></table></div>
+<p>尹路的概括很精准（14:19–17:16）：<strong>&quot;他把所有的复杂性从箭上移到了船上。&quot;</strong> 而这套船上的东西并不简单：几十米长的钢缆、卷扬机要给钢缆施加恰到好处的阻尼（&quot;力量太硬把挂钩脱折了、损害舰艇；力量不够也不行&quot;）、4 米浪高下定位精度 0.5 米。</p>
+<p><strong>为什么这次发射后要等半年</strong>（15:14–16:19）：要把这次回收全程的真实载荷参数拿回去，跟原始设计团队的理论模型<strong>一个一个拟合</strong>，找出理论与实际的差异点，完善模型——因为&quot;以后网系回收要接更多型号，甚至更大直径的箭体，都要用这一艘船搞定&quot;。</p>
+<p><strong>这艘船本身是一次工业能力的检阅</strong>（18:38–19:33、77:03–77:49）：</p>
+<ul><li>2024 年立项，2025 年开工建造，2025 年 11 月完工，2026 年 2 月先做过一次<strong>完全拟真的实兵演练</strong>（长十带着梦舟飞船做逃逸测试＋火箭回收全流程模拟，最后落海而非落船，船上的钢缆协同动作同步进行）。</li><li>船甲板首次出现<strong>四个集中点状受力</strong>——&quot;以前所有船甲板的受力都是平均的、分散的，从来没有过&quot;，受力模型要重做、结构强度要重设计。</li><li>尹路的判断（77:03）：<strong>&quot;这艘船你让其他国家造都造不出来&quot;</strong>——需要广船国际加上 704 所、710 所这一批设计院所，能在短时间内&quot;连通一下，看看谁手里有哪些能力&quot;。</li></ul>
+<p><strong>别急着期待&quot;航班化&quot;</strong>（20:37–22:01）：所有可回收火箭都要建一份<strong>检查清单</strong>，一开始极长——挂钩、返回时的阻燃材料、隔热材料、贮箱、发动机喷口、耐压管路全要&quot;掰开了揉碎了&quot;检查；然后一项项删（&quot;查了多少次都证明达到设计指标，下一次就可以不查&quot;）。SpaceX 也不是一开始就能几天复用。</p>
+<blockquote>&quot;中国的公司删这个项目一定比美国公司要谨慎得多。&quot;（约 21:36）</blockquote>
+<p><strong>真正的瓶颈是发射工位，不是火箭工厂</strong>（24:51–26:08）：</p>
+<blockquote>&quot;火箭工厂再多，最后有一个卡点是在发射场的整备车间……整备车间可就一个呀，而且我们的发射场还不算多，大部分还都是内陆的。&quot;</blockquote>
+<p>所以方向是<strong>提升单个工位周转率而不是增加数量</strong>：海南商发三号、四号工位新设计已能做到 <strong>15 天</strong>间隔，若改水平转运可缩到 <strong>10 天</strong>；SpaceX 用两个工位打出 2025 年 160 多次，单工位纪录是<strong>三天一发</strong>。理论上&quot;一个发射台配三四艘船没问题&quot;，甚至船上的大钢架未来可直接演变为整备车间。</p>
+<p><strong>一个制度细节</strong>（29:00–29:57）：2025 年国家航天局成立<strong>商业航天司</strong>。企业的话很实在——&quot;以前要跑十几个办公室盖好多章，现在是这十几个办公室每个派一个人到商业航天司来坐班&quot;；&quot;人我可以一口气全找着了，效率比以前高。但该盖的章一个不少，该吃的饭一个不少。&quot;</p>
+<figure class="fig"><img src="../figs/t03-cz10.jpg" alt="图｜7-10 长征十号乙首飞" loading="lazy"><figcaption>图｜7-10 长征十号乙首飞</figcaption></figure>
+<h3 id="03-commercial-space-6">3.2 三段历史与人才底座（30:26–44:59）★</h3>
+<div class="tw"><table><thead><tr><th>阶段</th><th>内容</th><th>留下了什么</th></tr></thead><tbody><tr><td>一（1956–1985）</td><td>国防部五院成立（1956）、东方红一号入轨（1970）、1985 年起做国际商业发射</td><td>技术与工程底子</td></tr><tr><td>二（1992–2003）</td><td>921 载人工程立项、神舟五号载人飞行</td><td><strong>今天商业航天的人才与产业底座</strong></td></tr><tr><td>三（2014–2015 起）</td><td>政策明确鼓励社会资本进入商业发射与卫星研制，2015 被业界定为<strong>中国商业航天元年</strong></td><td>一批民营公司成立，发射进入快车道</td></tr></tbody></table></div>
+<p><strong>人才从哪里来</strong>——这段讲得最透，也最能解释后面的&quot;软肋&quot;：</p>
+<ul><li>航天人才培养&quot;从来不是在学校完成的，甚至不是在科研院所完成的&quot;（32:37），最后必须进五院／航空航天部这样的体系。</li><li>体制沿革：五院 → 航空航天部（后航空分出）→ 航天科技（一院、四院至九院、十一院）＋ 航天科工（二院、三院，主做导弹，其导弹能力后来&quot;复制&quot;成快舟十一固体火箭）。</li><li><strong>今天民营公司的骨干，主要不是从航天科技出来的</strong>，而是<strong>航天科工一次&quot;军转民&quot;</strong>的机会出来的中层骨干。关键的制度安排是：转制后仍保留类似退休金的固定收入——</li></ul>
+<blockquote>&quot;这个待遇实际上给了他们一个保底，就是他们不怕出去闯荡，闯坏了也没事。&quot;（约 34:49–35:17）</blockquote>
+<p>于是出现一个反差的图景（35:49–37:21）：民营公司爱拿&quot;曾做过总师、项目负责人&quot;的人做 title 噱头，<strong>但真正干活的主要是当年那批没有后顾之忧的转业骨干</strong>；而从航天科技现役队伍里挖人很难，因为&quot;你到底给不给得起那么多钱&quot;——&quot;现在做航天的收入不少&quot;，领军的研发人才至少要<strong>三倍以上</strong>，&quot;跟现在的 AI 比差不多，差一点，但真的差不太多了&quot;。</p>
+<p><strong>培养机制为什么慢</strong>（37:45–39:44）：学校学的东西&quot;从你学完那天就过时了&quot;，而且都是公开出版物；实际任务基本全是涉密，&quot;你连听都没听过&quot;。所以只能<strong>师带徒</strong>——&quot;当年前学生带孙家栋的模式，传帮带&quot;。年轻人都先派去偏远发射场盯试验、盯数据，&quot;哪些人能熬得住这份辛苦、且脑子活泛、还能在这份辛苦里学到东西，你就进了你老师的法眼了&quot;，下一次才轮到跟着老师盯总装、盯测发控。</p>
+<p><strong>关于 SpaceX 的人才神话，尹路破得很干脆</strong>（107:12–108:08）：</p>
+<blockquote>&quot;他自己又培养了多少人？他没有培养太多人。他只是把以前在 NASA 干活的人变成在 SpaceX 干活。以前在 NASA 这个人可能一个礼拜 40 个工时只干 20 个小时的活，现在到 SpaceX 要干 60 个小时。<strong>他把以前躺平的人一脚给踹起来了。</strong>&quot;</blockquote>
+<p>而 NASA 对此并不阻拦——&quot;你要是能开得起比我这更优越的薪水，你就能把人挖走&quot;，因为 NASA 也发现自己的效率在下降。</p>
+<figure class="fig"><img src="../figs/t03-history.jpg" alt="图｜我国航天事业的发展历程：从东方红到 2015 年后的商业化" loading="lazy"><figcaption>图｜我国航天事业的发展历程：从东方红到 2015 年后的商业化</figcaption></figure>
+<h3 id="03-commercial-space-7">3.3 十年成绩单：跑出来了什么（45:28–50:00）</h3>
+<div class="tw"><table><thead><tr><th>指标</th><th>数据</th></tr></thead><tbody><tr><td>纯商业火箭发射次数</td><td>2017 年 <strong>1 次</strong> → 2025 年 <strong>29 次</strong>（民营口径；含国家队商业火箭的长十/长十二/长八则约 <strong>50 次</strong>）</td></tr><tr><td>在研可复用火箭</td><td>约 <strong>14 款</strong></td></tr><tr><td>卫星年产能</td><td>2025 年底 <strong>5000 多颗</strong></td></tr><tr><td>卫星年入轨量</td><td>2025 年 <strong>300 多颗</strong>；2026 年按规划预计接近甚至突破 <strong>1000 颗</strong></td></tr><tr><td>产能利用率</td><td><strong>不到 20%</strong></td></tr></tbody></table></div>
+<p>尹路对这个 20% 的评价很重（49:24）：<strong>&quot;在任何一个制造业里，如果只有不到 20% 的产能利用率，你可以安详地死去了。&quot;</strong></p>
+<p>但也正因如此，他认为<strong>卫星制造是最不用发愁的环节</strong>：</p>
+<blockquote>&quot;如果只有 20% 的产能利用率，你要看到我们是有制造能力的。&quot;（48:58–49:46）</blockquote>
+<h3 id="03-commercial-space-8">3.4 为什么卫星制造进了&quot;舒适区&quot;（50:00–56:18）★</h3>
+<p>尹路给了两条原因，第一条是<strong>需求变了</strong>：</p>
+<div class="tw"><table><thead><tr><th></th><th>过去（大卫星）</th><th>现在（小卫星/星座）</th></tr></thead><tbody><tr><td>任务</td><td>一颗星干好多事，功能高度定制</td><td>一颗星主要执行一个任务</td></tr><tr><td>轨道</td><td>大推力火箭打高轨，覆盖广</td><td>低轨</td></tr><tr><td>星上负担</td><td>信号增强、带宽、增益要求高，耗电大</td><td>动力要求低</td></tr><tr><td>成本容忍度</td><td>极高</td><td>&quot;坠入大气层烧毁了就烧毁了，烧毁了再补新的&quot;</td></tr><tr><td>发射方式</td><td>单星</td><td><strong>一箭 36 星</strong>（最多）、星座组网一箭 10–18 颗</td></tr></tbody></table></div>
+<p>第二条是<strong>设计冻结</strong>（52:37–53:44）：一旦设计冻结，所有零部件也冻结，&quot;然后我去进行批量化研发和制造&quot;——</p>
+<blockquote>&quot;那这个事情对于中国人来讲，他就进入了自己的舒适区。我去研究专门的模具、专门的装具，这些专用模具装具一上，我这个生产效率立刻就上了。&quot;</blockquote>
+<p>尹路顺手把&quot;0→1 才是创新&quot;这个流行偏见拆了（54:11–56:18）：</p>
+<ul><li>现在还有很多零部件靠&quot;手搓&quot;，<strong>不是因为不能自动化，而是因为这个环节单独开发一套自动化流程成本不合算</strong>——&quot;等量上来了，手搓成了卡点，你放心，不用人教，这帮造卫星的人自己就得开始琢磨怎么把它变成自动化&quot;，甚至&quot;AI 就得开始给他琢磨了&quot;（生产线管理 AI 会自己发现卡点）。</li><li><strong>&quot;怎么能说 0→1 才是创新？其实 1→n 也是一种创新，中国非常擅长这种 1→n 的扩散式创新。&quot;</strong></li><li>反问：&quot;1→100 既然那么容易，那为什么别人不做？他是觉得做这玩意不挣钱吗？&quot;——宁德时代、比亚迪都是在这个过程里一个一个起来的。</li><li>最后一句最狠：<strong>&quot;你 1→100 长时间不做，0→1 也会慢慢不会做。&quot;</strong></li></ul>
+<figure class="fig"><img src="../figs/t03-satellite.jpg" alt="图｜问题：中国商业航天十年——哪些环节跑了出来" loading="lazy"><figcaption>图｜问题：中国商业航天十年——哪些环节跑了出来</figcaption></figure>
+<h3 id="03-commercial-space-9">3.5 中国跑不通星链，但必须占坑（56:50–66:55）★</h3>
+<p><strong>先说最难的：闭环没有串起来</strong>（56:18–57:18）：</p>
+<blockquote>&quot;现在最难的就是我们从卫星、火箭、发射、运营，整个这套闭环我们现在没串起来。&quot;</blockquote>
+<p>而 SpaceX 是串起来的，且<strong>火箭发射本身是赔钱的</strong>——&quot;你看 SpaceX 的招股书你能看到，火箭发射它是赔钱的。它完全靠星链挣钱去养着其他所有，以后它想靠 AI 挣钱养着其他所有。&quot;</p>
+<p><strong>为什么运营才是终点</strong>（57:18–58:46）：这条链条上每一环都是转移支付——火箭公司付给零部件厂，卫星公司付给火箭公司，运营商付给卫星公司；<strong>只有运营商直接面对最终用户</strong>，&quot;运营商收来的那笔钱才是最后那一步&quot;。</p>
+<p>尹路对商业模式的判断很朴素：</p>
+<blockquote>&quot;所有的商业模式当中，一定记得，像中国移动、中国联通、中国电信这种收租子的商业模式是最好的……说白就是万变不离其宗，还是当年地主收租那套。&quot;（58:15–59:43）</blockquote>
+<p><strong>遥感已经跑通了一半</strong>（60:00–62:17）：长光卫星做到<strong>小时级重访 + 亚米级分辨率</strong>，&quot;在国内独此一号&quot;。客户主体是政府（防灾减灾、环保监测、安全监测、矿业监测、农业监测），但出现了新买家——<strong>期货公司</strong>：</p>
+<blockquote>&quot;一个一个都盯着宁德在江西的锂矿，一个一个都盯着紫金矿业在刚果金的矿。这矿到底现在开没开始生产，直接就关系到最后的矿产价格。那我到底是做空、做多，还是赶紧平仓？这些在卫星图像里就都能拿到关键信息。&quot;</blockquote>
+<p><strong>通信这一半在中国很难</strong>（62:17–63:17）：星链的逻辑是&quot;地广人稀&quot;——澳大利亚、加拿大、美国西部，&quot;一颗卫星没几个人共享带宽，每个人体验都很好&quot;。而中国&quot;移动通信条件太好，且即便是条件不好的地区人也多&quot;：</p>
+<blockquote>&quot;你哪个人在演唱会现场能拿手机发得出微信朋友圈来？在卫星通信上是一个道理。一千个人连一颗卫星和十个人连一颗卫星，每个人共享带宽那能一样吗？&quot;</blockquote>
+<p>所以中国的空间是<strong>原有卫星通信场景的复现与增值</strong>：野外勘探、远洋货轮（&quot;出了公海照样在用星链设备，那是刚需&quot;）、外航飞机。<strong>&quot;以前是卫星打电话，以后是卫星上网、提供数据服务&quot;</strong>——同一批客户，更高的价值。</p>
+<p><strong>那为什么还要大干快上？</strong>（65:07–66:55）</p>
+<blockquote>&quot;我们是要去占坑，先把坑占着，用不用再说。&quot;</blockquote>
+<p>两层考虑：<strong>ITU 频轨资源</strong>必须先占；更重要的是<strong>瞄着 6G</strong>——&quot;6G 以后肯定要星地一体，彻底消灭移动网络的所有覆盖死角&quot;。而&quot;你让欧空局现在拿什么打卫星？是拿它老掉牙的阿丽亚娜 5，还是还在图纸上躺着的阿丽亚娜 6？&quot;</p>
+<p>这段是全场&quot;雄心&quot;二字最好的注脚：<strong>&quot;这是你必须做的事情。&quot;</strong></p>
+<h3 id="03-commercial-space-10">3.6 SpaceX 的估值：信仰溢价（67:24–71:49）</h3>
+<p>尹路自己写过 SpaceX 的 IPO 稿，他的定性很生动：</p>
+<blockquote>&quot;它其实不像是一个单纯的火箭公司或者说一个卫星公司……有的时候我感觉 SpaceX 就变成了一个 AI 公司，或者说是一个火箭、宽带和 AI 的整个组合。这个估值实在是太高了……它不叫科技一家，也不叫航天一家，<strong>它叫信仰一家</strong>。&quot;（67:24–68:24）</blockquote>
+<p>拆法是这样的（69:15–70:24）：把 AI 的商业服务（企业买算力、租算力）做成一个<strong>22 万亿美元</strong>的可触达市场盘子，刨掉这块，剩下的业务做一个合理估值——所以上市前投资人的测算从七八千亿到 1.2 万亿不等，最终飙到 2.1 万亿。他的解读：</p>
+<blockquote>&quot;他现在实际上给他的溢价都在 AI 那块。&quot;</blockquote>
+<p>而&quot;火箭一定不能挣钱&quot;是这套故事的前提：只有把发射成本压下来，星舰才能一次向低轨摆<strong>百吨级</strong>设施，才有&quot;往太空打一工厂、打一条产线&quot;的想象空间。</p>
+<h3 id="03-commercial-space-11">3.7 差距与软肋：三张清单（78:47–115:44）★</h3>
+<p><strong>① 差距有多大</strong>：发射次数、在轨卫星数、可复用运力、成本——&quot;这个差距真的还是蛮大的&quot;。但尹路立刻做了一次<strong>坐标校正</strong>（87:00）：</p>
+<blockquote>&quot;你往背后一看——后头的人跟你的差距，和你跟美国人的差距其实差不多。向下兼容就发现咱们还行。&quot;</blockquote>
+<p>因为&quot;现在这个和在 AI 里头的情形特别像：<strong>你只有中美两国在这个游戏当中现在还能玩得起</strong>，欧洲日本基本上躺了。&quot;</p>
+<p><strong>② 发动机是唯一硬差距</strong>（85:40–86:31）：</p>
+<blockquote>&quot;现在中国的商业航天当中，只要是跟制造有关的，我们的问题都不会太大。现在差距最大的实际上是火箭发动机。这跟当年航空发动机一样，在发动机心脏上我们是有比较明显的差距。……我们的性能和 SpaceX 是有一定差距的，但也仅限于是和 SpaceX 有差距，国际上还是佼佼者。&quot;</blockquote>
+<p>一个佐证很传神（86:31）：长十乙刚上天，日本做了一次火箭回收测试，&quot;我们落空 11 米高&quot;。</p>
+<p><strong>③ 软肋一：商业闭环</strong>（56:18 起）。见 3.5——<strong>最稀缺的不是运力，是&quot;那个付费的冤大头&quot;</strong>。</p>
+<p><strong>④ 软肋二：人才</strong>（104:16–114:43）。这是尹路认为<strong>唯一&quot;看见了却没方向&quot;</strong>的软肋：</p>
+<div class="tw"><table><thead><tr><th>问题</th><th>现状</th></tr></thead><tbody><tr><td>高校能不能供</td><td>已有相关专业，但&quot;你不能指望中国的大学教完了之后出来的孩子，一秒钟变身成熟的航天从业者&quot;</td></tr><tr><td>民营公司能不能培养</td><td>不能。&quot;让任何一个以盈利为目标的商业公司承担从零开始培养人才，都是有悖于商业模型的&quot;，除非公司足够大</td></tr><tr><td>体制内培养的困境</td><td>会&quot;为他人做嫁衣&quot;；且人才外流与<strong>隐性福利</strong>有关（体制内设计院能为职工子女提供好的教育条件）</td></tr><tr><td>试过的办法</td><td>混合所有制、校企联合（五院的子系统与院校联合开发，硕博阶段就跟五院的设计师做项目、签保密协议）、以及他构想的<strong>人才回流机制</strong>——年轻时去商业公司挣钱，成熟后回流体制内当带队老师</td></tr></tbody></table></div>
+<blockquote>&quot;别的软肋我们都有明确的发力方向，但是人才现在没有。&quot;（113:40）</blockquote>
+<p><strong>⑤ 追赶者的容错率天然更低</strong>（91:20–98:48）。这一段对&quot;为什么我们不敢快速试错&quot;给了一个很硬的经济学解释：</p>
+<ul><li>我们的每一发都在小幅迭代（长五遥一和遥十七&quot;基本上是两颗火箭&quot;），但<strong>所有改进以&quot;不显著增加发射风险&quot;为前提</strong>。</li><li>民营公司可以犯错，<strong>&quot;他们的失败都会是国家队的教训和经验&quot;</strong>；长十、长八、长十二这类执行商业任务的型号也可以犯错。</li><li>但初始组网阶段犯不起：<strong>&quot;我需要让组网尽快连通、网络尽快上线、功能尽快生效、开始检验整个商业闭环能不能走通&quot;</strong>——发射失败就拖延组网进度，得不偿失。</li><li>不是因为&quot;政治色彩&quot;，而是因为<strong>贵</strong>：以后回收技术成熟、单发成本下来，&quot;我弥补这个错误不需要花太高昂的成本&quot;，容错空间自然打开。</li><li>最锋利的一句：<strong>&quot;SpaceX 为什么允许犯错？因为他不是追赶者，他前头是无人区。你作为追赶者，摔一跟头，你就说完了、追不上。环境不同，要求自然不同。……后发优势就一定意味着容错率低。&quot;</strong>（96:51–97:20）</li></ul>
+<p>他给了一个&quot;问号账本&quot;的比喻（98:18–99:16）：一发火箭带 50 个问号上天，25 个变成叉、5 个变成钩、20 个还是问号，一点点消灭——<strong>这是探索者必须承担的代价，而他换来的就是&quot;信仰溢价&quot;</strong>。后发者拿不到这个溢价。</p>
+<p><strong>⑥ 上市门槛与&quot;讲 SpaceX 故事&quot;</strong>（101:20–102:58）：上交所给航天公司的快速通道有一个硬门槛——<strong>必须有可复用能力的火箭完成首次发射入轨</strong>（不要求回收）。所以天兵科技的天龙三（有复用能力）首飞未成功，就只能等下一轮，&quot;不是他没发射成功过，天龙二成功过&quot;。</p>
+<p>至于中国公司会不会都把自己包装成 AI／太空算力公司——尹路的回答很冷：</p>
+<blockquote>&quot;每个公司你都可以这么讲，问题是听的人信吗？你没有那个能力，凭什么让人信你？……我虽然不一定看你最后盈利多少，但我一定要看你有实际的商业变现能力，是跑通了的，而不是全停在 PPT 上，或者全停在你那个火箭车间里头。&quot;（99:44–100:51）</blockquote>
+<h3 id="03-commercial-space-12">3.8 太空算力与太空经济（115:44–129:19）★</h3>
+<p><strong>太空算力的商业模型边界</strong>（116:12–118:16）：数据的产生、处理、应用三个环节，<strong>必须有两个在天上</strong>才成立。</p>
+<ul><li>可以：产生在天上、应用在地上（遥感）；或产生在地上、应用在天上（少量上行数据）。</li><li>不可以：<strong>产生和最后使用都在地上、只把处理扔到天上</strong>——&quot;那就脱了裤子放屁&quot;，因为上行传输成本搂不住。</li></ul>
+<p><strong>&quot;无限能源、天然散热&quot;是一个美妙的误会</strong>（118:45–121:40）：能源问题不大，但散热不是。太空散热只有<strong>辐射</strong>这一种方式，而辐射是三种方式里效率最低的；散热板要几十平米，且必须永远躲着太阳（最好垂直于太阳方向，两面都不被直射），同时光伏板要 70 多米长才能提供 100 千瓦以上功率。</p>
+<blockquote>&quot;你想想这颗卫星得有多大……你最后像叠降落伞包似的把它都叠起来，那它也小不了。所以为什么说轨道数据中心一定得是星舰有了才可以。&quot;（121:03–121:40）</blockquote>
+<p><strong>天上的活儿以推理为主，不是训练</strong>（117:08）：训练需要随时可以中断/重启的服务器，且能耗与散热要求更高；轨道数据中心&quot;一定是为以后的月球任务和火星任务服务的，而不是为地球上的任务服务的&quot;。</p>
+<p><strong>太空制造的前提是增材制造</strong>（122:40–125:07）：地面制造大类上都是<strong>减材制造</strong>，若在太空做减材，就得把原材料从地上运上去，&quot;从经济学原理上肯定不合算&quot;。所以太空制造只能是两条路：<strong>就地取材（月球制造）</strong>，或<strong>增材制造</strong>——&quot;从地上带上来的可能是 100 克，在太空里增材制造成了 200 克，这个才说得通&quot;。而太空里最丰富的元素是氢和氦，最现实的用途是<strong>燃料加注点</strong>。</p>
+<p>时间表：<strong>3–5 年能看到太空工厂的雏形</strong>；而马斯克说的&quot;在太空造火箭、造卫星、造能住上万人的轨道城市&quot;，&quot;50 年再往后，甚至 60、70 年&quot;。</p>
+<p><strong>分工模型</strong>（127:24–129:19）——这是尹路给中国太空经济的最重要一句判断：</p>
+<blockquote>&quot;基础设施一定是国营公司干，但应用一定是民营公司干。你让民营公司去建一个星间通信网络——第一它没动力干，第二，如果它建了这个重要基础设施，那在这个网络上跑的所有商业应用，它一定会想办法变成&#x27;这得是我的买卖&#x27;。&quot;</blockquote>
+<p>国营的界限在于&quot;没有那个灵活的机制、没有那个高度的容错空间，所以办不了应用这活&quot;。而这正是中国互联网经济跑赢的原因：三大运营商把网络做到世界拔尖，&quot;也只有在这个拔尖的通信环境下，我们才做出了如此丰富的应用生态&quot;。</p>
+<h3 id="03-commercial-space-13">3.9 收尾：金融需要被&quot;再调试&quot;（131:26–137:20）</h3>
+<p>尹路最后说了两段话，都超出技术范畴：</p>
+<p><strong>① 商业航天对金融是新的考题</strong>（131:26–134:52）：</p>
+<blockquote>&quot;商业航天不是一个传统的金融行业从业者很容易看明白的行业……它同样需要金融去进行创新，去跟它进行适配。很多金融从业者被逼着学芯片、然后投硬科技——两三年前你让金融从业者去投硬科技，他也照样会很丧气。现在商业航天也是这样的一个节点上。&quot;</blockquote>
+<p>他举了自己的例子：2019 年买比亚迪，&quot;我 19 年的时候就百分之百笃定这家公司以后一定会成为世界最大的车企&quot;——<strong>&quot;这个事情是需要你跳出金融逻辑，用产业逻辑来看待问题&quot;</strong>。而&quot;耐心资本在航天领域里头尤为关键&quot;。</p>
+<p><strong>② 从讲美国故事到讲中国故事</strong>（135:52–136:21）：</p>
+<blockquote>&quot;我们过去二三十年还是更多在讲美国的故事，接下来可能在某一个时间点以后，我们要更多开始讲我们自己的故事了。……你在我关注的电池这个产业，或者说整个新能源产业里头，现在全世界哪个国家你能不讲中国故事？除非你不想干。&quot;</blockquote>
+<p>伊凡接了一句自己的观察：&quot;不管是我现在跑的 AI，还是上一次讲的半导体，其实现在基本上也都是在讲中国故事了。&quot;</p>
+<hr>
+<h2 id="03-commercial-space-14">四、关键概念与术语订正</h2>
+<div class="tw"><table><thead><tr><th>讲者口语</th><th>应为</th><th>说明</th></tr></thead><tbody><tr><td>常识已 / 常识仪 / 长时翼 / 长实</td><td><strong>长十乙</strong>（长征十号乙）</td><td>2026-07-10 首飞，首次发射即入轨＋网系回收</td></tr><tr><td>常识饼</td><td><strong>长十丙</strong></td><td>更长箭体、液氧甲烷</td></tr><tr><td>空插</td><td><strong>空叉（SpaceX）</strong></td><td>音译简称</td></tr><tr><td>009 / 烈英九</td><td><strong>猎鹰 9</strong></td><td>回收前半段弹道一致</td></tr><tr><td>网际 / 网细 / 往昔 / 网技</td><td><strong>网系回收</strong></td><td>海上平台钢缆捕获</td></tr><tr><td>城管十一</td><td><strong>快舟十一</strong></td><td>由导弹能力复制的固体火箭</td></tr><tr><td>蓝剑</td><td><strong>蓝箭航天</strong></td><td>着落点火差 0.3 秒，落在 40 米外</td></tr><tr><td>建源科技</td><td>疑为<strong>箭元科技</strong></td><td>做海上回收平台，用&quot;筷子&quot;式机械臂</td></tr><tr><td>广传国际</td><td><strong>广船国际</strong></td><td>回收平台建造方</td></tr><tr><td>孟舟</td><td><strong>梦舟</strong></td><td>新一代载人飞船</td></tr><tr><td>亚星</td><td><strong>澳星</strong></td><td>1992 年长二捆首飞紧急关机那次商业发射</td></tr><tr><td>礼矿</td><td><strong>锂矿</strong></td><td>期货公司盯的标的</td></tr><tr><td>摇一</td><td><strong>遥一</strong></td><td>火箭首飞状态编号</td></tr><tr><td>星亮 / 空插星链</td><td><strong>星链（Starlink）</strong></td><td>—</td></tr><tr><td>千三</td><td><strong>千帆星座</strong></td><td>与国网（GW）并列</td></tr></tbody></table></div>
+<p>新引入的分析工具：</p>
+<ul><li><strong>商业发射 / 商业火箭 / 商业航天</strong>三级拆解：判断一家公司到底在哪一环。</li><li><strong>&quot;复杂性转移&quot;</strong>：把难题留在箭上还是移到船上，是两种工程哲学。</li><li><strong>检查清单（checklist）</strong>：可复用火箭的复用能力，本质是清单能删到多短。</li><li><strong>产能利用率 &lt; 20% 的悖论</strong>：有制造能力，但没有需求——这是&quot;卡在闭环&quot;的定量表征。</li><li><strong>问号账本</strong>：探索者可以带一堆问号上天，后发者不行。</li><li><strong>数据三环节法则</strong>：产生 / 处理 / 应用，必须两个在天上，太空算力才成立。</li><li><strong>基础设施国营 + 应用民营</strong>：太空经济的分工模板。</li></ul>
+<hr>
+<h2 id="03-commercial-space-15">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>网系回收会不会成为主流</td><td><strong>不会</strong>。着陆腿仍是主流，因为它对发射场和着陆场要求低，商业公司&quot;船出海要进航、要发海事警告&quot;成本太高（28:00–28:30）</td></tr><tr><td>航班化发射</td><td>短期不可能。检查清单要从长删到短，且中国删得比美国更谨慎</td></tr><tr><td>发射能力提升路径</td><td>提升单工位周转率，不是增加工位数量；一个工位配三四艘船是可行方向</td></tr><tr><td>卫星制造</td><td><strong>最不用发愁的环节</strong>，已进入中国舒适区</td></tr><tr><td>火箭发动机</td><td>唯一明显差距，但&quot;仅限于是和 SpaceX 有差距，国际上仍是佼佼者&quot;</td></tr><tr><td>星链模式在中国</td><td><strong>跑不通</strong>；能做的是原有卫星通信场景的升级</td></tr><tr><td>星座组网</td><td>必须早打——频轨资源 + 6G 星地一体，是&quot;占坑&quot;</td></tr><tr><td>商业闭环</td><td>最稀缺的是运营端的付费方，不是运力</td></tr><tr><td>太空工厂</td><td><strong>3–5 年看到雏形</strong>；马斯克式轨道城市 50–70 年</td></tr><tr><td>太空算力</td><td>天上以推理为主；训练放天上不划算</td></tr><tr><td>中美之外</td><td>欧洲、日本&quot;基本躺了&quot;，只有中美还玩得起</td></tr><tr><td>中国公司讲 SpaceX 故事</td><td>可以讲，但&quot;听得人信吗&quot;——必须有跑通的商业变现</td></tr></tbody></table></div>
+<hr>
+<h2 id="03-commercial-space-16">六、未展开与留白</h2>
+<ol><li><strong>&quot;付费的冤大头&quot;到底是谁，没有答案</strong>。遥感端有政府与期货公司，通信端只有远洋/勘探/外航——<strong>规模够不够撑起星座</strong>，全场没有算这笔总账。</li><li><strong>GW 与千帆的具体进度、成本、失败率没有涉及</strong>。只提到&quot;一箭 10–18 颗&quot;和产能利用率。</li><li><strong>火箭发动机的差距没有量化</strong>。只说&quot;仅限于是和 SpaceX 有差距&quot;，没说推力、比冲、复用次数差多少。</li><li><strong>人才缺口的&quot;几十万&quot;被自己标为拍脑袋</strong>（37:45），没有可靠口径。</li><li><strong>太空算力的商业模式只给了边界，没给客户</strong>。谁为轨道数据中心付费（政府？月球任务？）没有回答。</li><li><strong>中国商业航天公司的上市进展只在 PPT 上带过</strong>（71:49），具体名单与节奏未展开。</li><li><strong>回收船的造价与量产时间表缺失</strong>。只说了&quot;老贵了、造得还慢&quot;，2024 立项到 2026 年 2 月演练。</li><li><strong>&quot;金融需要被再调试&quot;停留在呼吁</strong>。没有给出适配商业航天的具体估值方法或投资框架。</li></ol>
+<hr>
+<h2 id="03-commercial-space-17">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 01《AI 进化论》</strong>：第一讲的框架是&quot;算法—算力—数据—场景&quot;，四者缺一不可。这一讲里&quot;太空算力&quot;恰好是它的极端版本：<strong>能源不缺、散热要命、场景在天上</strong>——同一个框架，换到轨道上就不成立了。</li><li><strong>↔ 02《重建与引领：半导体》</strong>：&quot;补短板&quot;的思路在这里被追问了一次：卫星制造已经进入&quot;1→n&quot;的舒适区，但火箭发动机仍是&quot;心脏上的差距&quot;。两讲合起来是一条判断——<strong>中国的强项在工程化与规模化，弱项在仍然需要长周期试错的核心部件</strong>。</li><li><strong>↔ 05《AIDC 万亿新基建何时休》</strong>：地面数据中心受制于电力、散热、机柜；轨道数据中心受制于运力、散热、辐射效率。<strong>同一个&quot;木桶&quot;，短板换了位置。</strong> 这一讲已经给出了轨道版的答案：短板是星舰的百吨级运力。</li><li><strong>↔ 06《具身智能》</strong>：两讲都在讲&quot;上游热、下游冷&quot;。商业航天是&quot;上游（制造）已经跑通、下游（运营）找不到付费方&quot;；具身智能是&quot;上游（零部件）火、量产与场景冰&quot;。</li><li><strong>↔ 宏观与市场册 03《取次花丛且回顾》</strong>：陈鹏在那一讲里讲商业航天的买点（2025 年 10 月成交量枯竭、发射排期频密），尹路在这里讲的是同一件事的产业侧——<strong>一个从交易看拐点，一个从产能看拐点。</strong></li></ul>
+<hr>
+<h2 id="03-commercial-space-18">八、一句话记住这一讲</h2>
+<blockquote><strong>中国的商业航天已经不缺&quot;能把东西送上去&quot;的能力，缺的是&quot;送上去之后谁来按月付钱&quot;；而它真正的软肋不是发动机，是那个没法速成、也没人愿意出钱培养的人。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

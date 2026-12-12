@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tech &amp; Industry Notes · 系列总图</title>
+<style>
+:root{--bg:#0e1116;--bg2:#151a22;--card:#1b212b;--line:#2b3442;--ink:#e8edf4;--dim:#98a4b5;
+  --faint:#6b7787;--accent:#d9a441;--accent2:#7fa7c9;}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#1d2530 0%,var(--bg) 55%) no-repeat,var(--bg);
+  color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:56px 28px 90px}
+header{border-bottom:1px solid var(--line);padding-bottom:34px}
+.home{display:inline-block;margin-bottom:18px;font-size:12.5px;color:var(--faint);text-decoration:none;
+  border-bottom:1px solid transparent;font-family:-apple-system,"Segoe UI",sans-serif}
+.home:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.kicker{font-size:12px;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;margin-bottom:14px;
+  font-family:-apple-system,sans-serif}
+h1{font-size:clamp(28px,4.2vw,44px);line-height:1.28;margin:0 0 16px;font-weight:600}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{color:var(--dim);max-width:760px;font-size:15.5px;margin:0}
+.meta{margin-top:22px;display:flex;gap:26px;flex-wrap:wrap;font-size:13px;color:var(--faint);
+  font-family:-apple-system,sans-serif}
+.meta b{color:var(--ink);font-weight:600}
+section{margin-top:60px}
+h2{font-size:13px;letter-spacing:.26em;color:var(--accent2);font-weight:600;text-transform:uppercase;
+  font-family:-apple-system,sans-serif;margin:0 0 26px;display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.tl-row{display:grid;grid-template-columns:150px 1fr;gap:26px}
+.tl-date{text-align:right;padding:24px 24px 24px 0;font-family:-apple-system,sans-serif;font-size:12.5px;
+  color:var(--faint);border-right:1px solid var(--line);position:relative}
+.tl-date b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
+.tl-date::after{content:"";position:absolute;right:-5px;top:32px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--accent)}
+.tl-body{padding:20px 0 20px 6px}
+.tl-body h3{margin:0 0 6px;font-size:19.5px;font-weight:600}
+.tl-body h3 a{color:inherit;text-decoration:none;border:0}
+.tl-body h3 a:hover{color:var(--accent)}
+.tl-body .sub{color:var(--accent);font-size:13px;font-family:-apple-system,sans-serif;margin-bottom:8px}
+.tl-body p{margin:0;color:var(--dim);font-size:14.5px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tool .n{font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--faint);margin-bottom:10px}
+.tool h4{margin:0 0 8px;font-size:16.5px;font-weight:600;color:var(--accent)}
+.tool p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.72}
+.tool .use{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint)}
+.wires{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.wire{background:var(--card);border-left:2px solid var(--accent2);border-radius:0 4px 4px 0;padding:20px 22px}
+.wire h4{margin:0 0 8px;font-size:15.5px;font-weight:600;color:var(--accent2)}
+.wire p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.72}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:-apple-system,"Segoe UI",sans-serif}
+th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);color:var(--faint);
+  font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+td{padding:11px 12px;border-bottom:1px solid #212832;color:var(--dim);vertical-align:top}
+td:first-child{color:var(--ink)}
+tr:hover td{background:#181e27}
+.concl{background:linear-gradient(135deg,#1b212b,#151a22);border:1px solid var(--line);border-radius:5px;padding:32px 34px}
+.concl ol{margin:0;padding-left:22px}
+.concl li{margin-bottom:14px;font-size:15px;color:var(--dim);line-height:1.8}
+.concl li:last-child{margin-bottom:0}
+.concl b{color:var(--ink)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.file{display:block;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:4px;
+  text-decoration:none;color:inherit;transition:.18s}
+.file:hover{border-color:var(--accent);transform:translateY(-2px)}
+.file .fn{font-size:14px;margin-bottom:4px}
+.file .fd{font-size:12px;color:var(--faint);font-family:-apple-system,sans-serif}
+footer{margin-top:76px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--faint);
+  font-family:-apple-system,sans-serif;line-height:1.8}
+@media(max-width:760px){.tools{grid-template-columns:1fr}.tl-row{grid-template-columns:1fr;gap:0}
+  .tl-date{text-align:left;border-right:none;border-bottom:1px solid var(--line);padding:16px 0 10px}
+  .tl-date::after{display:none}.wrap{padding:36px 18px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="home" href="../../首页.html">← 全部专题</a>
+  <div class="kicker">Trend Circle 2026 · New Tech / New Industry</div>
+  <h1>新技术新产业 · <em>六讲</em>笔记</h1>
+  <p class="lede">这一册换了一种讲法：由科技记者出身的伊凡搭框架、提问，由产业一线的人给判断。六讲连起来，是一条从「算法」到「算力」再到「物理世界」的落地路径。</p>
+  <div class="meta">
+    <span>讲者 <b>伊凡 × 王志总 · 尹路</b></span>
+    <span>讲次 <b>6</b></span>
+    <span>跨度 <b>2026-05 → 2026-11</b></span>
+  </div>
+</header>
+<section><h2>讲次时间轴</h2><div class="tl-row">
+  <div class="tl-date"><b>01</b>2026-05-07</div>
+  <div class="tl-body">
+    <h3><a href="lectures/01-ai-evolution.html">AI 进化论</a></h3>
+    <div class="sub">2026-05-07 · 四次浪潮</div>
+    <p>七十年三次倒在场景，第四次拼图终于齐了</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>02</b>2026-06-09</div>
+  <div class="tl-body">
+    <h3><a href="lectures/02-semiconductors.html">重建与引领：半导体</a></h3>
+    <div class="sub">2026-06-09 · 对谈</div>
+    <p>从补链到并跑：设备、系统级定律与推理大年</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>03</b>2026-07-14</div>
+  <div class="tl-body">
+    <h3><a href="lectures/03-commercial-space.html">商业航天：雄心与软肋</a></h3>
+    <div class="sub">2026-07-14 · 对谈</div>
+    <p>饭桌上打听到的航天产业链真相</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>04</b>2026-08-18</div>
+  <div class="tl-body">
+    <h3><a href="lectures/04-waic-ai.html">十万平米 WAIC 背后</a></h3>
+    <div class="sub">2026-08-18 · AI 的关键变化</div>
+    <p>两年看 AI，最关键的变化是什么</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>05</b>2026-09-22</div>
+  <div class="tl-body">
+    <h3><a href="lectures/05-aidc.html">AIDC 万亿新基建何时休</a></h3>
+    <div class="sub">2026-09-22 · 算力基建</div>
+    <p>全球建、谁在建、还能建多久</p>
+  </div>
+</div><div class="tl-row">
+  <div class="tl-date"><b>06</b>2026-11-17</div>
+  <div class="tl-body">
+    <h3><a href="lectures/06-embodied-ai.html">具身智能：火与冰</a></h3>
+    <div class="sub">2026-11-17 · 具身智能</div>
+    <p>火从哪来，冰在哪一层</p>
+  </div>
+</div></section>
+<section><h2>反复出现的四个判断轴</h2><div class="tools"><div class="tool"><div class="n">01</div><h4>场景决定浪潮生死</h4>
+      <p>算法突破牵引，算力与数据跟上，最后仍受制于场景；场景打不开，浪潮必熄火。</p><div class="use">AI 三次寒冬；CV 四小龙的规模化困境</div></div><div class="tool"><div class="n">02</div><h4>系统性能而非单点性能</h4>
+      <p>算力时代比的不是单卡参数，而是整系统的 token 性价比。</p><div class="use">华为系统级定律；万卡集群当一卡用</div></div><div class="tool"><div class="n">03</div><h4>不断变大的木桶</h4>
+      <p>算力短板一轮轮上移：GPU → 存储 → 互联 → 散热 → 供电 → 基板。</p><div class="use">光模块、液冷、800V、玻璃基板、CPO</div></div><div class="tool"><div class="n">04</div><h4>中国的场景与供应链</h4>
+      <p>算力总量不占优，但算力利用率、工程化、端侧与工业场景、量产供应链是优势。</p><div class="use">弹性算力、迭代速度、机器人量产</div></div></div></section><section><h2>六讲之间如何呼应</h2><div class="wires"><div class="wire"><h4>① 01 → 02：从「卡脖子在算力」到「卡不住了」</h4><p>第一讲把算力定为最大瓶颈；第二讲给出产业答案——全链条覆盖 + 系统级绕行，结论是「会慢一点，但卡不住」。</p></div><div class="wire"><h4>② 02 → 05：木桶理论落到 AIDC 账本</h4><p>半导体一讲的「木桶短板上移」，在 AIDC 一讲变成具体的电力、机柜、光模块与利用率账本。</p></div><div class="wire"><h4>③ 03 ↔ 06：两条硬科技的不同成熟度</h4><p>商业航天是「雄心与软肋」，具身智能是「火与冰」——一个受制于发射与成本，一个受制于数据与场景，但都卡在「能不能量产、能不能算过账」。</p></div><div class="wire"><h4>④ 04：把两年变化收成一个判断</h4><p>WAIC 一讲不复述展品，而是回答「这两年看 AI 最关键的变化是什么」，是整册的期中总结。</p></div></div></section><section><h2>时间判断与预测</h2><table><thead><tr><th>主题</th><th>判断</th></tr></thead><tbody><tr><td>AI 应用层</td><td>这一次可能真的突破（前三次都卡在场景）</td></tr><tr><td>中国半导体</td><td>确定性已确立，设备国产化率 55%+，部分环节超 60%</td></tr><tr><td>华为</td><td>2031 年目标等效 1.4nm（系统级中和）</td></tr><tr><td>推理</td><td>长期需求远大于训练，路线多元化、半定制</td></tr><tr><td>算力基建</td><td>短板持续上移：玻璃基板、CPO、SiC/GaN</td></tr><tr><td>具身智能</td><td>火在上游，冰在量产与场景</td></tr></tbody></table></section><section><h2>共同结论</h2><div class="concl"><ol><li><b>先看场景，再看技术。</b>技术再强，没有场景就是寒冬。</li><li><b>单点被卡，就换战场。</b>从几何微缩换到时间效率，从单卡换到集群。</li><li><b>短板会一直往上移。</b>木桶越大，越要盯住下一块短板。</li><li><b>中国的优势在最后一公里。</b>场景、供应链、迭代速度，是算力之外的另一条护城河。</li></ol></div></section><section><h2>文件清单</h2><div class="files"><a class="file" href="index.html"><div class="fn">index.html</div><div class="fd">本页 · 系列总图</div></a><a class="file" href="README.html"><div class="fn">README.html</div><div class="fd">总纲 · 方法论与接点</div></a><a class="file" href="lectures/01-ai-evolution.html"><div class="fn">01 · AI 进化论</div><div class="fd">2026-05-07</div></a><a class="file" href="lectures/02-semiconductors.html"><div class="fn">02 · 重建与引领：半导体</div><div class="fd">2026-06-09</div></a><a class="file" href="lectures/03-commercial-space.html"><div class="fn">03 · 商业航天：雄心与软肋</div><div class="fd">2026-07-14</div></a><a class="file" href="lectures/04-waic-ai.html"><div class="fn">04 · 十万平米 WAIC 背后</div><div class="fd">2026-08-18</div></a><a class="file" href="lectures/05-aidc.html"><div class="fn">05 · AIDC 万亿新基建何时休</div><div class="fd">2026-09-22</div></a><a class="file" href="lectures/06-embodied-ai.html"><div class="fn">06 · 具身智能：火与冰</div><div class="fd">2026-11-17</div></a></div></section>
+<footer>全部内容来自本地视频的离线语音转写（faster-whisper large-v3），未上传任何音视频到第三方服务。讲者口语中的同音异形错误已对可确定术语做校正；时间戳为视频播放时间，可用于回看核对。本笔记记录讲者观点与论证结构，不代表整理者立场。</footer>
+</div>
+</body>
+</html>

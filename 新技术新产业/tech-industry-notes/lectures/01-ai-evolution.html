@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 · AI 进化论：四次浪潮与这一轮的&amp;quot;不一样&amp;quot; · Tech &amp; Industry Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>01 AI 进化论</span>
+  <span class="nav"><a class="off" href="#">← 上一讲</a><a href="02-semiconductors.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="01-ai-evolution-1">01 · AI 进化论：四次浪潮与这一轮的&quot;不一样&quot;</h1>
+<blockquote>日期：2026-05-07　|　时长：约 130 分钟　|　讲者：伊凡（清华大学新闻学院，十余年科技产业跟踪，本册常驻主讲） 系列位置：新技术新产业方向的第一讲。不谈个股，先把&quot;AI 是怎么走到今天&quot;的谱系铺开，为后面的半导体、商业航天、AIDC、具身智能提供坐标系。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#01-ai-evolution-2">一、讲座定位：一次&quot;统一认知&quot;的科普课</a></li><li><a href="#01-ai-evolution-3">二、核心命题</a></li><li><a href="#01-ai-evolution-4">三、论证主线（带时间戳）</a></li><li><a href="#01-ai-evolution-17">四、关键概念与说法</a></li><li><a href="#01-ai-evolution-18">五、讲者的判断与预测</a></li><li><a href="#01-ai-evolution-19">六、未展开与留白</a></li><li><a href="#01-ai-evolution-20">七、与其他讲次的接点</a></li><li><a href="#01-ai-evolution-21">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="01-ai-evolution-2">一、讲座定位：一次&quot;统一认知&quot;的科普课</h2>
+<p>讲者自述这十年&quot;见证了很多公司从 0 到独角兽再到上市，又在大模型时代见证一批 AI 原生公司的成长&quot;。这一讲的任务不是推荐标的，而是回答三个问题：</p>
+<ol><li>今天的大模型真的通往 AGI 吗？</li><li>为什么第四次浪潮和前面三次不一样？</li><li>它对社会、对职业、对中美竞争意味着什么？</li></ol>
+<hr>
+<h2 id="01-ai-evolution-3">二、核心命题</h2>
+<ol><li><strong>AI 七十年只做&quot;专用 AI&quot;，这一次才看到&quot;通用 AI&quot;的曙光</strong>——前三次浪潮都倒在同一个地方：<strong>场景与规模化商业</strong>。</li><li><strong>一条贯穿七十年的铁律</strong>：基础算法突破牵引 → 算力与数据跟上 → 三者共同推动产业 → 最后受制于场景应用；场景打不开，浪潮就熄火。</li><li><strong>第四次浪潮的拼图第一次全部齐了</strong>：Transformer 带来并行计算、算力与数据就位、场景同时爆发。</li><li><strong>这是人类第一次&quot;计算革命&quot;而非&quot;通信革命&quot;</strong>（红杉 2026 的观点）：过去六十年解决&quot;信息如何分发&quot;，这一次解决&quot;信息如何被处理&quot;，所以节奏更快、不确定性更高。</li><li><strong>中国的优势不在算力总量，而在算力利用率、工程化、供应链与场景落地的 1→100</strong>。</li><li><strong>中国最大的卡脖子仍是算力</strong>，且&quot;美国卡的是我们的未来&quot;——你追到哪儿，他才松到哪儿。</li></ol>
+<hr>
+<h2 id="01-ai-evolution-4">三、论证主线（带时间戳）</h2>
+<h3 id="01-ai-evolution-5">3.1 先把概念对齐（00:06–00:11）</h3>
+<ul><li><strong>1950 图灵测试</strong>、<strong>1956 达特茅斯会议</strong>确立 AI 学科——这个概念已经存在 70 年，不是新东西。</li><li>AI 的四项核心能力，对应人类认知过程：<strong>感知 → 学习 → 推理 → 决策</strong>。</li><li>关键区分：<strong>专用 AI vs 通用 AI</strong>。过去七十年全是专用 AI（下棋的不会写文章），换个任务就要重搭一套代码，人力、时间、金钱成本巨大——这是 2015 年那一波没能起来的根本原因。</li><li><strong>AGI 的五个特征</strong>（讲者做了&quot;人话翻译&quot;）：通用性、创造力与适应力、知识迁移、资源创造力（可在虚拟世界做无数次实验，AI for Science 已在用）、对自身局限的认知。</li><li>现状判断：<strong>大概在 L2 与 L3 之间</strong>，&quot;有前进，但离真正的 AGI 还很远&quot;。</li></ul>
+<h3 id="01-ai-evolution-6">3.2 四年的财富曲线（00:12–00:15）</h3>
+<div class="tw"><table><thead><tr><th>时间</th><th>事件</th><th>意义</th></tr></thead><tbody><tr><td>2022</td><td>ChatGPT：<strong>5 天破百万、2 个月破 1 亿用户</strong></td><td>人类史上增长最快的消费级产品（TikTok 用 9 个月、Instagram 用 1 年半）</td></tr><tr><td>2023</td><td>GPT-4</td><td>多模态爆发：看图、写码、复杂推理、生成视频</td></tr><tr><td>2025</td><td>中国开源模型崛起（转写作&quot;Tipsic&quot;）</td><td>证明&quot;不是只有硅谷有卡有钱的巨头才能玩&quot;，中国公司用&quot;聪明的穷家富路&quot;追上来了</td></tr><tr><td>2026 年初</td><td>多智能体协作产品出圈（转写作&quot;Open Cloud/龙虾&quot;）</td><td>讲者称之为&quot;一次 AI 的全民开智&quot;</td></tr></tbody></table></div>
+<p>同期财富：<strong>英伟达四年从 5000 亿美元到 4.82 万亿美元（近 10 倍）</strong>；OpenAI 估值 8000 多亿；Anthropic 突破万亿、反超 OpenAI；<strong>2025 年全球 AI 投资 3000 多亿美元，超过过去十年总和</strong>（IDC）。</p>
+<blockquote>讲者的判断：<strong>AI 已经不是&quot;解决特定问题的技术&quot;，而是像电力一样的基础设施。</strong></blockquote>
+<h3 id="01-ai-evolution-7">3.3 铁律与三次浪潮（00:16–00:26）★</h3>
+<p><strong>铁律</strong>：算法突破牵引 → 算力与数据新需求 → 三者共同推动 → 受制于场景应用；场景打不开 → 熄火。</p>
+<div class="tw"><table><thead><tr><th>浪潮</th><th>年代</th><th>路线</th><th>标志</th><th>死因</th></tr></thead><tbody><tr><td>第一次</td><td>1950s–70s</td><td>符号主义：把逻辑规则写成代码</td><td>图灵测试、达特茅斯、<strong>1958 年感知机（5 吨重、占满一间房）</strong></td><td>理论局限 + 算力不足，政府削减资助 → 第一次寒冬</td></tr><tr><td>第二次</td><td>1980s</td><td>专家系统：把专家知识一条条写进去</td><td>化学分析专家系统；Hinton 反向传播、LeCun 卷积神经网络</td><td>规则一多就互相冲突、维护成本指数上升、只能用于特定场景、技术复利低 → 1987 第二次寒冬，低迷几十年</td></tr><tr><td>第三次</td><td>2012–2016</td><td>深度学习：让机器自己找规律</td><td>李飞飞 ImageNet；Hinton 团队用 GPU 训练 AlexNet，<strong>比 CPU 快 1000 倍</strong>；2016 AlphaGo 胜李世石</td><td><strong>场景拓展有限</strong>：只落在人脸识别、安防、推荐算法</td></tr></tbody></table></div>
+<p>第三次浪潮的教训被讲者讲得很具体：<strong>CV 四小龙</strong>（依图、旷视、商汤、云从）当年是&quot;当红炸子鸡&quot;；2016 年他采访依图时，公司已有 700 多人，极度信仰技术创新。但联合创始人后来复盘：<strong>&quot;十年做了很多技术创新，始终没解决规模化商业的问题&quot;</strong>——四小龙都没解决。依图 2021 年 IPO 撤回，随后现金流危机。</p>
+<figure class="fig"><img src="../figs/t01-three-waves.jpg" alt="图｜AI 浪潮的铁律：算法 → 算力 → 数据 → 场景应用" loading="lazy"><figcaption>图｜AI 浪潮的铁律：算法 → 算力 → 数据 → 场景应用</figcaption></figure>
+<h3 id="01-ai-evolution-8">3.4 第四次为什么不一样：Transformer（00:26–00:32）★</h3>
+<ul><li><strong>传统算法像流水线</strong>：第一道工序没走完，不能同时生产另一个产品。</li><li><strong>Transformer 像同时开一千条生产线</strong>：可并行处理不同任务，这就是它&quot;特别不一样&quot;的地方。</li><li>一个具体对照：依图 2019 年做 AI 医疗，投入大团队、长时间才达到<strong>初级医生水平</strong>；ChatGPT 出来之后&quot;全部洗牌，原来的技术不成立&quot;。同类任务今天&quot;一天就可以解决&quot;。</li><li><strong>生产力范式变革</strong>：编程、医疗、法律、客服、教育——&quot;几乎所有封装知识的工作，AI 都可以改造和参与&quot;。</li><li><strong>红杉 2026 年大会的洞察</strong>（讲者很认同）：过去 60 年的技术浪潮都是<strong>通信革命</strong>（半导体、计算机、互联网、移动互联网，本质是&quot;信息如何分发&quot;，基础设施相对稳定、路线确定后可按部就班）；<strong>第四次是计算革命</strong>（&quot;信息如何被处理&quot;），技术以更快速度前进，创业者和投资者&quot;必须时刻调整姿态，否则很容易摔倒&quot;。</li><li>一个侧写：他跟一些 AI 投资人聊，大家共同的感受是&quot;看不清未来&quot;——<strong>&quot;所以很多投资机构开始做媒体，通过媒体告诉大众他们投的东西可能是未来。&quot;</strong></li></ul>
+<figure class="fig"><img src="../figs/t01-transformer.jpg" alt="图｜第四次浪潮为何不同？Transformer 改变生产力" loading="lazy"><figcaption>图｜第四次浪潮为何不同？Transformer 改变生产力</figcaption></figure>
+<h3 id="01-ai-evolution-9">3.5 第一次分野：百模大战 → 六家（00:32–00:35）</h3>
+<p>2022–2023 上半年，中国一度出现上百个大模型；一年半内迅速分野：</p>
+<div class="tw"><table><thead><tr><th>玩家</th><th>现状</th></tr></thead><tbody><tr><td>智谱</td><td>已上市，上市后涨 600 多</td></tr><tr><td>MiniMax</td><td>已上市，涨幅一度 700% 多</td></tr><tr><td>月之暗面（Kimi）</td><td>完成百亿级融资，未来可能上市</td></tr><tr><td>百川</td><td>通用模型走不下去，转向医疗垂类</td></tr><tr><td>零一万物</td><td>&quot;现在大家都没有听到他的声音了&quot;</td></tr><tr><td>另一家</td><td>也在评估 IPO</td></tr></tbody></table></div>
+<blockquote>结论：<strong>大模型是&quot;大厂的游戏&quot;</strong>——有数据、有钱买卡、有算力。</blockquote>
+<h3 id="01-ai-evolution-10">3.6 第二次分野：DeepSeek 与&quot;穷家富路&quot;（00:35–00:41）★</h3>
+<ul><li><strong>成本对比</strong>：DeepSeek R1 全部投入约 <strong>600 万美元</strong>；GPT-4 约 <strong>1 亿美元</strong>——&quot;只有 1/17&quot;。</li><li><strong>技术关键：MoE（专家混合模型）</strong>。传统大模型像&quot;全能员工&quot;，回答任何问题都要&quot;所有脑细胞都工作一遍&quot;；MoE 像&quot;机构里有很多专家&quot;，问法律调法律专家、问医学调医学专家。<strong>每次只激活约 370 亿参数，用 10% 的算力达到 100% 的性能</strong>。</li><li>有意思的细节：MoE 架构十几二十年前就有，&quot;只是没人想到这么用&quot;——&quot;有点像小孩子不信邪&quot;；而 DeepSeek 并不缺卡，是&quot;买了很多卡、做了很多尝试，最后 MoE 跑出来了&quot;。</li><li>市场反应：<strong>发布当天英伟达股价跌 12%–17%</strong>。</li><li><strong>V4 值得关注的几点</strong>：①百万 token 长上下文的降成本（传统注意力机制文本越长计算量与显存压力越吓人，DeepSeek 用&quot;分层阅读&quot;解决）；②架构创新，<strong>与华为昇腾 950 适配</strong>。讲者特意澄清：<strong>适配国产芯片不等于完全摆脱 GPU</strong>，公开资料没有明说。</li><li>一个被忽略的事实：<strong>不少硅谷公司也在用 DeepSeek</strong>——因为开源、因为便宜，&quot;有一些任务你不需要那么牛的模型，这是一笔成本账&quot;。</li></ul>
+<h3 id="01-ai-evolution-11">3.7 第三次分野：Agent 2.0，从&quot;加壳&quot;到&quot;交付结果&quot;（00:41–00:48）</h3>
+<ul><li><strong>AI 应用 1.0</strong>：在现有软件上加一层 AI 外壳，解决一个&quot;比较薄的需求&quot;。</li><li><strong>AI 应用 2.0</strong>（多智能体协作）：强调<strong>结果交付</strong>——不是解决某个环节，而是直接给你一套东西。</li><li>案例 GEO（大模型问答中的品牌露出）：早期只做&quot;露出&quot;，后来转向&quot;帮你把货卖出去&quot;。</li><li>讲者补了一层观察：<strong>为人类设计的 AI 和为智能体设计的 AI 不同</strong>——人通过手机交互；智能体之间用代码直接联动硬件与物理世界。</li><li><strong>红杉的定义</strong>：&quot;AGI 在商业层面已经实现了&quot;——只要派一个 agent 去完成某项工作，它能从失败中恢复、一直工作到完成，商业意义上就够了（例：AI 软件工程师自己写码、debug、测试、部署）。</li><li><strong>市场规模</strong>：过去云软件市场 3500–6500 亿美元（云占 4000 亿）；<strong>AI 服务市场是 10 万亿美元的机会</strong>——法律服务 4000 亿，医疗、金融、咨询、教育各是万亿级，&quot;一切都可以被重新改造一遍&quot;。</li></ul>
+<h3 id="01-ai-evolution-12">3.8 五层蛋糕：钱在哪里（00:49–00:59）</h3>
+<div class="tw"><table><thead><tr><th>层</th><th>内容</th><th>讲者的观察</th></tr></thead><tbody><tr><td>① 能源</td><td>电力、可控核聚变</td><td>去年起聚变领域多次巨额融资；业内认为商业化或可提前到 2027–2030；国内新环聚能、新奥在扩融</td></tr><tr><td>② 芯片</td><td>电芯片、<strong>光计算</strong>、量子</td><td>光计算在港股暴涨（&quot;为未来买单&quot;：速度更快、功耗更低）；量子计算两年前&quot;快融不到钱、被说是骗子&quot;，如今估值极高</td></tr><tr><td>③ 基础设施</td><td>数据中心、云、光模块、光互联、异构计算</td><td>光模块去年起暴涨；异构计算跑出创业公司；中美技术差距最小的一层</td></tr><tr><td>④ 模型</td><td>Anthropic（1.2 万亿，超 OpenAI）、国内头部、世界模型、视频生成</td><td>头部已分野，竞争极激烈</td></tr><tr><td>⑤ 应用</td><td>垂类、AI for Science、具身智能</td><td>创业公司机会最大的一层</td></tr></tbody></table></div>
+<p><strong>英伟达为什么是&quot;算力时代的苹果&quot;</strong>：</p>
+<ul><li>不只卖 GPU，还有 <strong>CUDA 生态</strong>（&quot;在 CUDA 生态下你只能用中文写作，换语言迁移成本极高&quot;）、软件库、开发工具、算力与云服务；</li><li>讲者的说法：<strong>&quot;英伟达正在封装世界&quot;</strong>，封装越深，护城河越宽；</li><li>挑战者：Google TPU、华为（&quot;跟地缘政治有一定关系&quot;）；&quot;只要 AI 需求在、浪潮不熄火，英伟达还会往前&quot;。</li></ul>
+<figure class="fig"><img src="../figs/t01-five-layer.jpg" alt="图｜AI 时代的完整价值链（黄仁勋五层蛋糕）" loading="lazy"><figcaption>图｜AI 时代的完整价值链（黄仁勋五层蛋糕）</figcaption></figure>
+<h3 id="01-ai-evolution-13">3.9 应用层的钱与五个样本（00:59–01:09）</h3>
+<ul><li><strong>垂类顺序</strong>：销售最先被改造 → 医疗 → 法律 → 人力招聘；<strong>AI for Science 在 2025 下半年起火</strong>，因为&quot;应用层效果有限，而 AI for Science 是 AI 复利最大的领域&quot;（聚变实验模拟、制药、化学材料、蛋白质）。</li><li><strong>YC demo day 的方向变化</strong>（23 冬、23 春、25 冬、25 春）：AI 公司逐渐往<strong>垂类</strong>靠——&quot;水平通用 AI（如 Manus、豆包）最后是大厂的游戏，深度垂类场景大厂不太会碰&quot;。</li><li>美国垂类分得更细：给牙医诊所做诊前分析、给建筑行业做 AI 工具。</li><li>五个样本：</li></ul>
+<div class="tw"><table><thead><tr><th>公司</th><th>做的事</th><th>数据</th></tr></thead><tbody><tr><td>Turing</td><td>从程序员招聘转为<strong>卖数据/标注</strong></td><td>估值 22 亿美元，已盈利</td></tr><tr><td>Mercer</td><td>AI 招聘与 AI 面试官</td><td>创始人辍学创业，估值 100 亿美元</td></tr><tr><td>Body AI</td><td><strong>agent-to-agent 创投对接</strong>（先与投资人聊 15 分钟生成分身，再让两个 agent 谈）</td><td>有投资人反馈&quot;它对项目的理解比我还深&quot;</td></tr><tr><td>Cruley</td><td>会议助手，实时在屏幕上给你答案提示</td><td>哥大辍学生，被当&quot;作弊工具&quot;，仍拿到 2000 多万美元</td></tr><tr><td>一家智能床垫公司</td><td>AI 原生硬件</td><td>讲者写的分析文&quot;爆了&quot;</td></tr></tbody></table></div>
+<h3 id="01-ai-evolution-14">3.10 中美对比：差距与优势（01:09–01:23）★</h3>
+<p><strong>差距（硬件与资本）</strong></p>
+<div class="tw"><table><thead><tr><th>指标</th><th>美国</th><th>中国</th></tr></thead><tbody><tr><td>数据中心数量</td><td>5000 多个</td><td><strong>449 个</strong>（约 1/12）</td></tr><tr><td>AI 资本投入</td><td>2000 多亿美元</td><td>100 多亿美元（未含政府引导基金）</td></tr><tr><td>算力利用率</td><td>约 11%</td><td><strong>55.2%</strong></td></tr></tbody></table></div>
+<p>（中国另有大量政府数据中心闲置、利用率不高的问题。）</p>
+<p><strong>中国的六个优势</strong></p>
+<ol><li><strong>算力利用率与工程优化</strong>：一家做&quot;弹性算力&quot;的 AI Infra 公司，把波峰波谷的闲置算力调度给视频、图像生成客户，<strong>成本只有美国对标公司的 1/10</strong>；</li><li><strong>Token 与电力出海</strong>：中国电价便宜很多，模型与 token 已实际出海到美国；</li><li><strong>技术差距在缩小</strong>：斯坦福 AI 指数报告显示中美顶尖模型性能差距逐渐收窄；</li><li><strong>1→100 的场景落地</strong>：应用场景远比美国丰富，中国应用公司正在出海；</li><li><strong>供应链红利</strong>：大疆迭代周期两周，美国 Lily 要来中国组织供应链、一个月才能迭代；一家加拿大机械臂公司也要跑到珠三角做产品；<strong>&quot;世界工厂让迭代速度差出数倍&quot;</strong>；</li><li><strong>产品经理与工程师红利 + 软硬件结合能力</strong>：中国有极强的产品经理土壤（硅谷也认可）；华为昇腾适配 DeepSeek 是软硬协同的例子；<strong>&quot;美国不太可能出现这种算法或软件架构的创新，因为它从来没有缺过算力&quot;</strong>；再加上&quot;卷&quot;——硅谷已 996，欧洲 Lovable 的 CEO 说他们为跑赢中国企业决定实行 007。</li></ol>
+<figure class="fig"><img src="../figs/t01-china-us.jpg" alt="图｜能效比较：为什么私营经济只搞 M1、训练成本差 3 倍" loading="lazy"><figcaption>图｜能效比较：为什么私营经济只搞 M1、训练成本差 3 倍</figcaption></figure>
+<h3 id="01-ai-evolution-15">3.11 职业替代：这一轮替代的是&quot;知识性从业者&quot;（01:23–01:29）</h3>
+<p>Anthropic 的报告把职业替代风险分四层：</p>
+<ul><li><strong>高</strong>：AI 客服（最早成熟）、程序员（中低层编程&quot;一定会被替代&quot;）、平面设计师（已有公司裁撤岗位；AI 视频批量生产正在冲击短剧行业）；</li><li><strong>中</strong>：初级写作、初级投资分析报告（不少投资人已用 AI 生成）；</li><li><strong>低</strong>：体力劳动、护理、艺术家、科学家、决策者；</li><li>讲者补充了一个报告没写的维度：<strong>&quot;连接的能力&quot;</strong>——记者的写稿可能被取代，但日常的连接、交流、采访&quot;AI 目前还取代不了&quot;。</li><li><strong>OPC（一人公司）</strong>：已有 1–5 人的公司做到上亿美元 ARR，&quot;一个人指挥十几个 agent（销售、财务、人力）&quot;；以色列一家做 AI for 售前的 5 人公司即达上亿美元 ARR。</li><li>讲者的态度：&quot;不需要恐慌&quot;——工业革命时期也有同样的恐慌；中国公司更激进，有的把&quot;用了多少 token、用 AI 做了多少设计&quot;写进考核。</li></ul>
+<h3 id="01-ai-evolution-16">3.12 政策与产业侧（01:31–01:34）</h3>
+<ul><li>3 月政府工作报告专门提&quot;<strong>人工智能+</strong>&quot;；9 月发改委的 AI 计划被讲者称为&quot;<strong>国家意志的体现</strong>&quot;；AI+教育、AI+金融、AI+医疗、AI+制造均已写进政策。</li><li>一个具体案例：某钢厂&quot;<strong>光包热修</strong>&quot;岗位，高温高危、随机性极强、过去自动化做不了；这一轮有公司把<strong>老工人的经验 AI 化、数据结构化</strong>，做出自动热修机器人。</li></ul>
+<hr>
+<h2 id="01-ai-evolution-17">四、关键概念与说法</h2>
+<div class="tw"><table><thead><tr><th>概念</th><th>含义</th></tr></thead><tbody><tr><td><strong>专用 AI / 通用 AI</strong></td><td>前者一个任务一套系统，后者一套模型多任务——第四次浪潮的分水岭</td></tr><tr><td><strong>铁律（算法—算力—数据—场景）</strong></td><td>场景打不开，浪潮必熄火</td></tr><tr><td><strong>Transformer 的&quot;一千条生产线&quot;</strong></td><td>从串行流水线到并行计算，是这一轮的生产力范式变革</td></tr><tr><td><strong>计算革命 vs 通信革命</strong></td><td>前者解决&quot;信息如何处理&quot;，后者解决&quot;信息如何分发&quot;</td></tr><tr><td><strong>MoE（专家混合）</strong></td><td>只激活部分参数，用 10% 算力换 100% 性能</td></tr><tr><td><strong>穷家富路</strong></td><td>算力不占优时靠架构与工程优化追赶</td></tr><tr><td><strong>五层蛋糕</strong></td><td>能源 → 芯片 → 基础设施 → 模型 → 应用</td></tr><tr><td><strong>OPC</strong></td><td>一人/数人公司，靠 agent 完成全流程</td></tr><tr><td><strong>弹性的算力</strong></td><td>把闲置算力调度给波峰客户，成本可降到 1/10</td></tr><tr><td><strong>卡&quot;未来&quot;而非&quot;现在&quot;</strong></td><td>美国的技术管制逻辑：你追到哪，他才松到哪</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-ai-evolution-18">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>判断</th><th>依据</th></tr></thead><tbody><tr><td>应用层这次可能真的突破</td><td>前三次都卡在场景，这一次&quot;绷住了&quot;</td></tr><tr><td>中低层编程、平面设计替代已明确</td><td>已在发生裁员与岗位裁撤</td></tr><tr><td>中国最大卡脖子仍是算力，需 3–5 年持续投入</td><td>中芯用 DUV 只能做到 7–10nm；大基金一年投入不如英特尔一年研发</td></tr><tr><td>光计算 / 量子 / 核聚变是&quot;换道&quot;的可能</td><td>二级市场已为未来买单</td></tr><tr><td>今年是 AI 与机器人公司的上市大年</td><td>多家在交表，视频模型公司排队</td></tr><tr><td>中国 AI 的 2C 爆款要看大厂</td><td>字节最猛、腾讯&quot;克制的雄心&quot;（有微信即大爆）</td></tr><tr><td>未来不会出现&quot;超级硬件&quot;，而是分散的硬件互联</td><td>眼镜、戒指、可穿戴，&quot;AI 硬件在拆手机&quot;</td></tr><tr><td>中美初创代差从 1 年缩到约半年</td><td>中国 1→100 的复制与迭代能力</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-ai-evolution-19">六、未展开与留白</h2>
+<ul><li>芯片、半导体产业链只作为&quot;卡脖子&quot;点到，交由下一讲《重建与引领》展开；</li><li>商业航天、AIDC、具身智能各自独立成讲；</li><li>具体标的与买卖点不讲（&quot;这不是紧贴资本市场的课&quot;）；</li><li>视频生成&quot;长视频的 ChatGPT 时刻&quot;尚未出现，讲者预判&quot;会很快&quot;。</li></ul>
+<hr>
+<h2 id="01-ai-evolution-20">七、与其他讲次的接点</h2>
+<div class="tw"><table><thead><tr><th>接点</th><th>内容</th></tr></thead><tbody><tr><td>→ 本册 02 半导体</td><td>本讲把&quot;卡脖子在算力&quot;作为结论，下一讲正面回答&quot;确定性从哪来&quot;</td></tr><tr><td>→ 本册 05 AIDC</td><td>五层蛋糕的&quot;基础设施层&quot;被单独摊开算账</td></tr><tr><td>→ 本册 06 具身智能</td><td>应用层里的&quot;物理 AI&quot;独立成讲</td></tr><tr><td>→ 政策与理论 01</td><td>同一时间窗口，子彤在讲&quot;人工智能+&quot;写入十五五，与本讲的政策段互为印证</td></tr><tr><td>→ 宏观与市场 01</td><td>陈鹏说&quot;算力是最重要的基础设施&quot;，本讲用产业语言给出了同一判断</td></tr></tbody></table></div>
+<hr>
+<h2 id="01-ai-evolution-21">八、一句话记住这一讲</h2>
+<blockquote><strong>七十年里 AI 三次倒在同一个地方——没有场景；这一次 Transformer 把&quot;生产线&quot;从一条变成一千条，于是场景第一次跟上了算法，浪潮才真正立住。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

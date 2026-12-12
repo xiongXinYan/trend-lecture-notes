@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 · 具身智能：火与冰 · Tech &amp; Industry Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>06 具身智能：火与冰</span>
+  <span class="nav"><a href="05-aidc.html">← 上一讲</a><a class="off" href="#">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="06-embodied-ai-1">06 · 具身智能：火与冰</h1>
+<blockquote>日期：2026-11-17　|　时长：约 128 分钟　|　讲者：伊凡（主持 / 框架）× 王志总（一级市场投资视角） 系列位置：这一讲是整册的收尾，也是六讲里唯一把镜头对准&quot;物理世界&quot;的一讲。它接 05《AIDC》的算力线，但问的是另一件事：<strong>当智能离开屏幕、进到有摩擦力和重力的世界，钱、场景、数据、供应链各自卡在哪里。</strong> 说明：本讲口语密度高、专有名词错字多（&quot;巨声/巨深/聚生&quot;皆指具身，&quot;语述/语书&quot;皆指宇树），术语订正表在第四节，建议先扫一眼表再读正文。凡转写不可辨的公司名、模型名，一律不补全、只记情节。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#06-embodied-ai-2">一、讲座定位：为什么这一讲要等宇树上市才讲</a></li><li><a href="#06-embodied-ai-3">二、核心命题</a></li><li><a href="#06-embodied-ai-4">三、论证主线（带时间戳）</a></li><li><a href="#06-embodied-ai-33">四、术语订正与关键数据</a></li><li><a href="#06-embodied-ai-36">五、讲者的判断与预测</a></li><li><a href="#06-embodied-ai-37">六、未展开与留白</a></li><li><a href="#06-embodied-ai-38">七、与其他讲次的接点</a></li><li><a href="#06-embodied-ai-39">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="06-embodied-ai-2">一、讲座定位：为什么这一讲要等宇树上市才讲</h2>
+<p>伊凡开场就交代了拖到现在的理由（01:52–02:07）：</p>
+<blockquote>「其实想聊具身这个话题还蛮久的，但是因为前面一直觉得这个可能是一个<strong>一级市场</strong>会比较关心的事情，不知道<strong>二级市场</strong>会不会关心，所以就暂且放下。但是最近因为随着宇树的上市，包括具身行业也在发生一些比较明显的变化——可以看到类似于像人形现在可能<strong>很难融到钱了</strong>，包括这个具身的泡沫也慢慢地在<strong>回归冷静</strong>。」（01:52–02:07）</blockquote>
+<p>然后是他在欧洲展会上看到的那一幕，这一讲真正的引子（02:35–03:49）：</p>
+<blockquote>「中国的具身智能好像已经成为了一个<strong>世界名片</strong>，就连欧洲的 Uber 司机都知道中国的具身智能非常有名。……这次是他们第一次请了一堆中国公司去，其中大部分是具身智能的公司，让我们中国的具身智能公司在开幕式上面去展示。但是老外们看完之后就会觉得：好像还是只会一些<strong>跳舞、简单的对话</strong>，甚至对话还有一点点<strong>延时</strong>。……拿到了非常多的钱，但怎么就还是只会跳跳舞打打鼓，他们就说<strong>怎么就没有一些让他们 shocking 的 moment</strong>。」（02:35–03:49）</blockquote>
+<p>八个月走完一圈：<strong>年初是&quot;世界名片&quot;，年底是&quot;只会跳舞&quot;</strong>。这一讲就是解释这个落差从哪来、以及落差之下还剩什么（03:49）：</p>
+<blockquote>「今天的主题就是<strong>具身智能的火究竟是怎么来的</strong>，然后我们也会去聊一聊，这一轮的火<strong>什么时候可以慢慢地回归冷静</strong>，回归冷静之后<strong>它还剩下什么</strong>。」</blockquote>
+<p>六个板块（04:16–05:17）：概念未收敛却已激起泡沫 / 这把火烧起来与融资变化 / 落地场景与渗透 / 中美技术路线与资金流向差异 / 一家公司的财报（宇树）/ 未来展望。他自己先给了一个体感上的承诺——「今天这节课相对来说会比较轻松，就没有上一节 AIDC 那么艰深难懂」（05:17）。</p>
+<hr>
+<h2 id="06-embodied-ai-3">二、核心命题</h2>
+<ol><li><strong>一个还没被定义清楚的概念，已经长出了泡沫。</strong> 具身智能到今天&quot;都还没有收敛&quot;，定义有四个人在各说各话，但钱已经进去了。这不是异常，这是这个行业的常态：<strong>概念不收敛的时候，资本只能按叙事下注。</strong></li><li><strong>这一轮与上一代自动化的本质区别，不在&quot;更灵活的机械臂&quot;，而在&quot;编程方式换了&quot;。</strong> 上一代&quot;完全以<strong>预编程</strong>为前提，环境一变就无法自主调整&quot;；这一代是&quot;通过更接近自然交互的方式——文字、一段 SOP、多模态数据——让机器人自己生成隐式空间的规则&quot;（13:21–14:46）。</li><li><strong>火是两层叠加烧起来的</strong>：一是大模型把&quot;纯比特世界的 AI 能力一度渲染到几乎无所不能&quot;（10:57），二是本体侧的感知与运动能力同时跃升（2022 年宇树春晚手帕舞是标志事件）。<strong>两层都真，但两层都被高估。</strong></li><li><strong>上一代龙头没吃到这一波，是因为软硬件同时换代。</strong> 液压→电动是&quot;电动车打燃油车的降维打击&quot;，控制论/PID→生成式 AI + CNN + 强化学习是换了一套软件。在位者有惯性，&quot;就像当年柯达，也没办法把自己的胶卷给扔掉&quot;（17:42）。</li><li><strong>融资极度头部化：超过 80% 的钱进了不到 10% 的公司。</strong> 尾部基本没融到钱，已经&quot;零星几家机器人破产&quot;。而 10 亿以上的融资里，<strong>全栈/整机+本体拿走了最大一笔</strong>，数据与基础设施最少。</li><li><strong>价值链的水分排序是：数据公司最薄 → 大脑公司第二 → 全栈公司最终胜出。</strong> 理由不是技术优劣，而是&quot;<strong>最终你要在物理世界去做交付，有场地去做交付</strong>&quot;（31:22）。</li><li><strong>本体 vs 大脑不是路线之争，是速度之争。</strong> 王志总的原话是&quot;<strong>我认为是相同的，就看谁做得快</strong>&quot;（34:04）。因为 System 0（毫秒级逆动力学）和 System 2（基模规划）两端都有大量外部供给，真正的胜负手在中间的 <strong>System 1（技能层）</strong>——&quot;好的做本体的公司他也会做 System 1，否则就是遥控玩具&quot;（37:23）。</li><li><strong>最缺的不是钱、不是算力，是高质量数据；而具身数据不可能长出一个&quot;具身版 Scale AI&quot;。</strong> 语言模型的数据&quot;源头简单&quot;（互联网都在那儿，比拼的是标注劳动力），具身数据&quot;散落在不同场景里，而且都与场景高度耦合&quot;——超市要的数据和工厂要的数据，连&quot;踩什么、什么精度、什么角度、用哪种传感器&quot;都不一样（86:14）。所以数据能力正在变成头部公司的<strong>内化功能</strong>。</li><li><strong>落地真相很冷：客户是教育科研，工业实质应用不到 1%。</strong> 宇树财报里&quot;落在智能制造与巡检的只有 2.64%&quot;，&quot;如果我们把巡检再去掉，那我相信 1% 都不到&quot;（62:29）。上半年大量订单是&quot;没有交付承诺的订单&quot;，主要作用是 PR。</li><li><strong>它不是来替代上一代自动化的，是来接&quot;传统自动化解决不了的那部分&quot;。</strong> 凡是通量大、变化小的活儿（喷涂、铸造、制药高通量）早已被自动化吃掉。剩下的是<strong>小批次、多样化、经常变</strong>，和<strong>极精细</strong>（光模块组装、医疗器械组装、内窥镜）——上一代取代的是&quot;全体小学生做加法&quot;，这一代取代的是&quot;有经验、能快速适应不同对象、技能精细的老师傅&quot;（70:59–71:59）。</li><li><strong>人形拿走最多的钱，是因为人是自恋的。</strong> &quot;人是自恋的……我们潜意识里认为我们自己的形态是最完美的&quot;（55:14）。但到今年下半年，行业已经改口——&quot;大量的场景至少来说人形是没有必要性的&quot;，<strong>轮式双臂成为主流</strong>（56:40）。而且&quot;最终在工厂里面最终是不是会布置人形，我觉得不一定&quot;（58:09）。</li><li><strong>家庭一定最后进，2030 年也解决不了。</strong> 家庭是&quot;高度非结构化 + 人身安全 + 隐私&quot;三重问题；Figure 包一栋公寓演示，&quot;我自己看法还是从<strong>叙事角度</strong>去&quot;（81:52）。真正难的是工厂——因为<strong>容错度极低</strong>，节拍、良率要求苛刻；最容易的是商业。</li><li><strong>最被低估的环节是传感器与关键零部件，不是模型。</strong> 因为它们&quot;决定了最终这个数据我到底要采多少才能用&quot;，&quot;重要性不亚于模型算法本身，而这个部分在宣传上被重视的程度远远不如算法模型&quot;（122:19–122:51）。</li><li><strong>GPT 时刻只有两个判据</strong>：一是真机在真实工业流程里达到<strong>不低于人工</strong>的稳定性指标（平均故障时间、故障率、连续运行）；二是形体可以<strong>即插即用地组合</strong>——统一硬件底座 + 统一软件算法，换手换臂即可用（116:14–117:44）。它会在<strong>某一个有代表性的场景</strong>先发生，再泛化。</li></ol>
+<hr>
+<h2 id="06-embodied-ai-4">三、论证主线（带时间戳）</h2>
+<h3 id="06-embodied-ai-5">3.1 概念的四个作者，和一个共同点（05:46–07:39）</h3>
+<p>伊凡先摆人，再摆分歧：</p>
+<div class="tw"><table><thead><tr><th>人物</th><th>主张的落点</th></tr></thead><tbody><tr><td>杨立昆</td><td><strong>世界模型</strong>——关键在&quot;预判和推演&quot;，机器要能判断&quot;杯子前面有没有东西挡着&quot;</td></tr><tr><td>吴艺明（转写，中科院自动化所）</td><td>用数学方法（<strong>拓扑重构</strong>）在<strong>不堆数据</strong>的前提下达成具身效果</td></tr><tr><td>卢策吾（上海交大人工智能院长，李飞飞博士后）</td><td>强调对物理世界的<strong>感知、推演与理解</strong></td></tr></tbody></table></div>
+<blockquote>「吴老师一直在研究的是用某种数学的方法，比如说<strong>拓扑重构</strong>这种技术，在<strong>不需要堆数据</strong>的这个情况下就能够达成具身的效果。」（06:15）</blockquote>
+<p>三人分歧很大（一个要堆数据、一个要不堆数据），但共同点也很清楚：</p>
+<blockquote>「大家共同点就是第一个大家都在强调的是<strong>推演</strong>，第二个强调的是怎么样跟这个物理世界……<strong>人形其实只是一个载体</strong>。所以这里面强调的就是，具身智能其实<strong>不一定等于人形，也不一定等于机器人</strong>，比如说<strong>汽车可能也是一个具身的概念</strong>。」（07:10–07:39）</blockquote>
+<p>发展路径被概括成一句话：<strong>从身体，到小脑，再到大脑</strong>（08:09）。</p>
+<h3 id="06-embodied-ai-6">3.2 王志总的两个触动（09:23–11:55）</h3>
+<p>伊凡问的是&quot;第一次让你觉得这一轮值得重估是什么时候&quot;，答案是两个几乎同时发生的事：</p>
+<blockquote>「一个就是 2022 年宇树<strong>上春晚</strong>，就是<strong>手帕舞</strong>，因为那个特别流畅……它的运动能力，一种比较精细化的运动能力，达到了一个前所未有的高度，这是一。第二呢，也差不多是同时——2022 年底、2023 年初 GPT 出来以后，大模型一路高歌猛进。」（09:23–10:28）</blockquote>
+<p>第二层的关键在于&quot;渲染&quot;这个动词：</p>
+<blockquote>「基于大语言模型的、纯基于比特世界的 AI，能力一度被渲染到<strong>几乎是无所不能</strong>的这样一个地步。」（10:57）</blockquote>
+<p>于是两个势能叠加：<strong>比特世界的智能被无限想象 + 物理世界的执行被真实突破</strong>，合起来就形成了这一轮的火。而王志总很清醒地给了一句刹车（15:13）：</p>
+<blockquote>「到今天，今年下半年开始，大家往回找，就发现这东西<strong>理想和现实还是有一定的差距的</strong>。虽然趋势方向是没问题的，但事实的落地和开始的预想还是有一定的差距。」</blockquote>
+<h3 id="06-embodied-ai-7">3.3 本质区别在&quot;编程方式&quot;（12:25–14:46）★</h3>
+<p>这是他给出的、本讲最硬的一条技术判断：</p>
+<blockquote>「以前的机器人或者说自动化是<strong>完全以预编程作为前提</strong>的，我们所有东西都是已经写好的程序，那么它是没有办法……如果环境发生变化，它是没有办法<strong>自主地去做调整</strong>的。」（13:21）</blockquote>
+<p>变化发生在&quot;谁把物理规律翻译成程序&quot;这件事上：</p>
+<blockquote>「编程本身，从以前<strong>人去写程序、把这个物理规律抽象出来、写成程序放进机器</strong>让它执行，变成了通过一个<strong>更接近于自然交互</strong>的方式——比如通过文字、通过一段 SOP、通过多模态的数据输入——使得机器人本身能够……最后生成这种<strong>隐式空间的规则</strong>。这是一个很大的（变化），使得它的行动能力、泛化能力得到了很大增强。」（14:17–14:46）</blockquote>
+<p>一句话概括这一节的差别：<strong>上一代是人告诉机器怎么做，这一代是人告诉机器做什么。</strong></p>
+<figure class="fig"><img src="../figs/emb-04-vs-automation.jpg" alt="图｜这一轮和上一轮自动化的区别：上一轮是改进环境、固定流程、提高精度，靠预编程；这一轮是「感知环境、学习适应」，编程方式换成自然交互 + 多模态输入" loading="lazy"><figcaption>图｜这一轮和上一轮自动化的区别：上一轮是改进环境、固定流程、提高精度，靠预编程；这一轮是「感知环境、学习适应」，编程方式换成自然交互 + 多模态输入</figcaption></figure>
+<h3 id="06-embodied-ai-8">3.4 为什么上一代龙头没吃到（15:43–18:39）★</h3>
+<p>伊凡的困惑很具体：上一波自动化里表现不错的公司，为什么在这一波没有体现出飞跃的价值，反而是新公司拿到了高估值？</p>
+<blockquote>「原因就是说你的整个的<strong>技术框架发生了换代的演进</strong>。所以上一代的公司还留在上一代的框架里，因为每个公司也好，它是有<strong>很强的惯性</strong>的。」（16:14）</blockquote>
+<p>他以波士顿动力为例，拆成硬件、软件两层（16:43–17:12）：</p>
+<div class="tw"><table><thead><tr><th>层</th><th>上一代</th><th>这一代</th></tr></thead><tbody><tr><td>硬件</td><td><strong>精密液压</strong>，&quot;成本极高&quot;</td><td><strong>电动</strong>——&quot;有点像电动车去打燃油车这样一个降维打击&quot;</td></tr><tr><td>软件</td><td>传统控制论、&quot;各种 PID 的程序&quot;</td><td>生成式 AI 模型、CNN、强化学习</td></tr></tbody></table></div>
+<blockquote>「你可以理解，从硬件上和软件上其实<strong>都换代了</strong>。」（17:12）</blockquote>
+<p>至于为什么在位者切不过来，他用了柯达的类比，并给了一个很准确的词——<strong>段式转换</strong>：</p>
+<blockquote>「就像当年柯达，也没有办法把自己的胶卷给扔掉。明明看到数字影像已经出来了，但他也没法把自己（的业务）……我觉得<strong>段式转换</strong>是一个很难的事情。那么波士顿动力现在也切到电动版本来了，但他已经是<strong>看到其他的机器人都已经是电动化为主的时候</strong>才切过来的。」（17:42–18:13）</blockquote>
+<p>结论回到信息产业的通例：<strong>新一代的领先者往往是创业公司，因为他没有包袱，站在了技术平台的肩膀上。</strong></p>
+<h3 id="06-embodied-ai-9">3.5 融资：倍数增长，尾部消失（19:26–23:40）★</h3>
+<blockquote>「国内具身智能行业的整个融资情况<strong>非常恐怖</strong>，每一年都有倍数一样的增长。重点是 2026 年发现有些细微的变化，是<strong>钱逐渐向头部集中</strong>。」（19:26）</blockquote>
+<p>（转写为&quot;2016 年&quot;，据上下文与课程时间应为 <strong>2026 年</strong>。）</p>
+<p>集中度有多极端：</p>
+<blockquote>「如果没错的话，可能<strong>超过百分之八十的资金都集中在前百分之十不到</strong>（的公司）里。它的那个<strong>尾部效应是非常明显</strong>，尾部实际上没有融到多少钱。甚至有一些今年已经能够听到<strong>零星几家机器人破产</strong>的消息了。」（22:10–22:41）</blockquote>
+<p>10 亿以上的融资被分成四块，结论是&quot;全栈&quot;吃掉了最大一块：</p>
+<blockquote>「相对来说就是做<strong>全栈</strong>的这个部分的公司还是融到了具身里面的<strong>最关键最多的那一笔钱</strong>，反而是一些关键模组，像数据、基础设施，它的融钱和估值会稍微少一点。」（23:09）</blockquote>
+<p>中美差异一句话（23:40）：</p>
+<blockquote>「中国的具身智能的<strong>供应链是远超海外的</strong>——全球所有的机器人产业链，大家都要到中国来寻找他们的供应链。海外的话，主要是一些做<strong>模型跟大脑</strong>的公司融的钱会比较多。」</blockquote>
+<figure class="fig"><img src="../figs/emb-06-where-money.jpg" alt="图｜钱投向哪里：国内重整机（本体拿走最大一笔，关键模组与数据其次），海外重大脑（Figure 390 亿、Skild AI 440 亿、Physical Intelligence 400 亿）" loading="lazy"><figcaption>图｜钱投向哪里：国内重整机（本体拿走最大一笔，关键模组与数据其次），海外重大脑（Figure 390 亿、Skild AI 440 亿、Physical Intelligence 400 亿）</figcaption></figure>
+<h3 id="06-embodied-ai-10">3.6 钱不知道往哪放：营销费与数据采集中心的循环（20:50–21:52）★</h3>
+<p>这一节是整讲的&quot;病灶切片&quot;。技术路线没收敛，直接后果是钱无法落到研发上：</p>
+<blockquote>「从去年底到今年至少上半年七八月份，那个技术路线都<strong>没有收敛</strong>——不管是数据的采集，还是我采用什么样的模型。世界模型实际上是没有一个明确的定义的，到底机器人里面的几层，从 System 0 到 System 1、System 2 之间怎么去协同，这些东西都没有一个非常清晰的收敛。在这个过程中你就会发现，虽然那些公司融了很多钱，但<strong>他没办法去用，因为技术目前不明朗，他也不知道把钱往哪放</strong>。」（20:50–21:10）</blockquote>
+<p>于是钱去了两个能&quot;看见&quot;的地方：</p>
+<blockquote>「前两年其实用得最多可能是用在<strong>营销费用</strong>上——<strong>上春晚一次几千万或者一个亿</strong>，这反而成了最大的费用；或者说到不同的地方去<strong>建数据采集中心</strong>，形成了一个<strong>循环融资</strong>这么一个过程。」（21:40）</blockquote>
+<p>这句话得慢读：<strong>当技术路线不收敛时，融资的用途会从&quot;研发&quot;漂移到&quot;证明&quot;</strong>——证明给下一轮投资人看。这就是泡沫在账目上的具体形态。</p>
+<h3 id="06-embodied-ai-11">3.7 泡沫排序：数据 → 大脑 → 全栈（24:08–33:34）★</h3>
+<p>伊凡问&quot;哪一类水分最大&quot;，王志总的排序很干脆：<strong>数据最薄，大脑第二，全栈最后胜出。</strong></p>
+<p><strong>第一名（水分最大）：数据公司。</strong></p>
+<blockquote>「绝大部分数据公司（基础是比较薄弱的）。」（25:04） 「前两年的数据采集公司、以采数据为主的公司，他自己也在一个<strong>切换的过程</strong>中，因为某种程度上他前两年做的很多工作可能<strong>没那么有价值</strong>。」（25:30）</blockquote>
+<p>原因是数据这件事正在被&quot;内化&quot;：</p>
+<blockquote>「做具身大模型的公司，<strong>凡比较有想法的，基本上都在开始自己做数据</strong>。或者他至少是自己先把整个数据的规范、甚至硬件全部都已经定义好了。制造可以外包，但他都定义好了……因为模型公司知道自己知道我的模型是怎么设计的，那我知道我的模型需要什么样的数据。」（25:59–26:58） 「数据就我自己来看，它逐渐在这个阶段变成了一个更<strong>内化</strong>的功能，对于比较领先的公司来讲……只有到这个内化功能已经很成熟的时候，才会逐渐地把它给<strong>外放</strong>出去。」（27:23–27:53）</blockquote>
+<p><strong>第二名：大脑公司——正在被&quot;去魅&quot;（28:24–31:52）。</strong></p>
+<blockquote>「技术没有收敛。我们现在很难去评估哪一家公司的、我们叫 System 2 的这个模型——所谓的具身大脑的模型，是真的有很强的实用价值。」（28:24）</blockquote>
+<p>他点了两个具体的触发事件（转写为&quot;GPT-6 发了 Astral&quot;&quot;Anthropic 发了 Fable 5.2&quot;，两个名字均未核实）：</p>
+<blockquote>「特别是这一次 GPT-6 发了 Astral，然后那个（做）电脑的公司又觉得要完了。……当然我觉得这里面也有<strong>误解</strong>，就是说其实那几个基模公司它做的还是一个<strong>规划上的 System 2</strong> 的部分，它并不能完全取代具身的模型、这个行业的模型。」（28:51–29:21） 「但是从某种角度来讲，我觉得是一个<strong>去魅</strong>的过程。」（29:21）</blockquote>
+<p>&quot;去魅&quot;的具体机制是<strong>双重挤压</strong>（30:26–31:22）：</p>
+<ol><li><strong>基模能力向物理延伸</strong>——OpenAI 把机器人团队并到应用组去了，但&quot;他们实际上还是有这一部分的，也就是说他们在下一个阶段也都把<strong>物理 AI</strong> 作为非常重要的方向&quot;；于是大脑公司原来&quot;发 paper、做 demo 比较炫&quot;的优势被部分消除；</li><li><strong>缺现场交付能力</strong>——&quot;如果仅仅是一个作为大脑模型的公司，你没有很好的现场交付的能力或实力，那你做出来的模型<strong>怎么去验证你的模型是有效的</strong>？&quot;</li></ol>
+<p>而且评估标准本身还没建立：</p>
+<blockquote>「我那天跟卢策吾老师聊，他说他最近跟斯坦福那边、李飞飞团队的人沟通，其实<strong>学界大家现在也非常关心模型的评估问题</strong>——你如何证明你这个模型就是有效的。」（31:52）</blockquote>
+<p>在没有公认标准之前，唯一可行的验证方式就是&quot;模型 + 本体 + 场景里真能干&quot;：</p>
+<blockquote>「最直接的就是你这个模型结合到一个本体，在某些场景里<strong>已经能够真正地工作</strong>，这可能是一个我们认为这个模型至少<strong>部分有效</strong>（的证据）。」（32:23） 「我们不太去追求一个能够<strong>一次性解决所有问题</strong>的技术，或者所有场景的模型。我们觉得这个在物理 AI 里面目前来看是<strong>不太现实</strong>的。但是它应该是能够首先去解决一部分问题、一些<strong>半结构化</strong>的场景，然后逐渐再去把这些共性的东西连接起来做扩展。」（32:50–33:18）</blockquote>
+<p><strong>第三名（最终胜出）：全栈公司。</strong></p>
+<blockquote>「我们最近其实的倾向是去投<strong>全栈</strong>的公司，或者说至少是它能够通过战略合作形成全栈的公司。因为<strong>最终你要在物理世界去做交付，有场地去做交付</strong>。」（30:55–31:22）</blockquote>
+<figure class="fig"><img src="../figs/emb-15-data-value.jpg" alt="图｜本体还没赚钱，卖数据的先赚到了：数据采集标注 3.5 亿元、数据集 2 万条、20 亿元投资；本体整机 2 万台、200 亿元投资。注意这是短期现金流的顺序，与 3.7 讲的长期价值排序恰好相反" loading="lazy"><figcaption>图｜本体还没赚钱，卖数据的先赚到了：数据采集标注 3.5 亿元、数据集 2 万条、20 亿元投资；本体整机 2 万台、200 亿元投资。注意这是<strong>短期现金流</strong>的顺序，与 3.7 讲的长期价值排序恰好相反</figcaption></figure>
+<h3 id="06-embodied-ai-12">3.8 本体 vs 大脑：不是路线之争，是速度之争（33:34–38:20）★</h3>
+<p>伊凡问&quot;做本体的往上延伸&quot;和&quot;做大脑的往下延伸&quot;，谁胜率高。答案出乎意料地平：</p>
+<blockquote>「<strong>我认为是相同的，就看谁做得快。</strong>」（34:04）</blockquote>
+<p>理由是三层系统里，两端都不是稀缺品（34:04–36:53）：</p>
+<div class="tw"><table><thead><tr><th>层</th><th>内容</th><th>供给状况</th></tr></thead><tbody><tr><td><strong>System 0</strong></td><td>毫秒级实时反馈、&quot;逆动力学回路&quot;、&quot;相当于人的<strong>本能性反应</strong>或者<strong>末梢神经</strong>的反应&quot;</td><td>大模型解决不了，靠<strong>传统控制论</strong>处理&quot;而且我觉得也是足够的&quot;；&quot;其实也是有<strong>大量的供给</strong>的&quot;</td></tr><tr><td><strong>System 1</strong></td><td>&quot;具体的技能，或者说就是 skill 这一层&quot;</td><td><strong>胜负手</strong>——双方都要往这里做</td></tr><tr><td><strong>System 2</strong></td><td>认知、规划</td><td>若基模真能解决，&quot;它就不会成为一个<strong>稀缺</strong>的东西&quot;</td></tr></tbody></table></div>
+<p>他甚至用变形虫做比喻（35:03）：&quot;碰到被挤压它就会躲避……比较简单而单一，但同时又是一个<strong>对时间返回速度要求特别高</strong>的（能力）。&quot;</p>
+<p>于是结论落在互补而非对立：</p>
+<blockquote>「他们分别是在两端，他们能力分别在两端。那么他们要去补的，一方面是要补<strong>对端</strong>的东西……双方都要互相去补这个短板，而且补短板的都存在着<strong>明显的外部供应商</strong>。所以这个方面来讲，他们俩只是<strong>拼速度</strong>的问题。那么更重要的是说，<strong>谁能把 System 1 做好</strong>。」（35:55–37:23） 「做本体的公司也会往 System 1 去做，因为……这个本体就全部是做遥操，那这个就属于一个<strong>完全无智能</strong>的问题了，就成了一个<strong>遥控玩具</strong>了。所以<strong>好的做本体的公司他也会做 System 1</strong>。」（37:23）</blockquote>
+<p>至于纯大脑公司的归宿，他给了三条路（38:20）：</p>
+<blockquote>「要么成为全栈，要么就是通过一种很强的（资本市场动作，转写不清，指向并购）……要么可能会变成一个<strong>卖数据或者设备</strong>的公司。」</blockquote>
+<h3 id="06-embodied-ai-13">3.9 数据飞轮与&quot;斜率&quot;（39:10–40:29）</h3>
+<blockquote>「目前的模型和本体……因为本体有差异，<strong>模型和本体一定要是高度吻合的</strong>，只有高度吻合的这样一个具身智能才能有效地放到场景里去完成需要的动作和能力。」（39:10）</blockquote>
+<p>伊凡补了卢策吾的一个词——<strong>斜率</strong>：</p>
+<blockquote>「卢策吾老师提到了一个词叫作<strong>斜率</strong>，就是<strong>数据和模型的斜率</strong>。」（39:33） 「一旦我的本体能够部署到具体的场景中去，形成<strong>数据的回流、形成闭环</strong>，那么这个数据肯定是越来越加快的……当我数据回流加快形成<strong>飞轮</strong>以后，那我这个数据斜率往上走的时候，这个模型就会能力更强。」（40:00–40:29）</blockquote>
+<h3 id="06-embodied-ai-14">3.10 中国供应链：全，但不精（41:22–44:03）★</h3>
+<p>先给优势的定性（引黄仁勋）：</p>
+<blockquote>「就像黄仁勋之前在德国给德国人说的，说中国是<strong>唯一一个既能够做大模型算法、同时又有很强大制造能力</strong>的国家。」（41:54）</blockquote>
+<p>来源是复用：</p>
+<blockquote>「特别是经过了新能源车、或者说智能车这个阶段以后，它有大量的可以<strong>复用到</strong>（的东西）。」（41:54）</blockquote>
+<p>然后是短板，两处，都很具体：</p>
+<blockquote>「中国供应链很全，但是中高端——比如说我们在做具身一定要有好的传感器——那么这种<strong>高精度的传感器中国还是很缺</strong>的。或者<strong>高精度执行器、那个电机</strong>，特别好的电机这也是很缺的，目前来讲还需要去补齐在这种高品质硬件上面的短板。现在是<strong>全，大而全，但是并不是（精）</strong>……我们现在供应链是<strong>能用，但是不一定能支持好用</strong>。」（42:24–43:27）</blockquote>
+<p>机会窗口的判断（43:27）：</p>
+<blockquote>「按照正常的产业全球布局和发展规律来看，我觉得我们这个优势在<strong>可预期的时间</strong>里，比如说<strong>十年</strong>。」</blockquote>
+<figure class="fig"><img src="../figs/emb-08-china-us-gap.jpg" alt="图｜中美具身身上的差距：01 资本、02 技术路径、03 代表企业" loading="lazy"><figcaption>图｜中美具身身上的差距：01 资本、02 技术路径、03 代表企业</figcaption></figure>
+<h3 id="06-embodied-ai-15">3.11 美国再工业化与马斯克（44:32–50:30）★</h3>
+<p>这一节是整讲视野最高的一段。王志总不同意&quot;美国再工业化不可能&quot;：</p>
+<blockquote>「他所谓的制造业回流，我认为<strong>不是</strong>说让美国要找出很多产业工人来，然后重新回到（老路）——美国把工业往外迁可能 70 年代就开始了，这个肯定不可能回到以前的老路上去。但它可能会是一个什么形态：一方面通过<strong>盟友</strong>、带他紧密合作的这些国家，甚至海外去部署这些<strong>劳动密集型</strong>的生产能力；另外更多的一方面，就是他会争取去采用<strong>更自动化、更具有智能</strong>的方式去弥补。」（44:32–45:30）</blockquote>
+<p>三层场景的难度排序（45:30–46:58）：</p>
+<div class="tw"><table><thead><tr><th>层</th><th>现状</th><th>难度来源</th></tr></thead><tbody><tr><td><strong>家庭</strong></td><td>&quot;可能是<strong>最后</strong>的，最存在于科幻片里面的东西&quot;</td><td>形态复杂性 + 伦理</td></tr><tr><td><strong>商业</strong></td><td>&quot;现在已经有很多应用&quot;——送餐、洗泳池、自动贩卖、做咖啡</td><td>容错度高</td></tr><tr><td><strong>工业</strong></td><td>&quot;真正的难度比较大，而实际上会对生产力带来比较明显提升&quot;</td><td>缺技术工人，&quot;把已经断掉的工业产业链给连起来&quot;</td></tr></tbody></table></div>
+<p>一个反常识的观察——<strong>美国的需求场景比中国更多</strong>：</p>
+<blockquote>「美国对于自动化跟机器人的需求是比中国更强的。在非常多<strong>在中国根本就无法想象</strong>的一些场景，在美国现在已经有一些公司在做自动化了，甚至还拿到了不少 VC 的钱。比如说<strong>自动化刷机的机械臂</strong>——一键给你处理这个刷机，还有包括他们的<strong>摘苹果机</strong>。」（48:34–49:04）</blockquote>
+<p>结论句分量很重（49:36–50:00）：</p>
+<blockquote>「它还是需要在工业场景里、需要有很强的这种<strong>具备能提供场景、同时自己又知道怎么去使用机器人</strong>的这样的公司。那可能比较能看得到就是特斯拉，或者说马斯克的公司。所以我认为<strong>美国的再工业化很大程度上可能是通过马斯克去推动的</strong>。」</blockquote>
+<p>这条判断在国内融资数据上有一个镜像：</p>
+<blockquote>「最近一些具身智能在国内的融资，像我们不点名——就是<strong>汽车公司出来的团队融资的力度都很大</strong>。也是一样的：我需要有明确的场景，然后这个团队又知道怎么去制造和使用机器人，这两方面才能合起来。」（50:00–50:30）</blockquote>
+<h3 id="06-embodied-ai-16">3.12 科学家创业的短板（51:01–53:50）</h3>
+<blockquote>「重要的一些机器人的学术分支都是<strong>源于美国</strong>，然后再逐渐地回流到中国。」（51:01）</blockquote>
+<p>明星团队多是科学家，好处与坏处都很清楚：</p>
+<blockquote>「科学家的好处是他大部分都有在美国学习或者工作的背景，也就是说他们有比较强的能力去迅速地接触、甚至和全球最领先的模型团队取得同步。但是……具身智能毕竟最后我需要去验证它到底有没有用，验证的一个很核心的东西就是：<strong>你在一个具体的场景里面是不是真的已经实质性地参与到那个场景的运作，而不是说我仅仅做 demo</strong>。那么在这个过程中，<strong>科学家往往工程化是他的一个短板</strong>。所以我们要看他的团队里面是不是增加了在工业界有过（经验）、做过很强的工程化的这样的成员。」（52:23–52:51）</blockquote>
+<h3 id="06-embodied-ai-17">3.13 人形为什么拿走最多的钱（54:16–58:36）★</h3>
+<p>伊凡的问题其实是一个&quot;市场无效&quot;的证据：明明知道离落地很远，为什么拿钱最多？</p>
+<blockquote>「资本市场很大程度上是被<strong>叙事</strong>去推动的。我们回忆一下这一波为什么人形会起来，最早的推动者是谁？<strong>还是马斯克</strong>。在马斯克推人形之前，市面上有没有人形？也有……但它有没有这么大的一个带动力呢？那是没有的。」（54:45–55:14）</blockquote>
+<p>第一层原因是心理：</p>
+<blockquote>「<strong>人是自恋的</strong>，人是希望……这个其实是<strong>潜意识</strong>里，我们认为我们自己的形态是一个最完美的。所以认为如果能够做出一个和自己形态完全一样的形体，能满足这样一种心理上的获得感。」（55:14–55:42）</blockquote>
+<p>第二层是注意力经济与科幻片：&quot;人形的东西是更能够吸引注意力的，能够去讲趋势的&quot;，&quot;大量科幻片里面出现的也是人形&quot;（55:42–56:12）。</p>
+<p>但行业已经改口（56:40–58:09）：</p>
+<blockquote>「到今年下半年……我看到很多行业的会议上大家已经都在<strong>改变这个想法</strong>了。确实从这两年的摸索下来，大量的场景至少来说<strong>人形是没有必要性的</strong>。所以<strong>轮式双臂</strong>现在变成了一个……大家觉得从性价比来讲最好的一个形态。」（56:40–57:11） 「从<strong>更少的能量、更稳定的运动、以及更容易去维护</strong>的角度来讲，目前我们看是没有必要一定要有人形的。」（57:40） 「至于马斯克，我觉得它的核心还是在于它需要去做（这件事）。但<strong>最终在工厂里面是不是会布置人形，我觉得不一定</strong>，它工厂里最终去上线、去实质使用的，那<strong>也不一定是人形</strong>。」（58:09）</blockquote>
+<h3 id="06-embodied-ai-18">3.14 谁在买：科研教育、巡检、2.64%（58:36–63:18）★</h3>
+<p>这是全讲最&quot;祛魅&quot;的一节。买家名单（58:36–59:03）：<strong>教育科研&quot;很大一部分&quot; + 工业&quot;一小部分，其实不算多&quot; + 政府和公共平台 + 数据工厂。</strong></p>
+<p>订单的注水方式（59:49–60:29）：</p>
+<blockquote>「特别是上半年，各大公司去公布的订单，很多都会是一个很（难说是真实的）订单，就是说它是一个<strong>没有交付承诺</strong>的这样一个订单，那做 <strong>PR</strong> 比较多。那么宇树上次也是一个很好的<strong>公开数据源</strong>，能看到头部公司最终它的客户目前到底是什么样的。」</blockquote>
+<p>然后是本讲被引用最多的一个数字：</p>
+<blockquote>「比如说宇树 9% 的行业应用，那真正……落在<strong>智能制造与巡检的只有 2.64%</strong>。那如果我们把巡检再去掉，那我相信<strong>1% 都不到</strong>。」（62:29）</blockquote>
+<p>而&quot;巡检&quot;为什么不算工业，他给了严格定义（61:33–62:29）：</p>
+<blockquote>「巡检实际上是一个<strong>移动监测</strong>，这个东西本质上在工业里面它只是工业里面的一个<strong>配套功能</strong>，它不是工业最主要（的部分）。我们希望的工业是什么？上去（能）<strong>插拔</strong>——光模块的插头、手机的电源插头，我尝试做这些动作；甚至再往后可能是我能操作这些制造的机械去进行加工。这些其实现在<strong>占比是非常低</strong>的。」</blockquote>
+<p>真正规模化付费的是谁？</p>
+<blockquote>「实现了规模化付费的其实还是<strong>上一代的一些自动化公司</strong>，包括一些智能车的公司。在产线上的试点还是偏多的。」（62:58）</blockquote>
+<figure class="fig"><img src="../figs/emb-11-landing-map.jpg" alt="图｜落地场景地图：规模化付费（智能巡检、工业、物流）、产线试点与验证、科研教育与展演、规划与未商业化（训练场）——越往上越像生意，越往下越像项目" loading="lazy"><figcaption>图｜落地场景地图：规模化付费（智能巡检、工业、物流）、产线试点与验证、科研教育与展演、规划与未商业化（训练场）——越往上越像生意，越往下越像项目</figcaption></figure>
+<h3 id="06-embodied-ai-19">3.15 不是替代自动化，是接&quot;剩下的那部分&quot;（64:18–71:59）★</h3>
+<p>伊凡的假设（未来大部分工业生产由具身替代上一代自动化）被王志总当场否掉，这一段是本讲的思想核心：</p>
+<blockquote>「<strong>能够用传统自动化去解决的场景，基本上都已经解决了。</strong> 比如大规模生产的这种东西，产线上的——喷涂、铸造，或者说医药制药、实验环境里面那种<strong>高通量</strong>的。它的特点是什么？<strong>通量特别大，但是它的变化很小</strong>，你去处理的任务本质上是比较固定的。所以这个东西是传统自动化已经做得很好的。」（64:18–65:17）</blockquote>
+<p>要解决的是另外两类（65:17–66:17）：</p>
+<ol><li><strong>小批次、多样化、经常要变</strong>——&quot;我不能每次为了上一批新东西我就去做编程，这个其实难度是非常大的。需要通过现有的新的数据驱动，我能够自己去通过模型去认知新的工作对象，然后来产生我的行动策略&quot;；</li><li><strong>极精细</strong>——&quot;又回到刚刚硬件的问题&quot;。所以他强调&quot;具身智能的瓶颈<strong>一方面在算法软件，另一方面在最终的那个执行器</strong>&quot;，&quot;软件和硬件都要往前走&quot;。</li></ol>
+<p>终极目的也说得毫不含糊（67:15–67:45）：</p>
+<blockquote>「核心的问题是，我们如果不考虑伦理或者社会影响，从<strong>利益的角度</strong>来说，这些东西的一个前提是<strong>技术工人从趋势来讲是越来越少的</strong>。那么具身智能的一个终极目的，就是最终它能够去替代这些技术工人，或者说它能够在技术工人减少的情况下补充上去。」</blockquote>
+<p>最难的是&quot;手&quot;（68:14–69:43）：</p>
+<blockquote>「运动没有问题了……下（肢）的运动，我们得益于<strong>自动驾驶</strong>这么多年的发展，已经做得很好了。当然不一定是双足，因为双足的问题在于它的<strong>能效比</strong>。其次上（肢）——机械臂本身的移动，其实做得也没有太大问题。那么最终的难题……灵巧手现在<strong>还远远没有达到</strong>（要求）。」</blockquote>
+<p>最后是那句被反复引用的类比（70:59–71:59）：</p>
+<blockquote>「上一波取代的是什么？就像<strong>小学生全部在做加法</strong>，所有的小学生在做加法，那么我取代的是小学生，因为我这个加法可以通过一个机器大规模地做出来。但是这一波，我需要的是一个现在所留下来的<strong>技术工人</strong>——他是有经验的，他能够<strong>快速地适应不同的工作对象</strong>（大小、形状、材质会变），通过简单的培训和学习就能从一组工作对象前往另一组。第二，他的工作技能本身可能涉及<strong>非常精细的</strong>……为什么说很多精密的加工里面需要<strong>老师傅</strong>呢？」</blockquote>
+<p>而老师傅的经验是什么？他给了一个很妙的定义（72:27）：</p>
+<blockquote>「人的经验实际上也是人这个生物体本身<strong>大量的数据训练</strong>得到的、每个个体不同的这个<strong>个体模型</strong>被训练出来的最后反馈结果。」</blockquote>
+<p>具体场景点名三处（72:27–73:27）：<strong>光模块组装、医疗器械组装、内窥镜</strong>；再加一个反差极大的行业——<strong>CRO</strong>：</p>
+<blockquote>「中国大概 CRO 公司有 <strong>12 万</strong>跟实验相关的人员。这些其实目前来说传统自动化已经解决了一部分他们的工作，但是<strong>还有很多工作</strong>……为什么还有那么多人？那就是传统自动化的那种技术，<strong>解决不了剩下的这一部分</strong>。」（73:27）</blockquote>
+<h3 id="06-embodied-ai-20">3.16 技术路线：本体已收敛，大脑在收敛（73:58–75:42）</h3>
+<div class="tw"><table><thead><tr><th>层</th><th>状态</th><th>表现</th></tr></thead><tbody><tr><td><strong>本体 / 小脑</strong></td><td><strong>已收敛</strong></td><td>&quot;已经被卷到了开始进入一个<strong>价格战</strong>的阶段，然后是零部件的逐渐国产化&quot;；但&quot;关键的一些精细零部件，供应商可能还不是在中国，可能在日本、韩国或者德国&quot;</td></tr><tr><td><strong>大脑</strong></td><td><strong>收敛中</strong></td><td>&quot;之前大家说了 VLA、说了分层模型，但现在逐渐有越来越多的人觉得，这几种再加上<strong>世界模型</strong>、以世界模型为主的<strong>混合模型</strong>会是一个比较理想的形态&quot;</td></tr><tr><td><strong>世界模型</strong></td><td><strong>概念未收敛</strong></td><td>&quot;世界模型这个概念现在也还没有收敛，不同的人有不同的说法&quot;</td></tr></tbody></table></div>
+<p>最大的卡点依旧是数据（75:14）：</p>
+<blockquote>「最大的卡点还是我们刚刚所说的高质量的数据——你是用人类的真实数据、还是真机数据、或者包括合成数据，每一个模型当中不同类型的数据的比例，其实<strong>目前也没有一个确定的标准</strong>。包括多大的模型要用多大的数据……我上次问了很多人，大家其实也<strong>没有标准答案</strong>，最后的答案也只能说通过大量的实验（去试）。」</blockquote>
+<h3 id="06-embodied-ai-21">3.17 数据金字塔与&quot;多少才够&quot;（75:42–80:29）★</h3>
+<p>四层，成本与可用度成反比：</p>
+<div class="tw"><table><thead><tr><th>层级</th><th>性质</th><th>问题</th></tr></thead><tbody><tr><td><strong>真机操作数据</strong></td><td>&quot;最贵也最稀缺&quot;，机器人自己与物理世界互动的数据</td><td>采集成本最高</td></tr><tr><td><strong>高精度人类真实数据</strong></td><td>质量好</td><td>采集难</td></tr><tr><td><strong>人类第一人称视角数据</strong></td><td>&quot;目前大家推得比较多&quot;</td><td>&quot;清洗难度特别高&quot;&quot;这个部分的数据其实就<strong>很脏</strong>&quot;——采集员带设备采 <strong>8 到 10 个小时</strong>，&quot;最终有效的这个数据……<strong>占到一半就已经是一个非常好的比例</strong>&quot;</td></tr><tr><td><strong>合成数据 / 互联网数据</strong></td><td>补充不足</td><td>只能解决&quot;启动&quot;问题</td></tr></tbody></table></div>
+<p>&quot;多少才够&quot;这个问题，他给的是<strong>没有统一答案，但有局部答案</strong>：</p>
+<blockquote>「关于这个数据你到底要采集到多少才算够、才能够达到一个 GPT-3.5 的效果、scaling 效果，我好像目前也没有听到大家有一个标准的答案……而且<strong>不同场景里</strong>（不一样），有比较熟的公司给我看的，大概就采<strong>几千小时</strong>他就能有很好的表现，但他在一个具体场景里。」（77:30–77:58）</blockquote>
+<p>分工非常清楚（77:58–78:26）：</p>
+<blockquote>「通过人的交互数据以及这种合成数据，是让具身本体能够进入到实验场景或者 demo 场景里面去，相当于<strong>把它给启动起来</strong>。一旦它能启动起来以后，它去采集真实数据，然后反馈回来再去修正。<strong>你最终肯定还是要更多靠真机数据。</strong>」</blockquote>
+<p>紧接着是整讲最容易被忽略、但判断力最强的一句（79:24–79:52）：</p>
+<blockquote>「我们并不需要<strong>一个</strong>机器人早上给你做好早餐、叠好被子、整理好家务，然后走出去到一个工厂去上班，打完螺丝以后又到一个办公室去承担一个白领工作。<strong>不存在这个问题。</strong> 人是需要多角色的，但是具身智能大部分情况下他是（单场景的）。」</blockquote>
+<p>所以&quot;启动&quot;之后的落点是仿真线与 demo 线，而不是产线（80:29）：</p>
+<blockquote>「不能进入实际的工作流程，因为那你造成整个工厂出来的都是废品，不可能。但它会进入一下我们大的<strong>仿真线或者 demo 线</strong>，他可以自主地去（跑）。」</blockquote>
+<h3 id="06-embodied-ai-22">3.18 家庭为什么最后（81:23–83:21）</h3>
+<blockquote>「FIG（Figure）他们现在包了一栋公寓，弄了很多个房间、几十台机器人进去做各种家务。我认为这个事情……还是从<strong>叙事角度</strong>去——投资界或者说产业界希望去讲一个&quot;人形机器人最终进入家庭&quot;的故事。」（81:23–81:52） 「从行业来说，我相信行业里面大部分人都已经形成了共识：<strong>家庭一定是最后进入的</strong>。它的场景<strong>高度非结构化</strong>，加上人身安全问题、还有隐私问题，这么多问题都没有解决的时候，你在家里能干嘛呢？」（81:52–82:23）</blockquote>
+<p>正确的顺序是&quot;商业 → 家庭&quot;，因为两者有相似处；而<strong>工厂最难</strong>：</p>
+<blockquote>「工厂它太难了，核心还是因为<strong>工厂的容错度很低</strong>——我对于工作节拍、对于你的良率，我要有（要求）。你真正可用……它确实是最具有现实意义的场景，但是你能够进入到工厂的实际产品、并且真正把具身智能方案变成工厂工艺流程的一个现实部分，这个<strong>难度比较大</strong>。所以从讲故事的角度来讲，（会先）找几个这种更好看的、相对<strong>容错度高</strong>的（场景）。」（82:52–83:21）</blockquote>
+<h3 id="06-embodied-ai-23">3.19 为什么出不了具身版 Scale AI（84:15–89:32）★</h3>
+<blockquote>「虽然具身智能还没有赚钱，但数据公司<strong>已经开始在赚钱了</strong>。」（84:15）</blockquote>
+<p>语言模型时代出了 Scale AI（后被 Meta 收购），具身能不能复制？答案是不能，理由讲得非常干净：</p>
+<blockquote>「语言模型首先来说它的数据的 <strong>availability 是非常高的</strong>——我大量的互联网数据都在那儿，获得这些数据是相对容易的，只是这些数据要去做清洗、要去优化。所以这是一个<strong>最根本的东西：源头简单</strong>。那我要做的是<strong>大规模的劳动</strong>，找人去做标注，标注方法要准确，然后我能找到足够高性价比的劳动力去干这件事情。」（85:15–85:44）</blockquote>
+<p>而具身恰好相反（85:44–86:44）：</p>
+<blockquote>「具身里面最大的问题是什么呢？它的<strong>场景是分散的，数据是散落在不同的场景里面，而且都有它自己的跟场景高度耦合的特点</strong>。比如说你在一个超市里面的这种你需要的数据，和你在一个工厂里面的数据，性质就是不一样——他<strong>踩什么东西、需要什么样的精度、从什么角度去踩、用什么传感器去踩、踩哪几个维度、怎么去组合</strong>，都是不一样的。这些东西你一家数据公司很难有（能力）：第一，你有没有（办法）大规模地切入到（这些场景）；第二，你对这些场景的理解使得你知道<strong>应该去标注什么数据</strong>。我觉得这个对于一家第三方数据公司来讲都是很有挑战的。」（85:44–86:44）</blockquote>
+<p>所以路径回到&quot;头部公司自建&quot;，以及&quot;整合&quot;（87:14–89:32）：</p>
+<blockquote>「我觉得会<strong>整合</strong>。……像（某些公司）很明确，它实际上后面是有一个大的具身公司去把它给<strong>分立</strong>出来的。也就是说，它们存在的价值在于背后有一个比较头部的具身公司，想把这块业务以一个独立的方式来处理；或者是可能多家规模小一点的（公司）大家合作，一起去形成共识，合作去投一家、或者扶持一家数据公司，把这些活都包出去。这样才能形成一定的规模化——<strong>这些数据公司你一定要形成规模化才有价值</strong>。」（88:05–89:32）</blockquote>
+<h3 id="06-embodied-ai-24">3.20 数据工厂：1.3 亿、4500 万与&quot;承诺回购&quot;（89:32–93:29）★</h3>
+<p>金额与模式：</p>
+<blockquote>「各地也在兴建非常多的数据工厂，数据工厂里面已经出现了<strong>几千万甚至上亿元</strong>的项目，比如<strong>河南南阳训练基地 1.3 亿</strong>、（北京）<strong>石景山（转写不清）将近 4500 万</strong>。」（89:32–90:00）</blockquote>
+<p>商业模式有三种（90:00）：<strong>建起来后给项目方交付机器人、数据设备；以及运营中心。</strong></p>
+<p>关联交易的普遍性（90:58–91:28）：</p>
+<blockquote>「至少在去年到今年年初、或者一季度上半年，应该是一个<strong>比较普遍</strong>的现象。」——即&quot;钱在几个比较关联的主体里流转&quot;。</blockquote>
+<p>而数据采集中心是除科研以外最大的买方（91:28–91:59）：</p>
+<blockquote>「数据采集中心实际上是除了科研之外，在国内应该是购买机器<strong>可能是最大的一个</strong>（买方）。另外，往往的模式都是<strong>主体（本体）公司和地方共建数据采集中心，然后本体公司承诺回购数据</strong>。」</blockquote>
+<p>问题在于共识变了（91:59–93:29）：</p>
+<blockquote>「具身的数据到底应该以什么为主？是以真机为主？以（人类视频/遥操）为主？还是以仿真为主？在这两年里面发生了比较大的认知或者共识的变化。那么之前做的这些数据采集中心，它到底这些数据有多大的价值？……它到底是真正起到了给具身本体提供高质量数据的作用，还是说它可能在某个特定的时间去满足了<strong>一些公司以及地方政府、或者中间运营方各自的在某个特定时点的经济需求</strong>？我觉得这个是要去分辨的。」（91:59–92:59） 「另外一个佐证就是，目前来看具身智能进入到实质产业里面去应用的比例<strong>非常低</strong>。那是不是也能说明，前期的、或者是结合场景的高质量数据实际上<strong>非常有限</strong>？那就是这些数据采集中心的作用可能并没有很好地体现出来。」（92:59–93:29）</blockquote>
+<h3 id="06-embodied-ai-25">3.21 上市与监管：这是减分项（93:57–97:03）</h3>
+<blockquote>「肯定是<strong>减分</strong>。这个事情自从那个——我们都不提名字——具身（智能）的创始人、（某）港股上市公司创始人，我们应该也见过，<strong>捅破了这个行业的潜规则</strong>以后，实际上我们看到整个具身（公司）的上市进度<strong>已经慢下来了</strong>。」（93:57–94:25） 「监管对于这些具身公司的<strong>营收的真实性</strong>（它不是人为做出来的、是（有）真实需求的真实性）、<strong>可持续的成长性</strong>、以及<strong>未来可盈利的概率</strong>，现在被严格地在（审查）。」（94:25–94:54）</blockquote>
+<p>数据采集中心的归属（95:31–96:02）：</p>
+<blockquote>「一窝蜂地（建），而且是很<strong>雷同</strong>、而没有产生实质性的高质量的输出，那这种<strong>一定存在泡沫</strong>——泡沫总是要去、可能最后要被<strong>捅破一部分</strong>。」</blockquote>
+<p>再加一层市场约束（96:33–97:03）：大量公司选在港股，&quot;港股上市<strong>基本上都破发</strong>了&quot;，&quot;资本市场对于这么大量的具身（公司）上市、它们的真实（业绩）表现或者落地的表现，认可度是有限的&quot;，所以&quot;上市监管上收紧……<strong>是一个必然的现象</strong>&quot;。</p>
+<h3 id="06-embodied-ai-26">3.22 宇树 vs 优必选：市值差距从哪来（97:03–100:29）</h3>
+<div class="tw"><table><thead><tr><th>维度</th><th>宇树</th><th>优必选</th></tr></thead><tbody><tr><td>形态标签</td><td>&quot;占了一个<strong>人形</strong>的优势&quot;</td><td>&quot;第一代人形&quot;</td></tr><tr><td>运控表现</td><td>手帕舞、单点精细</td><td>&quot;500 台小机器人一起跳舞&quot;，&quot;运控、以及阵列性&quot;</td></tr><tr><td>主要出货</td><td><strong>科研市场</strong>，&quot;全球基本上是一个绝对的领先地位&quot;</td><td>早年最大出货在<strong>教育</strong>——&quot;本质上可以理解成一种大型（玩具）&quot;</td></tr><tr><td>财务</td><td>&quot;已经盈利&quot;&quot;毛利已经盈利&quot;</td><td>—</td></tr><tr><td>产业渗透</td><td>同样有限</td><td>同样有限</td></tr></tbody></table></div>
+<p>所以市值的差距，在王志总看来不只是&quot;人形&quot;这一个标签：</p>
+<blockquote>「虽然说做的都是这种我们以本体为主的，但这两点刚才说的那几个方面，决定了宇树的市值。」（100:00）</blockquote>
+<figure class="fig"><img src="../figs/emb-17-valuation.jpg" alt="图｜机器人板块估值（2026-11-06 收盘）：宇树科技 2,656 亿、优必选 1,536 亿、埃斯顿 1,435 亿，右侧为营收与倍数对照" loading="lazy"><figcaption>图｜机器人板块估值（2026-11-06 收盘）：宇树科技 2,656 亿、优必选 1,536 亿、埃斯顿 1,435 亿，右侧为营收与倍数对照</figcaption></figure>
+<h3 id="06-embodied-ai-27">3.23 宇树最难复制的是什么（100:29–104:25）★</h3>
+<p>伊凡问&quot;成本、运控、还是产品？&quot;，答案是<strong>一层能力</strong>，不是一个点：</p>
+<blockquote>「宇树的核心实际上是 <strong>System 0，到一部分的 System 1</strong>，应该是这么去看这个问题。」（100:29） 「它的最大禀赋是它整个 <strong>System 0 这一层的整套能力</strong>——包括它的<strong>运动控制的工程化</strong>能力、包括它<strong>整机产品定义</strong>的能力、包括它的整个<strong>供应链制造</strong>（它现在能把成本做得相当有竞争力，同时又保持较好的毛利）。这几点都是长期积累下来的一个整体性能力。」（101:01–101:25）</blockquote>
+<p>第二个壁垒是市场，而不是技术：</p>
+<blockquote>「它已经在<strong>科研市场</strong>——因为工业市场现在还没有大规模打开，目前最看得见、最有价值的市场就是科研市场——已经树立了较好的<strong>品牌和渠道</strong>。这个能力……它已经牢牢地守住了当前<strong>最有价值的一个市场</strong>。而且由于使用它的本体，就意味着未来它有可能去和<strong>最好的大脑</strong>去结合，来进一步优化它的本体。」（101:25–102:50） 「从这个角度来讲，整个<strong>硬件平台的成熟度和市场占有率是很难复制的</strong>。」（102:50）</blockquote>
+<p>后来者的机会窗口只有一个（103:20–104:25）：</p>
+<blockquote>「我觉得如果宇树<strong>不犯错</strong>的话，确实机会不大。除非……科研市场除了前面运控这些之外，出现了<strong>新的集中性需求</strong>，而宇树没有跟上去、有人填上去了。比如说科研更多去研究<strong>精细化的末端执行</strong>，而宇树的灵巧手这些东西<strong>不具有那么强的竞争力</strong>，有人比他竞争力更强，那有可能会形成一定的切换。」（103:20–104:25）</blockquote>
+<h3 id="06-embodied-ai-28">3.24 3000 亿的定价：事件驱动（104:25–110:00）★</h3>
+<p>伊凡问得很直接：&quot;现在给宇树的估值是真实价值还是高估？你把它当硬件公司、机器人公司，还是下一代具身智能公司看？&quot;</p>
+<blockquote>「<strong>事件驱动、情绪导致</strong>的估值在不断变化。因为今天好像又跌了 11% 还是 13%，今天又跌了；但前一段时间又反弹，很快就反弹到 <strong>3000 以上</strong>了。」（104:54）</blockquote>
+<p>他自己的拆法是&quot;上市时的两条硬信息 + 一条叙事&quot;（105:24–106:23）：</p>
+<ol><li><strong>主要客户来自科研用户</strong>；</li><li><strong>研发费用占比相对来讲并不算高</strong>；</li><li>王兴兴上市时说&quot;这个行业的起点大概还有<strong>五到十年</strong>&quot;。</li></ol>
+<blockquote>「这几个点结合起来，使得（市场对）宇树之前（有）这个<strong>光环</strong>。」（106:23）</blockquote>
+<p>而这轮反弹的宏观原因，是一个很有价值的资金流观察：</p>
+<blockquote>「因为 <strong>AI Infra 这一波现在出现了巨大的调整</strong>，使得一部分资金实际上就回头——在美国也是一样——进入到<strong>体量相对小、但目前来讲在叙事上还没有发生大的向下转折</strong>的物理 AI 里面。」（106:23–106:50）</blockquote>
+<p>10 月（转写&quot;10 点&quot;）发生的几件事，是本讲的&quot;催化剂清单&quot;（106:50–108:18）：</p>
+<blockquote>「① 王兴兴改了口风……他在最近一次公开会议上表达说，这个（落地）时间可能就<strong>两到三年</strong>；以前他没有太重视人工智能大模型的能力。② 就是（某基模）出来以后，包括苹果，他们发现<strong>直接用基模就能以很高的成功率完成若干动作</strong>。」（106:50–107:19）</blockquote>
+<p>但他马上给了这条利好的边界：</p>
+<blockquote>「如果我们仔细去分析，其实当然没有它表面看到的那么乐观——实际上它做的东西都是 <strong>pick and place</strong> 这样的动作，它没有做那种<strong>接触形变</strong>等等复杂动作。」（107:19–107:48）</blockquote>
+<p>那为什么股价还是涨了？因为&quot;卡点&quot;消失了：</p>
+<blockquote>「作为一个主流的本体公司，原来大家可能诟病的是，它<strong>没有在开发大脑模型上花太多的投入</strong>。那么到现在呢，发现基模公司能把这事情干了——那不需要他做太多投入。<strong>以前没有做太多投入这件事情，不再成为一个卡点。</strong>」（107:48–108:18） 「当然我认为是没有那么简单的……但至少来说，这个东西可以去获得了——你就直接去用基模就行了。它由于有这个本体，然后结合一个好的基模，自己在中间做一部分实际的开发，它可能就变成……不仅仅是一个做科研的硬件本体，而是一个可以去完成这种泛化场景的智能任务的、<strong>软硬结合的公司</strong>。」（108:18–108:48）</blockquote>
+<p>所以估值是动态的，因为<strong>底层变量仍未收敛</strong>（109:45–110:55）：</p>
+<blockquote>「还是要回到这一点：整个具身智能的<strong>技术路线仍然存在着没有收敛</strong>。」（109:45）</blockquote>
+<p>而这半年真正变了的三件事（110:00–110:55）：</p>
+<ol><li>基模能更多参与进来，&quot;加快本体在做认知规划、任务拆解这些方面的落地&quot;；</li><li>&quot;大家觉得没必要去拘泥一定是人形&quot;；</li><li>&quot;现在先要解决具体场景——<strong>光发 paper 已经没用了</strong>，一定要做到具体场景去解决问题&quot;。</li></ol>
+<h3 id="06-embodied-ai-29">3.25 宇树 vs 智元：硬件保底 vs 全栈（110:55–112:53）★</h3>
+<p>两种商业化路线的对照，讲得很精准：</p>
+<div class="tw"><table><thead><tr><th></th><th>宇树</th><th>智元</th></tr></thead><tbody><tr><td>定位逻辑</td><td>&quot;更多还是想把<strong>硬件本体</strong>做好&quot;</td><td>&quot;一开始就做了一个更大的<strong>全栈</strong>&quot;</td></tr><tr><td>商业模式底色</td><td>&quot;不管最终是谁去交付一个可应用、可使用的智能机器人，<strong>大概率会采用它的本体，或者它本体中的大部分</strong>（手不一定是它的，但整个运动这些东西还是它的）&quot;</td><td>&quot;不光是<strong>技术全栈</strong>，它把<strong>商业</strong>也给它做了一个纳入&quot;</td></tr><tr><td>讲者的评价</td><td>&quot;这是它这个公司的<strong>底色</strong>，或者说<strong>保底</strong>的东西&quot;</td><td>&quot;当然这里面也形成一种<strong>循环交易</strong>等等的问题&quot;</td></tr></tbody></table></div>
+<p>（&quot;循环交易&quot;这四个字，与前面 3.6、3.20 讲的&quot;数据采集中心 + 承诺回购&quot;是同一类结构性现象。）</p>
+<h3 id="06-embodied-ai-30">3.26 GPT 时刻的两个判据（113:49–121:26）★</h3>
+<p>伊凡问&quot;到了 GPT 时刻，用什么标准测它到了&quot;，王志总给了两条，都非常可操作：</p>
+<p><strong>判据一：真实、高标准的使用。</strong></p>
+<blockquote>「这些场景我是<strong>真实地已经大规模进入到场景里面去</strong>，比如工业用户把它排入了它的整个流程，然后宏观（层面）的经济和生产、制造、运营的考核指标——比如<strong>平均故障时间、故障率、连续运行的稳定性</strong>——都已经达到了工业客户能接受的程度，<strong>不低于</strong>之前应用具身智能之前的这个标准。我觉得这是我去衡量是不是达到 GPT 时刻的、我可能最重视的两个点之一：<strong>真实使用，高标准的真实使用</strong>。」（116:14–117:15）</blockquote>
+<p><strong>判据二：形体可灵活组合。</strong></p>
+<blockquote>「这个<strong>形体是可以去灵活地组合搭配</strong>的。……我很快地换一个不同的手，上去以后就马上能用；还是一个旋转的东西、电机驱动的旋转的东西，或者说其他的东西；我是能用一个长臂还是一个短臂——就是我有<strong>不同的可更换的躯体，但是这个躯体基于一个统一的硬件底座、以及统一的软件算法</strong>，就是可以<strong>即插即用</strong>的。这个是我心里觉得衡量它是不是能够进入 GPT 时刻的一个很重要的东西。」（115:44–116:14）</blockquote>
+<p>他还给了类比，把&quot;具身&quot;和&quot;计算机&quot;接上了：</p>
+<blockquote>「我们不可能把这个 A 的手接到 B 的肩膀上去，但是具身肯定它是具有这种灵活性的。它本质上就是——我们现在看到所有的计算机实际上都是可以去<strong>模块化</strong>地、根据不同需求拼出不同的规模、或者拼出它不同的功能来的。」（117:44）</blockquote>
+<p>对形态的判断（114:48–115:18）：</p>
+<blockquote>「我的看法是在<strong>工业</strong>里面，它的形体首先<strong>不一定需要是人形</strong>，大概就不是人形。至于会是一个比较统一的形体，还是几种形体的组合，我个人倾向于<strong>有几种形体组合</strong>。」</blockquote>
+<p>家庭的时间表（113:49–114:48）：</p>
+<blockquote>「<strong>家庭今天是放最后的</strong>，我认为 <strong>2030 年家庭应该也解决不了</strong>，就不可能说能够规模化地进入到家庭去。或者它只能是……像<strong>扫地机</strong>等等这些上面，它有一个更通用化的、类似于家用（机器人）的（形态）。这是相对比较现实的。」</blockquote>
+<p>而 GPT 时刻的空间路径（120:26）：</p>
+<blockquote>「我认为是在一个<strong>具有足够代表性</strong>的场景中，能够很完美、或者符合我们心里那种（预期）——至少比人的操作标准能高（一点），达到这样一个<strong>稳定的输出</strong>的时候，我觉得这是它的 GPT 时刻。因为那个时候它的经验积累、数据采集、数据回流、数据分析，以及如何配合这些经验，就能够更快地<strong>推广到其他场景</strong>上去。」</blockquote>
+<figure class="fig"><img src="../figs/emb-20-gpt.jpg" alt="图｜GPT 时刻需要什么：① 需要多少数据 ② 比数据更重要的是什么 ③ 有没有自己的 Scaling Law" loading="lazy"><figcaption>图｜GPT 时刻需要什么：① 需要多少数据 ② 比数据更重要的是什么 ③ 有没有自己的 Scaling Law</figcaption></figure>
+<h3 id="06-embodied-ai-31">3.27 最被低估的环节：传感器与执行器（121:50–125:20）★</h3>
+<p>这是全讲最后、也最有信息量的一段。伊凡问&quot;哪些环节现在被低估、钱还没堆进去&quot;，答案是硬件：</p>
+<blockquote>「我个人可能会选<strong>偏硬件</strong>的东西，就是<strong>传感器以及关键零部件</strong>。因为他们可能更多地会决定——我们刚才说——<strong>决定了最终这个数据我到底要采多少才能用、回传多少才能用</strong>。我觉得它的重要性是<strong>不亚于模型算法本身</strong>的，而这个部分在叙事的、或者说在信息推广的场景中间，它在宣传上被重视的程度是<strong>远远不如</strong>像算法模型那样。」（122:19–122:51）</blockquote>
+<p>具体缺什么（123:54–125:20）：</p>
+<blockquote>「比如<strong>电容式</strong>的、<strong>视触觉</strong>式的、<strong>霍尔传感器</strong>式的，不同的技术路线都在走。……目前的不同类型技术路线，它们在性价比上、或者它适用的精度上是不一样的，体积也是不一样的，复杂度也是不一样的。<strong>但是对于人来说</strong>——人皮肤上有大量的小的触点、这些触觉细胞、末梢的细胞，我们其实就靠这么一个<strong>简单的、基本均一化的感知</strong>，就能够获取非常复杂的（触觉）信号。这个实际上目前具身里面<strong>还没有收敛到这样的（方案）</strong>。」（124:18–125:20）</blockquote>
+<p>第二个缺口是执行器：</p>
+<blockquote>「还有就是在执行的时候，我们能不能做<strong>精细的、非常非常高精度</strong>的、比如<strong>微米级的转动的电机</strong>。这些东西我觉得都是有很大的提高空间的。」（125:20）</blockquote>
+<p>一个可以验证的产业信号（125:52）：</p>
+<blockquote>「今年特别明显——<strong>10 年前认识的一些传感器公司，好像今年情况都已经变好了</strong>，我觉得这个趋势在逐渐地起来。」</blockquote>
+<h3 id="06-embodied-ai-32">3.28 收尾：趋势会减少，落地会更多（126:16–128:10）</h3>
+<blockquote>「我们和上次聊具身相比，确实很多东西就在这么短短的大概一个季度、半年的时间里面变得更<strong>清晰化</strong>了。」（126:42） 「如果我们再过半年再回来看的时候，可能又有更不一样的东西。我觉得它<strong>一直是在往前走的</strong>，这个确实是没有变的。只是这个——就像刚才的曲线一样——从这个开始的时候、画面完了以后，走到一个比较现实的这样一个（位置）。」（127:11） 「我相信<strong>趋势会减少，落地会更多</strong>。」（127:41）</blockquote>
+<hr>
+<h2 id="06-embodied-ai-33">四、术语订正与关键数据</h2>
+<h3 id="06-embodied-ai-34">4.1 术语订正表</h3>
+<div class="tw"><table><thead><tr><th>转写</th><th>应为</th><th>依据 / 说明</th></tr></thead><tbody><tr><td>巨声 / 巨深 / 聚成 / 据证 / 居身 / 巨圣 / 机身 / 巨神 / 决生</td><td><strong>具身（智能）</strong></td><td>全篇</td></tr><tr><td>语述 / 语书 / 语速 / 语术</td><td><strong>宇树</strong></td><td>上下文（上市、春晚、财报）</td></tr><tr><td>赤原 / 资源</td><td><strong>智元（机器人）</strong></td><td>&quot;全栈&quot;&quot;商业化路线&quot;语境</td></tr><tr><td>志平方</td><td><strong>智平方</strong></td><td>具身公司，10 亿以上融资名单</td></tr><tr><td>千寻</td><td><strong>千寻智能</strong></td><td>同上</td></tr><tr><td>乐剧</td><td><strong>乐聚</strong></td><td>数据工厂中标主体列举</td></tr><tr><td>波生动力</td><td><strong>波士顿动力</strong></td><td>液压→电动</td></tr><tr><td>科达</td><td><strong>柯达</strong></td><td>&quot;胶卷扔不掉&quot;</td></tr><tr><td>传染器</td><td><strong>传感器</strong></td><td>全篇</td></tr><tr><td>关键点不见</td><td><strong>关键零部件</strong></td><td>&quot;最被低估的环节&quot;</td></tr><tr><td>素材（公司 / 中心 / 工厂）</td><td><strong>数据（采集公司 / 采集中心 / 数据工厂）</strong></td><td>全篇同音</td></tr><tr><td>林乔手 / 林强手 / 林小</td><td><strong>灵巧手</strong></td><td>末端执行</td></tr><tr><td>增基 / 政治数据</td><td><strong>真机（数据）</strong></td><td>数据金字塔第一层</td></tr><tr><td>写率 / 协力</td><td><strong>斜率</strong></td><td>伊凡复述卢策吾&quot;数据和模型的斜率&quot;</td></tr><tr><td>逆卷回路</td><td><strong>逆动力学（回路）</strong></td><td>System 0 语境</td></tr><tr><td>四处决式</td><td><strong>视触觉（式）</strong></td><td>与电容式、霍尔式并列</td></tr><tr><td>即杀即救</td><td><strong>即插即用</strong></td><td>GPT 时刻判据二</td></tr><tr><td>全占 / 权占 / 权战</td><td><strong>全栈</strong></td><td>全篇</td></tr><tr><td>人形 → 人行 / 人性 / 人心 / 仁行</td><td><strong>人形</strong></td><td>全篇</td></tr><tr><td>影视空间</td><td><strong>隐式空间</strong></td><td>&quot;生成这种隐式空间的规则&quot;</td></tr><tr><td>幻化能力</td><td><strong>泛化能力</strong></td><td>多处</td></tr><tr><td>结偶</td><td><strong>解耦</strong></td><td>&quot;更快的和本体解耦&quot;</td></tr><tr><td>大楼龙形公司 / 大老公司</td><td><strong>（具身）大模型公司</strong></td><td>与&quot;大脑公司&quot;同指</td></tr><tr><td>网络块组装 / 光固块</td><td><strong>光模块（组装）</strong></td><td>62:29 举例&quot;插拔&quot;</td></tr><tr><td>CIO 公司</td><td><strong>CRO 公司</strong></td><td>12 万实验人员</td></tr><tr><td>经路</td><td><strong>精度</strong>（据上下文推测）</td><td>&quot;在精度方面是有差距的&quot;&quot;满足精度要求&quot;</td></tr><tr><td>西瓜所</td><td><strong>中科院自动化所</strong>（圈内戏称&quot;西瓜所&quot;）</td><td>吴老师所</td></tr><tr><td>王玉清把口吻</td><td><strong>王兴兴改口风</strong></td><td>上下文：公开会议、时间表、大模型能力</td></tr><tr><td><span class="nw">2016 年</span></td><td><strong>2026 年</strong></td><td>&quot;每一年倍数增长……钱向头部集中&quot;</td></tr><tr><td>10 点里面</td><td><strong>10 月里面</strong></td><td>其后所述为&quot;最近&quot;事件</td></tr><tr><td>BOA</td><td><strong>疑为 VLA</strong>（或&quot;VLA + 分层模型&quot;并提），未核实</td><td>74:23</td></tr><tr><td>Astral / Fable 5.2</td><td><strong>未核实</strong>的模型名，只记情节（基模开始能做机器人动作）</td><td>28:51、107:19</td></tr><tr><td>石井山三崎</td><td><strong>北京石景山</strong>（转写不清）</td><td>与&quot;河南南阳训练基地&quot;并列</td></tr><tr><td>优秘选 / UB 选</td><td><strong>优必选</strong></td><td>第一代人形</td></tr><tr><td>光像科技</td><td><strong>未核实</strong>，只记&quot;做汽车（产线）相关&quot;</td><td>62:58</td></tr><tr><td>客行 / 蜜蜂</td><td><strong>未核实</strong>的数据公司名，只记&quot;背后有大公司分立&quot;</td><td>88:05</td></tr><tr><td>吴艺明</td><td><strong>姓名用字未核实</strong>（中科院自动化所，&quot;拓扑重构&quot;路线）</td><td>06:15</td></tr></tbody></table></div>
+<h3 id="06-embodied-ai-35">4.2 关键数据</h3>
+<div class="tw"><table><thead><tr><th>数字</th><th>内容</th><th>出处</th></tr></thead><tbody><tr><td><strong>80%+ / 10%</strong></td><td>上半年至三季度，超过 80% 的融资进入不到 10% 的公司</td><td>22:10</td></tr><tr><td><strong>10 亿+</strong></td><td>融资分四块：全栈 / 整机 + 本体拿最多，关键模组、数据、基础设施最少</td><td>22:41–23:09</td></tr><tr><td><strong>2.64%</strong></td><td>宇树&quot;智能制造与巡检&quot;占行业应用比例；去掉巡检 <strong>&lt;1%</strong></td><td>62:29</td></tr><tr><td><strong>9%</strong></td><td>宇树&quot;行业应用&quot;整体占比</td><td>62:29</td></tr><tr><td><strong>8–10 小时 → 一半</strong></td><td>人类第一人称数据采集时长与有效占比（&quot;占到一半已经非常好&quot;）</td><td>77:05</td></tr><tr><td><strong>几千小时</strong></td><td>某个具体场景做到&quot;很好表现&quot;所需数据量（个案，非通例）</td><td>77:30</td></tr><tr><td><strong>12 万</strong></td><td>中国 CRO 行业实验相关人员规模</td><td>73:27</td></tr><tr><td><strong>1.3 亿 / 4500 万</strong></td><td>河南南阳训练基地、北京石景山项目金额</td><td>89:32</td></tr><tr><td><strong>30 个</strong></td><td>数据工厂中标主体中的数据中心数量（其次为宇树、乐聚等）</td><td>90:00</td></tr><tr><td><strong>10 年</strong></td><td>中国供应链优势的&quot;可预期窗口&quot;</td><td>43:27</td></tr><tr><td><strong>5–10 年 / 2–3 年</strong></td><td>王兴兴&quot;上市时说&quot;的行业起点 vs &quot;现在改口&quot;的落地时间</td><td>105:24、106:50</td></tr><tr><td><strong>3000 以上</strong></td><td>宇树市值反弹位置（亿元，据语境）</td><td>104:54</td></tr><tr><td><strong>11% / 13%</strong></td><td>录制当日跌幅（讲者自己也不确定具体数）</td><td>104:54</td></tr><tr><td><strong>2030</strong></td><td>讲者判断家庭场景&quot;也解决不了&quot;规模化</td><td>113:49</td></tr></tbody></table></div>
+<hr>
+<h2 id="06-embodied-ai-36">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>概念是否收敛</td><td><strong>没有</strong>。四人四说，世界模型定义也未统一；但&quot;是推演、不必是人形&quot;是共识</td></tr><tr><td>与上一代自动化的关系</td><td><strong>不是替代，是接&quot;传统自动化解决不了的那部分&quot;</strong>（小批次多样 + 精细）</td></tr><tr><td>上一代龙头能否翻身</td><td>难——软硬件同时换代，且&quot;段式转换&quot;极难</td></tr><tr><td>价值链水分</td><td>数据公司最薄 → 大脑公司第二 → <strong>全栈最终胜出</strong>（&quot;要在物理世界交付&quot;）</td></tr><tr><td>本体 vs 大脑</td><td><strong>&quot;相同的，就看谁做得快&quot;</strong>；胜负手在 <strong>System 1</strong></td></tr><tr><td>数据公司</td><td>出不了具身版 Scale AI（源头分散 + 与场景耦合），会被整合或内化</td></tr><tr><td>最有价值的数据</td><td><strong>真机数据</strong>；人类视频与合成数据只是&quot;把本体启动起来&quot;</td></tr><tr><td>人形</td><td>叙事产物（&quot;人是自恋的&quot;）；<strong>轮式双臂已成主流</strong>；工厂最终也未必是人形</td></tr><tr><td>家庭</td><td>一定最后；<strong>2030 年也难规模化</strong>；先商业、再迁移</td></tr><tr><td>工厂</td><td>最难（容错度低、节拍与良率苛刻），但&quot;最具现实意义&quot;</td></tr><tr><td>中国供应链</td><td>&quot;全，大而全，能用但不一定好用&quot;；高精度传感器与电机仍缺；窗口 <strong>约十年</strong></td></tr><tr><td>美国再工业化</td><td>会以&quot;盟友 + 更自动化&quot;的方式实现；<strong>很可能由马斯克推动</strong></td></tr><tr><td>最被低估的环节</td><td><strong>传感器 + 关键零部件 + 微米级电机</strong>，重要性不亚于算法</td></tr><tr><td>具身 GPT 时刻</td><td>两判据：<strong>不低于人工的稳定真实使用</strong> + <strong>形体即插即用组合</strong>；会在单场景先发生</td></tr><tr><td>投资偏好</td><td>倾向投<strong>全栈</strong>，或能通过战略合作形成全栈的公司</td></tr><tr><td>半年后的走向</td><td>&quot;<strong>趋势会减少，落地会更多</strong>&quot;</td></tr></tbody></table></div>
+<hr>
+<h2 id="06-embodied-ai-37">六、未展开与留白</h2>
+<ol><li><strong>&quot;研发费用占比不高&quot;这个事实，没有被追问它的后果。</strong> 它是宇树上市时被诟病的关键点（105:24），后面又被&quot;基模能替我做大脑&quot;解掉了。但如果一家本体公司长期不投大脑，它到底是在<strong>省钱</strong>，还是在<strong>放弃 System 1</strong>？这个问题没有答案，而它恰恰是&quot;本体 vs 大脑&quot;那一节的核心。</li><li><strong>宇树的毛利率没有给数字。</strong> 只说&quot;成本做得相当有竞争力，同时又保持较好的毛利&quot;（101:01）。这是&quot;最难复制的能力&quot;的证据链里唯一缺的一环。</li><li><strong>&quot;80% 资金进前 10%&quot;没有给出分母。</strong> 是上半年、三季度还是全年？口径是全行业融资总额还是仅 10 亿以上？讲者自己说&quot;如果我没记错的话&quot;，属于印象性数据。</li><li><strong>&quot;零星几家破产&quot;没有任何例子或规模。</strong> 而破产恰恰是判断&quot;泡沫出清进度&quot;最硬的指标——比融资额硬得多。</li><li><strong>&quot;循环交易&quot;&quot;循环融资&quot;讲了三次，但没有一次拆结构。</strong> 谁给谁钱、钱如何回到投资人手里、回购承诺如何入账，全部留白。这是理解这一轮泡沫的<strong>会计层</strong>，讲者只到了现象层。</li><li><strong>&quot;监管收紧&quot;只给了方向，没有给规则。</strong> 提到&quot;营收真实性、可持续成长性、可盈利概率&quot;，但没有任何具体条款或窗口指导的形态。</li><li><strong>美国那一节缺一个数字</strong>：&quot;美国对自动化的需求比中国更强&quot;是定性判断，没有给出美国工业机器人密度、人力成本缺口、或者具身相关融资规模做对照。</li><li><strong>&quot;教育科研是最大买家&quot;这个结构没有被评价。</strong> 科研市场被他称为&quot;当前最有价值的一个市场&quot;（101:25），但一个由科研经费支撑的市场，其<strong>可持续性</strong>与<strong>天花板</strong>如何？与&quot;教育采购本质是大型玩具&quot;（优必选那段）之间的张力，没有处理。</li><li><strong>&quot;人形很难融到钱了&quot;（02:07）与&quot;宇树拿走了最多的钱&quot;之间的因果没有拆。</strong> 是资本转向轮式双臂，还是转向全栈，还是仅仅收缩？三种解释在文本里都能找到支持。</li><li><strong>GPT 时刻的判据二是&quot;形体可组合&quot;，但没给成本约束。</strong> 统一底座 + 可换躯体，在工程上意味着接口标准化，而标准化通常与&quot;更低的单品毛利&quot;同时到来——这对&quot;本体公司保底&quot;的逻辑是压力而不是利好，讲者没有讨论。</li><li><strong>&quot;微米级电机&quot;没有说是哪一类。</strong> 谐波减速器、无框力矩电机、空心杯电机、行星滚柱丝杠——国内各自差距不同，笼统说&quot;很缺&quot;会掩盖结构性差异。</li><li><strong>全程没有讨论估值方法。</strong> 3000 亿对应多少台、多少收入、多少倍 PS，一个字没提。对一个&quot;事件驱动、情绪导致&quot;的定价（104:54），这是最该给的一张表。</li></ol>
+<hr>
+<h2 id="06-embodied-ai-38">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 05《AIDC 万亿新基建何时休》</strong>：两讲是同一枚硬币的两面。AIDC 讲&quot;智能对<strong>电与机柜</strong>的胃口&quot;，具身讲&quot;智能对<strong>手与传感器</strong>的胃口&quot;。而王志总在 05 讲的&quot;上架率不及格、使用率更低&quot;，在这一讲换了个形式出现——<strong>数据采集中心的&quot;上架率&quot;（采了多少有用数据）同样不及格</strong>。同一个方法论：<strong>先拆定义，再谈量级。</strong></li><li><strong>↔ 04《十万平米 WAIC 背后》</strong>：那一讲的结论是&quot;应用层可能真的突破了&quot;，这一讲给出一个反例校准——<strong>在物理世界里，&#x27;能演示&#x27;与&#x27;能交付&#x27;之间隔着一条容错度的河</strong>。展厅里那个&quot;只会跳舞打鼓&quot;的中国具身，就是 WAIC 叙事在海外展台上的真实折价。</li><li><strong>↔ 02《重建与引领：半导体》</strong>：这一讲的&quot;高精度传感器、高精度电机仍缺&quot;直接续上半导体那一讲的&quot;木桶短板上移&quot;。区别是：半导体补的是<strong>制程与设备</strong>，具身补的是<strong>感知与执行</strong>——而后者恰恰是&quot;中国供应链全但不精&quot;最典型的两块。</li><li><strong>↔ 01《AI 进化论》</strong>：第一讲把&quot;场景决定浪潮生死&quot;立为第一条判断轴。这一讲是这条轴的第四次验证：技术（大模型 + 本体）都到位了，<strong>场景（工业容错度、家庭安全性）还没到位</strong>，于是浪潮卡在&quot;火与冰&quot;之间。</li><li><strong>↔ 03《商业航天：雄心与软肋》</strong>：两讲共享同一个句式——&quot;雄心&quot;在前，&quot;软肋&quot;在供应链与量产。航天卡在发射成本与复用，具身卡在数据与灵巧手。<strong>都是&quot;能造出来&quot;与&quot;能量产且算得过账&quot;之间的距离。</strong></li><li><strong>↔ 宏观与市场 05《讲讲通胀》</strong>：陈鹏讲&quot;供给稳定是通胀的隐含前提&quot;。具身这一讲提供了这条命题的产业版本：<strong>&quot;技术工人从趋势来讲是越来越少的&quot;</strong>（67:15）——劳动力供给的收缩，是具身智能需求侧最底层的驱动。同一件事，一个从货币看，一个从产线看。</li><li><strong>↔ 政策与理论 04/05《有为＋有效市场》</strong>：张子彤讲&quot;有为政府要补偿先行者正外部性、要供给基础设施&quot;，还专门讲了&quot;<strong>场景构建</strong>&quot;——从圈定产业转向圈定场景。这一讲的地方数据工厂（南阳 1.3 亿、石景山 4500 万、本体公司与地方共建 + 承诺回购）就是&quot;场景构建&quot;的<strong>一次走偏</strong>：政府出了钱、企业出了本体、数据却没形成高质量资产。<strong>同一个政策工具，正确用法与错误用法的差别，全在&quot;考核什么&quot;。</strong></li><li><strong>↔ 投资行为学（陈晓丹）</strong>：这一讲几乎是行为金融的现场教学。&quot;人是自恋的&quot;（55:14）解释人形溢价；&quot;资本市场被叙事推动&quot;（54:45）解释估值脱离落地；&quot;事件驱动、情绪导致&quot;（104:54）解释 3000 亿的来回。<strong>宇树这只票，是这个系列里&quot;叙事定价 → 事实修正 → 叙事再定价&quot;最完整的一个样本。</strong></li></ul>
+<hr>
+<h2 id="06-embodied-ai-39">八、一句话记住这一讲</h2>
+<blockquote><strong>这一轮具身的火，是&quot;比特世界的无所不能&quot;和&quot;本体运动能力的跃升&quot;两层叠加烧起来的；冰在下面三层：概念没收敛、数据没标准、场景容错度不够。所以它的真相不是&quot;机器人要替代人&quot;，而是&quot;接住传统自动化解决不了的那一小块&quot;——小批次、常变、极精细。价值链上最薄的是数据（会内化），第二薄的是大脑（正被基模去魅），最终胜出的是能在物理世界做交付的全栈公司；而本体与大脑之争根本不是路线之争，是&quot;谁先把 System 1 做出来&quot;的速度之争。最被低估的环节不在模型，在传感器与微米级电机——因为它们决定了&quot;到底要采多少数据才够用&quot;。至于那个 GPT 时刻，判据只有两条：真机在真实流程里跑出不亚于人的稳定性，以及形体能即插即用地拼装。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>

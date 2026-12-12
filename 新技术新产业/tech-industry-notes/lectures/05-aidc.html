@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 · AIDC 万亿新基建何时休 · Tech &amp; Industry Notes</title>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1d2229; --dim:#4a5563; --faint:#868f9c;
+  --line:#e4dfd6; --accent:#9c6b18; --accent2:#2f5f8a; --quote:#f4efe4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:820px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:14px;
+  font-size:13px;color:var(--faint);font-family:-apple-system,"Segoe UI",sans-serif}
+.bar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.bar a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.bar .sep{color:#cfc8bb}
+.bar .nav{margin-left:auto;display:flex;gap:6px}
+.bar .nav a{border:1px solid var(--line);border-radius:3px;padding:3px 10px;background:#fff;
+  font-size:12.5px;color:var(--dim)}
+.bar .nav a:hover{border-color:var(--accent);color:var(--accent)}
+.bar .nav a.off{opacity:.32;pointer-events:none}
+main{max-width:820px;margin:28px auto 70px;padding:54px 26px 110px;background:var(--paper);
+  box-shadow:0 0 0 1px var(--line),0 2px 40px -20px rgba(0,0,0,.12)}
+h1{font-size:clamp(27px,4vw,37px);line-height:1.35;font-weight:700;margin:0 0 26px;
+  padding-bottom:24px;border-bottom:2px solid var(--ink)}
+h2{font-size:22px;font-weight:700;margin:56px 0 18px;padding-left:14px;
+  border-left:4px solid var(--accent);line-height:1.5}
+h3{font-size:17.5px;font-weight:700;margin:36px 0 12px;color:var(--accent2);line-height:1.6}
+h4{font-size:15.5px;margin:24px 0 8px;color:var(--dim)}
+p{margin:0 0 18px;color:var(--ink)}
+strong{font-weight:700;color:#0f1318}
+blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
+hr{display:none}
+figure.fig{margin:26px 0 30px}
+figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+  border-radius:3px;background:#fff}
+figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
+ul,ol{margin:0 0 20px;padding-left:26px}
+li{margin-bottom:9px;color:var(--ink)}
+code{background:#f0ece3;padding:1.5px 6px;border-radius:3px;font-size:.88em;
+  font-family:"Cascadia Code",Consolas,monospace;color:#7a4b12}
+pre{background:#f7f4ec;border:1px solid var(--line);border-radius:4px;padding:18px 20px;
+  overflow-x:auto;line-height:1.75;margin:20px 0}
+pre code{background:none;padding:0;color:#3a4149;font-size:13.5px}
+.tw{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7;background:#fff;
+  border:1px solid var(--line)}
+thead th{background:#f5f1e7;text-align:left;padding:11px 13px;font-weight:700;font-size:13.5px;
+  border-bottom:1.5px solid var(--line);color:#2b323b;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid #efeae0;vertical-align:top;color:var(--dim)}
+tbody td:first-child{color:var(--ink);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#fdfbf6}
+a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(47,95,138,.3)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.tc{white-space:nowrap;font-family:"Cascadia Code",Consolas,monospace;font-size:12.4px;
+  color:#9A3412;background:#FFF7ED;border:1px solid #FED7AA;border-radius:4px;padding:0 5px}
+.nw{white-space:nowrap}
+.toc{background:#faf7f0;border:1px solid var(--line);border-radius:4px;padding:20px 24px 14px;margin:30px 0 10px}
+.toc .t{font-size:11.5px;letter-spacing:.22em;color:var(--faint);margin-bottom:12px;
+  font-family:-apple-system,"Segoe UI",sans-serif}
+.toc ol{margin:0;padding-left:18px}
+.toc li{margin-bottom:6px;font-size:14.5px;line-height:1.6}
+.toc a{color:var(--dim);border-bottom:none}
+.toc a:hover{color:var(--accent)}
+footer{max-width:820px;margin:0 auto 60px;padding:0 26px;color:var(--faint);font-size:12.5px;
+  line-height:1.9;font-family:-apple-system,"Segoe UI",sans-serif}
+footer a{color:var(--dim)}
+@media(max-width:680px){
+  body{font-size:16px}
+  main{margin:0;padding:32px 18px 70px;box-shadow:none}
+  .bar .in{padding:9px 16px;flex-wrap:wrap;gap:8px}
+  table{font-size:13px}
+  thead th,tbody td{padding:8px 9px}
+  h2{font-size:19px;margin-top:44px}
+}
+@media print{.bar,.toc{display:none}main{box-shadow:none;margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a href="../index.html">总图</a><span class="sep">/</span><a href="../README.html">总纲</a>
+  <span class="sep">/</span><span>05 AIDC 万亿新基建何时休</span>
+  <span class="nav"><a href="04-waic-ai.html">← 上一讲</a><a href="06-embodied-ai.html">下一讲 →</a></span>
+</div></div>
+<main>
+<h1 id="05-aidc-1">05 · AIDC 万亿新基建何时休</h1>
+<blockquote>日期：2026-09-22　|　时长：约 145 分钟（明显超时）　|　讲者：伊凡（主持梳理）× 王志总（一线产业视角） 系列位置：这一讲接《十万平米 WAIC 背后》（04）的硬件线，但把镜头从&quot;展厅里的 AI&quot;拉到&quot;机房里的电&quot;。三位主角：<strong>算力、电力、政策</strong>。伊凡负责框架与数据，王志总负责&quot;一线到底什么样&quot;。 说明：本讲术语密度极高（H100 当量、上架率、PUE、绿电直连、CM384……），转写错字较多，术语订正表列在第五节，建议先看表再读正文。</blockquote>
+<hr>
+<nav class="toc"><div class="t">本讲目录</div><ol><li><a href="#05-aidc-2">一、讲座定位：为什么这一轮值得单独讲</a></li><li><a href="#05-aidc-3">二、核心命题</a></li><li><a href="#05-aidc-4">三、论证主线（带时间戳）</a></li><li><a href="#05-aidc-29">四、术语订正与关键数据</a></li><li><a href="#05-aidc-30">五、讲者的判断与预测</a></li><li><a href="#05-aidc-31">六、未展开与留白</a></li><li><a href="#05-aidc-32">七、与其他讲次的接点</a></li><li><a href="#05-aidc-33">八、一句话记住这一讲</a></li></ol></nav>
+
+<h2 id="05-aidc-2">一、讲座定位：为什么这一轮值得单独讲</h2>
+<p>伊凡开场的理由很直接：</p>
+<blockquote>「这一轮全球 AI 数据中心的扩张速度，<strong>在基建史上都是非常少见的</strong>，不管是在全球也好还是在中国也好。」（02:18）</blockquote>
+<p>他给了四个必答的问题（03:05–03:35）：</p>
+<ol><li>AIDC 由哪些主要部分组成，带动了哪些新产业？</li><li>这一轮中国 AIDC 建设潮<strong>还能持续多久</strong>？</li><li>它会不会<strong>重蹈光伏的内卷、一地鸡毛</strong>？</li><li>过去建的大量通算中心，<strong>哪些会变成冗余，哪些可以改造成 AIDC</strong>？</li></ol>
+<p>以及一个中国视角的校准（04:31）：</p>
+<blockquote>「我们觉得中国在 AIDC 上的建设投入非常大，但其实把中国放在全球的图景里面来看的话，它其实应该展现的是一个<strong>不太一样</strong>的（样子）。」</blockquote>
+<hr>
+<h2 id="05-aidc-3">二、核心命题</h2>
+<ol><li><strong>AIDC 不是&quot;更大的 IDC&quot;，是换了衡量标准的另一种设施</strong>。2023 年之前没有 AIDC 这个概念，只有 IDC（现在叫通算中心）。AIDC 关注<strong>单机柜密度、算力集群网络带宽、算力规模</strong>，它要解决的供电散热问题是传统 IDC 的 <strong>10 到 100 倍</strong>量级。</li><li><strong>一个机柜从 6 千瓦变成 120 千瓦</strong>。英伟达一个超节点机柜装 72 张 GPU、功率 120kW；传统机柜只有 6kW。所以 AIDC 的三件关键事是<strong>供电、冷却、互联</strong>——&quot;任何一环拖后腿，整个非常昂贵的算力可能就发挥不出来&quot;。</li><li><strong>这一轮是&quot;需求—供给—预期&quot;三者的正反馈共振</strong>，而不是单纯的需求拉动。真实需求（ARR 增长）在最底层，供给短缺（光通信短期需求扩 10 倍）放大投资，资本市场的预期（实物期权逻辑、市值管理动机）再反哺 capex。</li><li><strong>capex 里大约 60–70% 是已签约的可预见需求，30–40% 是提前抢产能、抢电指标、抢土地</strong>。也就是说，<strong>冗余是结构性的、被供给约束逼出来的</strong>，这是牛鞭效应的典型形态。</li><li><strong>算力的增长远快于功率和建筑面积的增长</strong>。全球 AIDC 累计算力从 2023 年 15.7 万 H100 当量 → 2025 年 487.7 万 → 2028 年 1000 多万；而功率、面积的增长明显跟不上——<strong>这一轮扩张主要靠&quot;单站点做得更密&quot;，不是&quot;铺更多新站点&quot;</strong>。</li><li><strong>中国的问题不是投得少，而是&quot;分散&quot;与&quot;上架率低&quot;</strong>。中国没有单站点进入全球前 20，总量也不在前列；原因是<strong>合建模式</strong>（与地方政府共建、地方要政绩、厂商要杠杆与补贴），加上客户在东南沿海、土地与电价优势在西北。</li><li><strong>旧通算中心基本救不回来</strong>。要改成智算中心，承重要加 50–100%、供电至少 3 倍、还要液冷——&quot;大量以前地方政府建设的通算中心是很难直接改造成智算中心的&quot;。</li><li><strong>真正要补的不是补贴，是&quot;跨区域统筹&quot;</strong>。能耗指标按地方分割、算力跨区调度、绿电跨区交易——这三件事不解决，&quot;需求很旺盛，但受限于能耗指标，我没办法提供足够的供给&quot;。</li><li><strong>中美投资的表面差距是 4 倍，实际差距约 2–2.5 倍</strong>。中国要算三张网（算力网 4 万亿 + 通信网 + 电力网 ≈ 13–15 万亿），可比口径约 10 万亿人民币 vs 2.2 万亿美元；再考虑购买力与国产芯片性能差距（&quot;量入为出、适当超前&quot;），差距是合理的。</li><li><strong>不会重蹈光伏覆辙</strong>。理由不是&quot;这次不一样&quot;的口号，而是三条硬差异：<strong>资产在地性</strong>（算力不能像组件一样全国通货）、<strong>交付复杂度</strong>（买齐不等于集成得出）、<strong>管控前置</strong>（光伏/锂电/新能源车/机器人之后的防内卷机制已在生效）。</li><li><strong>短缺会比美国持续更久</strong>。前提是&quot;大模型真正实现劳动力替代&quot;先在美国发生；中国要维持社会稳定，会<strong>人为放缓</strong>替代节奏，而这个放缓会拉长算力到位周期——&quot;它的短缺周期可能是比美国要更长&quot;。</li></ol>
+<hr>
+<h2 id="05-aidc-4">三、论证主线（带时间戳）</h2>
+<h3 id="05-aidc-5">3.1 先统一度量：H100 当量（05:00–05:29）</h3>
+<blockquote>「一个叫做 <strong>H100 当量</strong>，这个东西相当于类似于像标准煤这种换算单位。因为现在很多的数据中心它可能用的不是 H100，它可能会用 B200、B300，就是英伟达最高端的那个卡。」（05:00）</blockquote>
+<p>（第二个口径是&quot;数据中心持续消耗电力的速度&quot;，转写在此处断句，指功率当量。）</p>
+<h3 id="05-aidc-6">3.2 AIDC 与 IDC：三个衡量标准全变了（05:58–08:58）</h3>
+<blockquote>「2023 年之前是没有 AIDC 这个概念的……讲的比较多的是 IDC，就是数据中心，我们现在把它叫做<strong>通算中心</strong>。AIDC 是 2023 年之后逐渐出现的一个<strong>面向 AI 训练和推理</strong>的数据中心。」（05:58–06:16）</blockquote>
+<div class="tw"><table><thead><tr><th>维度</th><th>传统 IDC（通算中心）</th><th>AIDC（智算中心）</th></tr></thead><tbody><tr><td>衡量标准</td><td>机柜数、面积</td><td><strong>单机柜密度、集群网络带宽、算力规模</strong></td></tr><tr><td>单柜功率</td><td>约 6 kW</td><td><strong>120 kW</strong>（英伟达超节点：72 张 GPU）</td></tr><tr><td>散热</td><td>风冷</td><td><strong>液冷成为标配</strong></td></tr><tr><td>核心难题</td><td>电力、制冷、网络</td><td>供电结构、液冷管路、<strong>高速互联</strong></td></tr></tbody></table></div>
+<blockquote>「AIDC 会更关注它的单机柜的密度、算力集群网络带宽以及它的算力规模。它要解决的是一个机柜里面它的<strong>供电散热</strong>的问题，可能是传统 IDC 的 <strong>10 倍到 100 倍</strong>的量级。这也就是为什么我们说这一轮的 AIDC 会带动那么多配套产业有一个很明显的暴涨。」（06:35）</blockquote>
+<p><strong>三个关键环节</strong>（07:32–08:30）：</p>
+<ol><li><strong>供电</strong>：&quot;普通的线缆的模式可能就搂不住了，它可能需要有专门的配电的结构跟设备&quot;；</li><li><strong>冷却</strong>：&quot;那么多张 GPU 在同一个机柜里面，它的发热是非常非常大的，如果靠传统的风冷带不走，那就需要液冷来做&quot;；</li><li><strong>高速互联</strong>：&quot;72 张 GPU 里面他们要频繁地交换中间的结果跟信息，如果互联的这个高速公路拥堵了，可能你整体机柜的效率就跟不上&quot;。</li></ol>
+<blockquote>「现在的 AIDC 已经从原来的单张 GPU 变成了一个<strong>小的系统集群</strong>……供电、散热、互联这三个事情都必须要一起同步来设计。」（08:30）</blockquote>
+<h3 id="05-aidc-7">3.3 全球资本开支：一个基建史上少见的斜率（08:58–09:52）</h3>
+<div class="tw"><table><thead><tr><th>口径</th><th>数字</th></tr></thead><tbody><tr><td>全球数据中心 capex，2024 年</td><td><strong>同比 +51%</strong></td></tr><tr><td><span class="nw">2025 年</span></td><td><strong>+57%</strong></td></tr><tr><td>2030 年（2026 年 6 月最新预测）</td><td><strong>超过 3 万亿美元</strong></td></tr><tr><td>九大云厂商 2026 年合计</td><td><strong>8300 亿美元，同比 +79%</strong></td></tr></tbody></table></div>
+<p>（26:20）</p>
+<figure class="fig"><img src="../figs/aidc-06-capex.jpg" alt="图｜全球数据中心资本开支扩张：2024 年 4,550 亿美元（同比 +51%），2025 年同比 +57%，2026 年超过 1 万亿美元，2030 年超过 3 万亿美元（来源：Dell&#x27;Oro 2025.3、IDC 2026.8）" loading="lazy"><figcaption>图｜全球数据中心资本开支扩张：2024 年 4,550 亿美元（同比 +51%），2025 年同比 +57%，2026 年超过 1 万亿美元，2030 年超过 3 万亿美元（来源：Dell&#x27;Oro 2025.3、IDC 2026.8）</figcaption></figure>
+<h3 id="05-aidc-8">3.4 王志总：三者共振，不是单点拉动（09:52–18:57）★</h3>
+<p>伊凡问&quot;变化最大的是需求端、供给端还是预期&quot;，王志总的回答是&quot;三者不能孤立看&quot;：</p>
+<p><strong>第一层，真实需求</strong>（10:00–12:50）：</p>
+<blockquote>「首先来讲它肯定是有真实需求的，这是一个最底层的驱动力。从 ChatBot 开始，然后进入到（更复杂的形态），我们大概从三年左右的时间经历了多个形态……以 OpenAI 和 Anthropic 这两家最典型，它的<strong>算力增长曲线是非常惊人的</strong>，而这个算力增长实际上又反映到它的 ARR（年度经常性收入）这种指标上。」（10:00–11:22）</blockquote>
+<p>国内也一样：</p>
+<blockquote>「国内特别是到今年 coding 这个业务、A（gent）型的业务起来以后……不管是在港股已经上市的像<strong>智谱</strong>、或者 <strong>MiniMax</strong>，以及 DeepSeek——DeepSeek 我们是没有太多公开数据的，但可以看到的一些访谈信息是他认为应该是在<strong>七到八个月就能收回全部投资</strong>。Kimi 的增长也可以从公开的、像 Hugging Face 上去看到他们的流量增长。」（11:22–11:51）</blockquote>
+<p>麦肯锡的预测（2025 年初做）：2025–2030 算力需求增长 <strong>350%</strong>，AI 负载占数据中心总负载<strong>超过 50%</strong>。</p>
+<blockquote>「实际增长现在看起来到 2026 年来看可能会比这个还要高……我觉得这是<strong>必然超过 50%</strong>。现在就是因为这个预测还是 25 年初做的，到 26 年的今天来回顾，如果是一个外推的话，还是<strong>相对保守</strong>的。」（12:21–12:50）</blockquote>
+<p><strong>第二层，供给约束</strong>（12:50–15:08）：</p>
+<blockquote>「这一次由于需求来得太过于集中而快。简单来说，比如说以光通信为例，它的短期里面的需求使得光通信这个行业的需求端<strong>短期扩大了十倍</strong>。我们简单打大的数量级来看，所以才会说为什么要<strong>站在光里</strong>。」（12:50–13:18）</blockquote>
+<p>供给短板是逐层暴露的：先是&quot;缺高端算力芯片、GPU 不够&quot;，然后&quot;发现存储不够，发现光通信也不够&quot;，再是配套供电——</p>
+<blockquote>「在中国可能供电不是一个特别明显的问题，到了美国，由于它的电网、输电相对它的系统比较老化，面对突然这么大量的、像（AIDC）这样的高用电需求，而且非常集中，它实际上<strong>电网的配套就跟不上了</strong>。」（14:11）</blockquote>
+<p>再加上散热：&quot;大量数据搬运产生的热量，使得这个散热也变成一个很大的问题。种种这些东西在一起，它是一个<strong>多维度的约束</strong>。&quot;（14:38）</p>
+<p><strong>第三层，预期与牛鞭效应</strong>（15:38–18:29）：</p>
+<blockquote>「既然我需求看得这么清晰，而供给又是一个明显的短板，所以造成大的 CSP 也好、大的模型厂商也好，他就得去<strong>提前采购、提前拉货、提前布局</strong>……这就是整个经济学里面一个很著名的<strong>牛鞭效应</strong>，一级一级地传导过去：我要买 GPU 芯片，GPU 芯片就带动了 HBM，HBM 厂商要去买先进制造和先进封装的产能，再往下可能涉及到 <strong>interposer</strong> 这样的材料、涉及到多层 PCB 板，一系列传导下去。」（15:38–16:37）</blockquote>
+<blockquote>「在每一个环节上都会有冗余的，实质上由于供给的约束造成需求是带着冗余去提前布局的。」（16:37）</blockquote>
+<p><strong>资本市场这一环</strong>（17:06–18:29）：</p>
+<blockquote>「股价是远远走在实际的（基本面之前的）……它是一个<strong>二阶导</strong>，至少是二阶导，它其实是给整个产业做了一个<strong>实物期权</strong>的逻辑，就是把远期空间折现了当下的开支。」（17:06–17:32）</blockquote>
+<blockquote>「由于资本市场的这种在预期上的反应，像英伟达也好、博通也好，它的股价上去以后，它就有更多的动力——因为职业经理人很大的一个任务就是做大市值——它就会有更多的动力去投入 AI 的 capex。形成这么一个循环。」（18:01–18:29）</blockquote>
+<blockquote>「所以最根本的东西，还是看到了<strong>有效的需求快速增长</strong>，以及在这种有效需求背景下<strong>严重的短期供给不足</strong>，所以整个放大了这样一次建设热潮。」（18:29）</blockquote>
+<h3 id="05-aidc-9">3.5 capex 的成色：六四开还是七三开（19:29–21:52）★</h3>
+<blockquote>「这些资本开支里面应该有超过一半、我觉得 <strong>60% 或者更多</strong>是来自于已经签约的确定的客户需求。如果去看这些大公司的财报……以云厂商而言，他会告诉你他的计价订单已经排到了两年以后。」（19:57–20:25）</blockquote>
+<blockquote>「但是因为他看到了供给的短缺，供给一定会去做提前的布局、提前去抢这些产能。那么这部分我觉得应该 <strong>30%、40% 是肯定有的</strong>，包括他要去抢这个<strong>电的指标</strong>，甚至包括<strong>土地</strong>，土地实际上也是一个非常大的约束。所以两者相看，大致是一个六四、或者接近乐观一点可能是七三这么一个分布。」（20:54–21:22）</blockquote>
+<blockquote>「大概 <strong>60% 到 70% 来自于可预见的需求</strong>——目前可预见的需求大部分产业链上是按照 <strong>18 个月到两年</strong>这么一个可见的东西去（锁定）的。当然你说这些订单是不是最后落地，这个事情一定会存在不确定性，但至少他的下游客户已经给出了比较明确的订单需求。那么剩下的 30% 到 40%，是一个未来提前锁定、需要提前进行资源投入的（部分）。」（21:22–21:52）</blockquote>
+<h3 id="05-aidc-10">3.6 算力增长 vs 功率增长：靠&quot;更密&quot;不靠&quot;更多&quot;（22:19–25:25）</h3>
+<p>数据（22:19–22:48）：全球 AIDC 累计算力按 86 个站点统计——</p>
+<div class="tw"><table><thead><tr><th>年份</th><th>累计算力（H100 当量）</th></tr></thead><tbody><tr><td>2023</td><td><strong>15.7 万</strong></td></tr><tr><td>2025</td><td><strong>487.7 万</strong></td></tr><tr><td>2028</td><td><strong>1000 多万</strong></td></tr></tbody></table></div>
+<blockquote>「但是这两张图——一个是功率，一个是投运的建筑——虽然说这两者都有在增长，但可以发现<strong>算力的增长是远超过</strong>（它们）。这一轮的算力扩张其实主要是<strong>单个站点做得更密了</strong>，就是算力密度更大了，而不是靠去铺设更多的新站点。」（22:48–23:04）</blockquote>
+<p>王志总的机制解释（23:33–25:25）：</p>
+<blockquote>「单张芯片的算力每一代都在不断地增长，甚至是几倍，按照黄仁勋的有一些是十倍的增长。同时作为集群来说，整个（机柜）的密度会越来越大，所以单位体积里能够放进去的算力肯定是更多的……但同时由于技术的改进，整个的耗电（PUE 指标）<strong>并没有和算力同步增长</strong>。不然的话，功耗是跟不上算力的要求的。」（23:33–24:29）</blockquote>
+<blockquote>「单功耗的算力实际上是在随着技术增长——通过更好的、更先进的制程，或者说通过先进封装的这种方式，使得单功耗的算力增长。所以功率的增长实际上是<strong>赶不上</strong>算力的增长，面积增长也是通过把单位面积、单位体积里的算力密度做得越来越大，所以对单位所占面积的要求也是越来越低。」（24:29–25:25）</blockquote>
+<h3 id="05-aidc-11">3.7 谁在建、哪家强：单站点 vs 总量（25:25–34:31）★</h3>
+<p><strong>为什么单看云厂商</strong>（25:25–25:50）——&quot;不管这一轮 AI 之前的数据中心也好，云服务厂商都是算力的主要建设方、提供方，同时也是算力的购买方，同时也是整条算力产业链的购买方&quot;。</p>
+<p><strong>两个榜单，两个第一</strong>（26:43–28:57）：</p>
+<div class="tw"><table><thead><tr><th>口径</th><th>第一</th><th>特点</th></tr></thead><tbody><tr><td><strong>单站点算力</strong></td><td><strong>xAI</strong></td><td>前 10 个站点约占样本算力的 <strong>42%</strong>，接近一半</td></tr><tr><td><strong>总算力</strong></td><td><strong>Google</strong></td><td>站点数量多，单点不高，总量远超</td></tr></tbody></table></div>
+<p>中国：<strong>字节 &gt; 华为 &gt; 阿里</strong>，&quot;中国公司其实并不在（全球前 20）&quot;，&quot;中国也没有被排在前 20 里面&quot;。</p>
+<p>王志总对 xAI 与 Google 差异的解释（29:27–31:27）：</p>
+<blockquote>「xAI 从单站点来说它是领先的，但从总量上它不如 Google。我理解是这样：因为 <strong>xAI 本身不是一个 CSP，它不是一个运营厂商</strong>，它本身这个建设是<strong>给自己用的</strong>。而 Google 作为云厂商，实际上它有大量对外的（业务）。所以这是 Google 总量明显比它高的一个重要原因。」（29:27–29:55）</blockquote>
+<blockquote>「另外一方面，就是<strong>拿地不容易</strong>。Google 本身作为云厂商，它有很多已有的 site 可以去（复用）；而 xAI 基本上是重新拿的……各个州的政策不一样。按照 Musk 的做法就是拿到一个（就）尽量做大，所以才会形成这么一个（局面）。」（30:58–31:27）</blockquote>
+<p><strong>中国为什么分散</strong>（31:27–34:09）——王志总给了三条原因：</p>
+<blockquote>「这跟中国的建设模式有关系。中国的（建设主体）——（字节）、阿里、华为也好，有<strong>相当大的比例都是合建的</strong>。什么叫合建呢？就是他到一个地方去，和地方政府一起来建设算力中心。这是中国一个非常大的特点：<strong>地方需要有政绩，每个地方都要建</strong>。而这些建设算力中心的厂商，他需要有资金杠杆、需要有各种补贴，实际上本质上是有资金杠杆的，所以就造成了这么一个情况。」（32:18–33:17）</blockquote>
+<blockquote>「中国的客户可能大量地集中在东南沿海，但是中国有足够多的土地、以及有相对便宜的电力的地方，可能更多的在西北，特别现在很明显在西北——<strong>乌兰察布</strong>。像内蒙，乌兰察布现在变成一个非常有名的这样一个地方。」（33:17–33:45）</blockquote>
+<blockquote>「所以（训练和推理）会分离建设：把大量用于训练的、可以离线的、不是那么实时的这一部分，都建设到西北部去；然后把推理部分的、更靠近用户的，建设到东南（沿海）。而且中国的大城市非常多，我们的算力中心更多地更靠近我们。所以就造成了中国整个算力中心看起来比美国要<strong>分散</strong>。」（33:45–34:09）</blockquote>
+<p><strong>伊凡的结论</strong>（34:09）：</p>
+<blockquote>「中国的整体的算力中心的建设和投入，其实在全球的这么一个比较大的视角里面来看的话，<strong>还是远远不够的</strong>。」</blockquote>
+<h3 id="05-aidc-12">3.8 存量通算中心能改造吗：基本不能（36:44–40:30）★</h3>
+<p>伊凡问得具体：&quot;政府的这些闲置的数据中心，有哪些可以升级，有哪些可能投入再多都很难救？&quot;——&quot;我听说还有一些政府数据中心里面，可能都只是有 CPU，甚至 GPU 都没有。&quot;</p>
+<p>王志总的回答是三个硬约束：</p>
+<blockquote>「能升级的不多，比例并不是很高。因为以 GPU 为主的智算中心和以前以 CPU 为主的通算中心，它本质上对于<strong>机房的面积、包括整个的供电、冷却等配套的要求是完全不一样的</strong>，以前的要求要比这个低很多。」（37:43–38:15）</blockquote>
+<div class="tw"><table><thead><tr><th>约束</th><th>量级</th></tr></thead><tbody><tr><td><strong>建筑承重</strong></td><td>比通算中心增加 <strong>50% 甚至 100%</strong></td></tr><tr><td><strong>供电</strong></td><td>&quot;至少是通算中心的<strong>三倍以上</strong>&quot;，而且是&quot;整个的供配电系统&quot;，&quot;还涉及到你外部和电网的连接&quot;</td></tr><tr><td><strong>液冷</strong></td><td>通算中心建设时&quot;没有考虑&quot;液冷管路，&quot;液冷也就是这几年才开始大规模采用&quot;</td></tr></tbody></table></div>
+<blockquote>「那么这个事情（承重）就已经（卡住了）。当年在规划传统通算中心的时候，他就没有考虑到、没有留这么大的余量……所以大量的、以前地方政府建设的通算中心，是<strong>很难直接去改造成智算中心</strong>的。」（38:44–40:30）</blockquote>
+<h3 id="05-aidc-13">3.9 政策：中央的四步与地方的两种（40:59–44:13）</h3>
+<p><strong>中央政策的四个关键节点</strong>（41:29–42:50）：</p>
+<div class="tw"><table><thead><tr><th>时间</th><th>政策要点</th></tr></thead><tbody><tr><td>2022</td><td><strong>&quot;东数西算&quot;全面启动</strong>，划定 <strong>8 个国家枢纽、10 个国家数据中心集群</strong></td></tr><tr><td>2023 年底</td><td>① 枢纽新增算力要占全国 <strong>60% 以上</strong>（&quot;把从各地的自建收拢成少数的枢纽中心&quot;）；② 从追求规模转向追求效率；③ 枢纽新建数据中心<strong>绿电占比超过 80%</strong></td></tr><tr><td>2025</td><td>国家数据局提出 <strong>AI 应用普及率超过 90%</strong>（需求侧牵引）</td></tr><tr><td>持续</td><td><strong>算电协同</strong>——&quot;算力和电力开始被捆在一起进行统筹&quot;</td></tr></tbody></table></div>
+<p>地方政策分<strong>需求侧</strong>与<strong>供给侧</strong>两张表，重点不一样（42:50–43:20）：需求侧&quot;以效率和绿色的支持为主&quot;。</p>
+<figure class="fig"><img src="../figs/aidc-15-local-policy.jpg" alt="图｜地方政策的分工：东部补需求（算力券、训力券、投资补助），西部补能源（绿电、电价）；八个代表地区一览" loading="lazy"><figcaption>图｜地方政策的分工：东部补需求（算力券、训力券、投资补助），西部补能源（绿电、电价）；八个代表地区一览</figcaption></figure>
+<h3 id="05-aidc-14">3.10 政策真正的缺口：三个&quot;跨区域&quot;（44:13–52:27）★</h3>
+<p>伊凡问&quot;哪一类政策最可能实质性提升 AIDC 效益&quot;，王志总的回答把整段政策讨论推到了核心：</p>
+<blockquote>「中央和地方的政策出台是有不同的时间的，各个地方的政策出台也有不同的时间。所以出政策的时候，往往只考虑了当时的情况。」（44:40）</blockquote>
+<blockquote>「站在全国算力网的角度来看，它不是一个<strong>单点</strong>的问题。而且我们刚才提到了，每个地方的<strong>禀赋</strong>是不一样的：像东部（需求侧），它更多的是靠近市场，但它不适合做大规模的建设，因为土地的限制、风光的不足等等；那么西部有大量很好的供给，但本身又离市场太远。」（45:10–45:39）</blockquote>
+<p>然后是那个关键的机制性障碍：</p>
+<blockquote>「在去申请建设算力中心的时候，一些很关键的指标——你要解决<strong>能耗指标</strong>，你要解决<strong>电力交易的指标</strong>，比如我们现在越来越要求我的建设中心有多少比例是绿电。<strong>以前这些指标是按照地方来分割的</strong>：分到贵州，我就这么多的能耗指标；分到浙江，我的能耗可以这么多。但浙江省它又是一个需求的重点。那么按照之前的这种政策，如果不能把这个能耗指标有效地去做全局性的统筹，只是在每个地方去管控，那么就很可能会带来<strong>需求和供给的不匹配</strong>——也就是说我需求很旺盛，但受限于我的能耗指标，我没有办法提供足够的供给。」（45:39–47:11）</blockquote>
+<blockquote>「这一点我觉得也是有一个重建的过程，因为最开始建算力的时候，也是从试点开始的。中国做事情的一个特点，这都是先找试点地区，然后在中部铺开。所以在早期的时候，没有考虑得非常清楚。」（47:11–47:40）</blockquote>
+<p><strong>他给出的三个&quot;跨&quot;</strong>（47:40–50:30）：</p>
+<ol><li><strong>能耗指标的统筹</strong>——&quot;把这个项目作为一个能有效利用全国不同地区资源、去降低它的建设成本、最有效地靠近客户（的东西）&quot;；</li><li><strong>算力跨区域调度</strong>——&quot;比如贵州产生的算力，如何能跨区域地提供给浙江，这个机制是不是健全&quot;。&quot;调度的一方面是技术，现在全国也建设了好多个算力的调度节点中心，那么这个调度是不是健全，这也很重要&quot;；</li><li><strong>绿电跨区交易</strong>——&quot;绿电的分布也是跨区的、也是不均匀的，那么这个东西是不是能够有效地去做跨区的交易&quot;。</li></ol>
+<p>以及一句对早期政策工具的判词：</p>
+<blockquote>「这些比起早期的简单的直接补贴以及<strong>算力券</strong>，我觉得是会（不一样）——算力券这些实际上它是<strong>市场早期教育或者导入时候</strong>的这样一种政策。到今天为止，我们现在去和比如两年前相比，我们的算力的需求已经是一个很实质性的需求，它并不是一个说我需要去尝试性地通过算力券去解决的问题。」（49:07–49:37）</blockquote>
+<p><strong>三层分工</strong>（50:30–51:28）：中央做顶层规划与统筹（&quot;它是全国大市场建设的一个体现&quot;）——统筹能耗指标、跨区域干线网络、统一技术标准，避免地方低水平重复建设；地方提供土地、做配套、控准入；企业负责集成与运营。</p>
+<p><strong>对地方考核的建议</strong>（51:28–52:27）：</p>
+<blockquote>「以后的政策来讲就要去考核地方——你不要只看建设的规模，主要要考虑<strong>使用</strong>、<strong>上架率</strong>，特别是看<strong>功率</strong>。我们说不是仅仅简单地把机架塞满，而是能不能把高功率的、真正的有效算力给部署进去，要去看实际的用算量。」（51:28–52:27）</blockquote>
+<p><strong>为什么算力不像光伏那样容易一窝蜂</strong>（50:30–51:28）：</p>
+<blockquote>「你刚才提到了光伏等等这些，那些的很大一个问题是和算力不一样的：它<strong>不是一个这么清晰的全网状的（东西）</strong>，它更多是一个<strong>以制造属性为导向</strong>的。所以很容易在中国目前这种各地地方政府 GDP 导向的环境下，就容易造成这个项目的（盲目上马）。」（50:59–51:28）</blockquote>
+<h3 id="05-aidc-15">3.11 中美投资对比：4 万亿 vs 17 万亿，但不能直接比（52:27–60:26）★</h3>
+<div class="tw"><table><thead><tr><th>口径</th><th>中国</th><th>美国</th></tr></thead><tbody><tr><td>表面数字</td><td>十五五 <strong>算力网 4 万亿元</strong></td><td>在建＋规划约 <strong>17 万亿元人民币</strong>（≈&quot;4 倍以上&quot;）</td></tr><tr><td>加上&quot;三张网&quot;</td><td>算力网 4 万亿 + 通信网（约 6 万亿）+ 电力网 ≈ <strong>13–15 万亿</strong></td><td>—</td></tr><tr><td>可比口径</td><td>约 <strong>10 万亿人民币</strong></td><td>约 <strong>2.2 万亿美元</strong></td></tr><tr><td>折算后</td><td>&quot;即使按照汇率去计算，也就是<strong>一倍左右</strong>&quot;</td><td>—</td></tr><tr><td>讲者判断的实际差距</td><td><strong>2 倍 到 2.5 倍</strong></td><td>—</td></tr></tbody></table></div>
+<blockquote>「不能这么直接去对比。如果从资本市场的角度看这个问题，跨市场的估值本身就是不一样的，你的基准就是不一样的。中国其实我们看算力网大概是 4 万亿，但实际上如果大家去关注国家的政策，中国是提出了后面十五五期间<strong>通信网</strong>——我记得应该是 6 万亿还是多少，然后还有一个<strong>电力网</strong>，加在一起大概是 13 到 15 万亿之间。就是它整个为了算力实际上是有<strong>三张网</strong>的建设……其中相当一部分都是为了支撑这个算力建设的。」（54:22–55:21）</blockquote>
+<blockquote>「所以我觉得可能更可比性的是一个大概 10 万亿人民币去对 2.2 万亿出头的美金……当然总体来讲，美国的建设量肯定更大，这是肯定的。因为这里面我们最简单一点：美国买东西——比如说 GPU 它是不缺的，存储它是不缺的，光通信可能某种程度还要受到中国的制约，但是一些大的东西、特别先导性的东西，比如说算力芯片、GPU 什么的，完全没有（短缺）。」（55:50–56:49）</blockquote>
+<p><strong>&quot;量入为出、适当超前&quot;</strong>——王志总给了这一轮中国投资的定性（57:48–58:48）：</p>
+<blockquote>「中国在（国产算力芯片上），我觉得今年开始国产的算力芯片的可使用性已经上来了，它的替代效应就越来越明显了……但这个距离，接近或者赶上美国可以拿到的技术设施，它毕竟有一个时间。所以我的理解就是说，我们现在的建设是一种<strong>量入为出的，某种程度上是量入为出、适当超前</strong>的。换句话说，如果我的芯片的性能目前只能做到英伟达的（单卡）三分之一到四分之一，但我的性能又在不断地提升，那我为什么要把一个四分之一性能的芯片超前很多地去投入呢？那我肯定希望<strong>先能用</strong>，然后到明年我的性能可能就距离只有二分之一了。这是一个比较理性的解释。」（56:49–58:48）</blockquote>
+<p><strong>产业结构的原因</strong>（58:48–60:26）：</p>
+<blockquote>「这两个国家的经济结构也是有很大的关系的。美国的经济大量的是非物理的、虚拟的、软件导向的东西，这些经济 AI 对它的拉动是更直接的……所以从相对近的视点来说，<strong>中国对于算力的需求应该是没有美国那么的迫切的</strong>，这是跟产业结构有关系的。」（58:48–59:42）</blockquote>
+<blockquote>「美国的企业现在面临的这种 AI 替代还挺严峻的，尤其是今年 3 月份 Oracle 那个大裁员，包括像 Meta 的朋友也在跟我说，他们也已经进行了非常多的裁员——<strong>AI 直接代替人这件事情在美国变得越来越普遍</strong>。」（60:26）</blockquote>
+<figure class="fig"><img src="../figs/aidc-09-china-us.jpg" alt="图｜五年投资对比（同为 2026—2030）：中国算力网约 4 万亿元（≈5,600 亿美元），美国数据中心约 2.4 万亿美元（≈17 万亿元），表面相差约 4 倍" loading="lazy"><figcaption>图｜五年投资对比（同为 2026—2030）：中国算力网约 4 万亿元（≈5,600 亿美元），美国数据中心约 2.4 万亿美元（≈17 万亿元），表面相差约 4 倍</figcaption></figure>
+<h3 id="05-aidc-16">3.12 三个指标看差距：上架率、使用率、PUE（60:54–70:12）★</h3>
+<div class="tw"><table><thead><tr><th>指标</th><th>含义</th><th>中美差距</th></tr></thead><tbody><tr><td><strong>上架率</strong></td><td>已部署机架／可装机架</td><td>中国约 <strong>60%</strong>，美国&quot;差了一个量级&quot;</td></tr><tr><td><strong>使用率</strong></td><td>上架设备中真正在对外提供服务的比例</td><td>中国更低（&quot;更是如此&quot;）</td></tr><tr><td><strong>PUE</strong></td><td>总能耗／IT 能耗</td><td>中国明显更差</td></tr></tbody></table></div>
+<p><strong>上架率为什么低</strong>（62:19–63:44）：</p>
+<blockquote>「一方面有这个需求本身——美国的经济结构使得它对于 AI 算力的需求更明显更明确。另外一方面就是我们刚才提到的：<strong>美国的算力中心建设主体基本上是商业公司</strong>——大的云厂商、模型厂商或者第三方的算力中心建设商，都是非常明确地以商业需求为导向去建设的，而且从目前能看到的信息来看，<strong>它们都有比较明确的可见订单</strong>。这是使得它的上架率非常高的一个很重要的推手。而中国整个的建设是一个混合的，<strong>国资平台和（企业）合作建设、合建有非常大的比例</strong>。」（62:19–63:44）</blockquote>
+<blockquote>「一方面是国资平台为主导的，就是<strong>重建设、轻运营</strong>。所以它建完了以后能不能有效地——首先来讲，能不能找到客户，这是他们最难的一个难点。第二，机房建起来以后……对于非市场化为导向的主体，它能不能把这些所有的硬件有效地集成起来、供电、调试好、交付，这个能力（是问题）。」（63:44–64:47）</blockquote>
+<blockquote>「所以目标首先要达到 <strong>60%</strong>。这个目标其实你要从商业的角度来讲，我觉得它甚至是<strong>不及格</strong>的。如果去测算一个算力中心，上架率如果是 60%，是不是能做到打平、有效运转，是非常存疑的。」（65:17–65:45）</blockquote>
+<p><strong>使用率为什么更低</strong>（65:45–66:43）：</p>
+<blockquote>「相当大的比例是一种<strong>政策性</strong>的，那么它要完成国产化率的这样一个建设……上架以后，能不能很好地去满足我真实的客户需求，其实它也有一个过程。这个过程我们参考半导体，像硅片，都有这么一个过程：我先采购了、甚至已经上架了，但我并没用，我并没有通电；或者通了电以后，我并没有向外提供服务，所以它就处于一个非常<strong>idle</strong>（闲置）的状态。这就造成你的整个使用率又打了一个折扣。」（65:45–66:43）</blockquote>
+<p><strong>PUE 为什么高</strong>（67:12–69:44），三条原因：</p>
+<blockquote>「一点是我们本身的、从芯片开始的算力设备，整体先进性是不如美国的。不管我们国家哪一个芯片公司，目前的算力芯片从单芯片来说，肯定是不如英伟达的 GPU 的。这里面就包含了——比如说华为的 <strong>CM384</strong> 的集群，它去对标英伟达的 <strong>NVL72</strong>，虽然说整个作为一个系统，我的算力指标可以达到，但我们去看它的结构，<strong>它用的柜子要多很多</strong>——<strong>单卡不足，系统来补</strong>。但是系统来补目前只是补足了算力，它的代价是<strong>消耗了更多的 power</strong>。」（67:12–68:14）</blockquote>
+<blockquote>「第二个方面，我们的建设主体又有相当比例是非商业化的，那么它的整个集成能力、调试能力，比起商业化的这一部分，它又有一个不小的差距。所以调出来的整个耗电效率就没有达到最优。简单讲：你给全华为的它能达到 100 分，你给一个地方的国资的集成商，那就只有 70 分。两个综合下来，肯定（拉低了）PUE。」（68:42–69:44）</blockquote>
+<blockquote>「基本上是以商业导向的企业、技术有领先度的，美国的同行一定会更高。」（69:44）</blockquote>
+<h3 id="05-aidc-17">3.13 五层蛋糕：中国强在哪、弱在哪（70:12–71:08）</h3>
+<p>伊凡给的分层与判断（70:12–70:39）：</p>
+<div class="tw"><table><thead><tr><th>层</th><th>中国位置</th></tr></thead><tbody><tr><td><strong>应用</strong></td><td><strong>优势</strong></td></tr><tr><td>开源模型</td><td>&quot;在逐渐改善&quot;，&quot;是一个并跑的情况&quot;</td></tr><tr><td>基础设施（token 工厂 / AIDC）</td><td><strong>偏弱</strong></td></tr><tr><td>芯片</td><td><strong>最劣势</strong></td></tr><tr><td>能源</td><td><strong>优势比较强</strong></td></tr></tbody></table></div>
+<p>芯片分布（71:08–72:07）：在用的 AIDC 芯片型号里，&quot;前面几名都是英伟达的芯片，像 B300、B200、H100&quot;，谷歌 <strong>TPU</strong> 上来了（但只用在自家数据中心）；右边图里&quot;<strong>昇腾 910C</strong> 是蓝色那一点点，也在逐渐把占比提上来&quot;。</p>
+<figure class="fig"><img src="../figs/aidc-18-five-layers.jpg" alt="图｜黄仁勋「AI 五层蛋糕」：应用与模型中国为优势，基础设施中性偏弱，芯片为最劣势，能源为优势" loading="lazy"><figcaption>图｜黄仁勋「AI 五层蛋糕」：应用与模型中国为优势，基础设施中性偏弱，芯片为最劣势，能源为优势</figcaption></figure>
+<h3 id="05-aidc-18">3.14 英伟达的独大还能多久（72:07–78:57）★</h3>
+<p>伊凡问&quot;云厂商造芯片的迫切度是不是比原来更高了、AI 会不会加速这个变化&quot;，王志总的回答给了一条清楚的因果链：</p>
+<blockquote>「云厂商为什么开始更大笔去自己造芯片……比较重要的一点是<strong>大模型的算子开始稳定下来了</strong>。简单讲，GPU 的好处是什么？<strong>你模型变化越快、变化越多，那我 GPU 因为通用性好，所以我是更好的、更适合的。</strong> 那么云厂商做的芯片呢，去年大部分都是去匹配自己的业务类型的……现在模型本身越来越趋于稳定，这个稳定很大程度上就在于<strong>架构已经稳定下来了，新的算子的出现开始相对来讲越来越少了</strong>，那么对于硬件来讲去做硬化的可能性就越来越大。」（72:36–73:34）</blockquote>
+<p>成本动因（74:31–75:30）：</p>
+<blockquote>「（英伟达）拿走了大概 <strong>90% 的（利润/价值）</strong>……整个价格要上浮 <strong>15%</strong>，因为他需要把这个成本再加一点、还要加上他自己的利润再传导出去。所以核心的问题还是<strong>太贵</strong>。在这么大的一个建设量情况下，你看我们已经看到以往自由现金流非常充沛的美国云厂商，都已经开始要<strong>发债或者发股</strong>了，那必须还得省成本。」（74:31–75:30）</blockquote>
+<blockquote>「另一方面，从业务类型来讲，他很清楚自己的数据流是怎样的。那么通过自己去设计芯片、设计自己相对专用的芯片，是可以更有性价比地去提供<strong>推理</strong>服务的。但是不是每个云厂商都有这个能力，我觉得它还是要<strong>到量</strong>。」（75:30–75:56）</blockquote>
+<p><strong>判断</strong>（76:25–78:57）：</p>
+<blockquote>「（云厂商的芯片）更多来讲还是它的主要目的——我觉得 <strong>80% 的目的还是自用</strong>，为了降低自己的成本、提升自己在推理服务上的性价比。」（76:25）</blockquote>
+<blockquote>「英伟达什么时候独大能结束？我觉得<strong>三到五年里面不会快速地结束</strong>……我们在全球角度来讲，它没有那么快结束，但是它的份额是在<strong>不断地被分流</strong>，这是肯定的。因为从整个商业逻辑来说，也不可能是能够长期地被单一的（供应商主导），这竟然不合商业逻辑。更何况英伟达本身它不像台积电——台积电是大量的前期经验和资金的壁垒在里面，但<strong>芯片设计公司相对来讲没有这么强</strong>。」（76:25–77:29）</blockquote>
+<blockquote>「随着模型本身越来越趋于稳定，它的竞争者，特别是这种云厂商，用自己的芯片的比例会越来越高。本质上不光云厂商，包括你看 OpenAI 和 Anthropic 也在设计自己的芯片。所以大的客户会更多地倾向于、至少在相当的比例上采用自己的芯片。这就会造成英伟达在整个算力芯片上的份额——特别是在云端的算力芯片上的份额——会出现明显的、<strong>持续性的下降</strong>。」（77:59–78:23）</blockquote>
+<blockquote>「那这件事情可能大约会在<strong>或许五年之后</strong>有可能会发生。」（问到&quot;定义它的份额降到 50% 以下&quot;）「对，差不多。五年我觉得有这个可能性。」（78:23–78:57）</blockquote>
+<h3 id="05-aidc-19">3.15 没有最好的卡，靠系统工程能补多少（78:57–86:54）★</h3>
+<p>伊凡把问题拆得很好：&quot;哪些能力可以靠系统工程去弥补，有哪些可能做不到？&quot;王志总先给了一个尺度原则：</p>
+<blockquote>「越（自）作越小的东西（越难），在整个系统上，从物理尺寸上讲越小的比如芯片，这是尺寸最小的东西；而你比如说我的冷却系统、液冷系统等等，这就是大尺度的东西，这是两个不同的维度。」（79:52–80:27）</blockquote>
+<p><strong>补不了的（受物理定律约束）</strong>：</p>
+<div class="tw"><table><thead><tr><th>环节</th><th>为什么补不了</th></tr></thead><tbody><tr><td><strong>先进制程</strong></td><td>&quot;在中国的 EUV 出来之前，在制程上面确实短期很难赶上去&quot;</td></tr><tr><td><strong>功耗</strong></td><td>&quot;我可以通过不同的架构、通过我现在已经能达到的制程去搭配先进封装、搭配设计上的创新，能够达到同样的面积上的算力要求——因为堆叠以后，投影面积上我可以达到同样的算力。但是我整体来讲<strong>功耗还是会更高</strong>，因为这是物理定律所决定的&quot;（81:27）</td></tr><tr><td><strong>原生大模型训练</strong></td><td>&quot;大参数原生大模型的训练，甚至模型架构上的创新、模型的训练方法，目前来讲这些和应该中国和美国还是有差距的&quot;（84:56）</td></tr><tr><td><strong>底层算子库</strong></td><td>&quot;原来算子库都是针对（GPU）去做深度优化的，那么这个是要做不断的迁移的&quot;——但他补了一句：&quot;随着 AI 本身，现在有大量（工具）来做这个算子库的迁移，它反而把这部分的难度降低了&quot;（85:24）</td></tr></tbody></table></div>
+<p><strong>补得了的（靠工业体系与工程能力）</strong>：</p>
+<blockquote>「像液冷、像供电这些东西，是相对我们更有优势的、完全可以自我实现的……由于我们有很好的、非常齐全的工业门类，和这样的可以迁移过来的知识……很多的应用它有可能是在比如说商业航天上用到了，也有可能它可能在（储能）上用到了，这些技术在算力中心建设的时候，它会有效地迁移过来。」（81:56–82:57）</blockquote>
+<blockquote>「另外一方面，我们本身这么多年中国建设了大量的通信网络、大规模的超算中心，所以对于整个集群调度、算子优化等等这些，包括流水线的切分这些方面，我们也有大量的积累。那么就可以有能力去更多地——加上华为的那种思路——更多地从系统的角度去用：虽然我单点的芯片可能并不是最好的，但是我通过更好的调度、做算子优化、然后在通信上面发挥我的优势，所以我整个系统也能达到同样的 performance。」（82:57–83:57）</blockquote>
+<blockquote>「推理方面也是类似的，我去更好地去做——比如说像 DeepSeek 当年比较早地去应用了 <strong>MoE</strong> 这样的架构，那么我在整个模型上面的创新，以及我能有效地去做（对）模型的（压缩/蒸馏），所以可以解决这些。」（83:57–84:27）</blockquote>
+<p><strong>结论</strong>：</p>
+<blockquote>「越是这种硬的、有约束的、底层的、更偏基础算法上的能力，这方面我觉得<strong>不是靠系统工程能补的</strong>。其他我们前面讲到的那些——完整的工业体系、通信网络等大网络建设能力、集群调度能力、液冷供电这些制造强项——我觉得都是可以通过系统工程来弥补没有最好高端卡的（缺口），但是我们可以通过这样的方式在 performance 上做到<strong>技术性的弥补</strong>。」（85:53–86:54）</blockquote>
+<figure class="fig"><img src="../figs/aidc-28-power-supply.jpg" alt="图｜供配电的三级升级：现有交流架构 → 混合架构（2026 下半年供应）→ 原生直流 800V（2027 供应）" loading="lazy"><figcaption>图｜供配电的三级升级：现有交流架构 → 混合架构（2026 下半年供应）→ 原生直流 800V（2027 供应）</figcaption></figure>
+<h3 id="05-aidc-20">3.16 算电协同：一个&quot;不可能四角&quot;（86:54–92:14）★</h3>
+<p>伊凡把问题提得很清楚：传统通算讲&quot;稳定、经济、绿色&quot;三角，AIDC 又加了&quot;充沛&quot;，变成<strong>四角</strong>。他问&quot;最难协调的是哪一环&quot;。</p>
+<p>王志总的回答是：<strong>不追求单点全满足，按业务分层设优先级</strong>。</p>
+<blockquote>「不同的场景、不同的业务节点上的优先度应该是不一样的。比如说在做<strong>实时推理</strong>业务的时候，我肯定要首先保证<strong>稳定、充沛</strong>——我这个推理不能中断，整个工作流要持续做下去。那么这个时候从它的绿色、或者经济（成本）角度来讲，相对做妥协了，也就是<strong>性能优先</strong>……绿色这一部分虽然是长期追求的目标，但在这个时候，我首先要考虑保证业务的<strong>可达性和稳定性</strong>。」（88:51–90:00）</blockquote>
+<blockquote>「那么我如果换一个场景，比如说我做<strong>离线的训练</strong>……训练本身是一个离线的，推理是一个实时的东西。所以我在做训练的时候，我可以更多地优先追求<strong>成本</strong>——为什么要放到（西部）去？有地，晚上的气温比较低、散热比较好，然后绿电比较多，我这个时候就可以更多地去使用绿电、更多地追求降低成本。所以这个时候，所谓的充沛和稳定就可以相对（放松）。」（90:00–90:52）</blockquote>
+<blockquote>「所以我们的整个目标应该是通过<strong>全国算力网去做跨节点的调度</strong>，使得这些资源能够最有效地在全国的整个范围里面去使用，达到一个<strong>全局的平衡</strong>……而不是在一个单点全部满足。」（91:45–92:14）</blockquote>
+<figure class="fig"><img src="../figs/aidc-16-power-compute.jpg" alt="图｜算电协同：电源、电网、负荷、储能四端联动——中国能不能把绿电优势转成算力优势" loading="lazy"><figcaption>图｜算电协同：电源、电网、负荷、储能四端联动——中国能不能把绿电优势转成算力优势</figcaption></figure>
+<h3 id="05-aidc-21">3.17 东数西算还有价值吗（92:44–100:51）★</h3>
+<p>伊凡的追问很尖锐（93:10）：&quot;推理需要离用户更近，东数西算还有价值吗？&quot;</p>
+<p>王志总的回答是把它拆回<strong>两类业务</strong>：</p>
+<blockquote>「东数西算还是有价值，这个在于……第一，解决<strong>能耗</strong>的问题，这是成本的问题；第二，从计算的角度，计算本身是有对<strong>时间</strong>的要求的。你一定是越靠近用户越好，一旦有了网络、有了距离，那我就有了时延。从这个角度来讲，肯定是要把<strong>业务端靠近用户，而把制造端放到有成本、更有性价比的地方去</strong>。」（93:43–94:13）</blockquote>
+<p>关于&quot;卡车拉硬盘比东数西算效率高&quot;的说法（96:21–99:41），他做了一个很漂亮的区分——<strong>热/温/冷数据</strong>：</p>
+<blockquote>「如果是（实时）的东西，对时延要求很高的，那么时延要求很高就意味着我的网络的保证也要求很高。实际上它会带来一系列的，不仅仅是物理上的网络本身（带宽）的成本，它本身还有一个整个运营相关的成本在上面。所以整个这样算下来，你有可能会一定程度上、或者很大程度上<strong>抵消掉你的电力本身（的优势）</strong>。」（97:12–98:10）</blockquote>
+<blockquote>「但（训练完的模型）不一样——我整个网络训练好以后，所有节点上的这些参数都已经定了，那这个数据是固定的，我不需要在推理过程中一遍遍地读取它。这个时候我是完全可以把这个数据——因为它在很长时间里、在模型下一次训练之前都是不变的——直接地、一次性地镜像到东部，就是靠近我客户、靠近推理业务本身的地方来。或者极端的情况下，我拿那个硬盘服务器把它拷过来，也是没问题的。」（98:42–99:41）</blockquote>
+<p><strong>一个反向证据</strong>（100:30–101:21）：</p>
+<blockquote>「最近看到一个新加坡那边的数据中心，其实现在都已经在用到<strong>老挝</strong>的这个发电系统了，而老挝的这个（发电）系统还是中国建的。所以这个事情就变得非常重要，其实反过来也可以再证明，即使到了现在，<strong>东数西算仍然有一定的价值</strong>。」</blockquote>
+<h3 id="05-aidc-22">3.18 一座 AIDC 由什么组成、怎么赚钱（101:21–104:21）</h3>
+<p>六个系统（104:21–105:12）：<strong>计算、网络、存储、供配电、散热</strong>（另有&quot;能耗与用电/绿电/储能&quot;作为配套层）。</p>
+<blockquote>「这些东西其实在传统的数据中心里面也有，只是说到了现在的 AIDC 上面呢，可能它的<strong>规模、密度、可靠性、协同性</strong>是不一样的。在这几个方面里，<strong>任何一段堵住，都会导致整套系统的吞吐、或者说数据中心的能耗上不去</strong>。」（104:21–105:12）</blockquote>
+<p>收入模式：<strong>算力租赁</strong>是现在比较流行的模式（101:21）。生成式 AI 带来的需求大幅提升，非 AI 需求下降。</p>
+<p><strong>什么时候企业会自建</strong>（102:19–104:21），两种场景：</p>
+<ol><li><strong>数据安全</strong>——&quot;既有技术上的问题，也有心理上的问题&quot;：&quot;从逻辑上来讲，技术上实际上是能解决大部分的安全问题，但是可能出于你的合规、你不同行业的合规要求，或者说更简单就是你的心理上的这种想法，使得你永远去多花钱来获得业务数据的安全性&quot;；</li><li><strong>自用量足够大</strong>——&quot;本质上来讲，也就相当于通信网络建设<strong>专网</strong>是一样的……由于使用量本身足够，所以它才有能力去（自建）&quot;。</li></ol>
+<blockquote>「自建算力中心还有一个最大的成本，我觉得<strong>不在于建设，而在于它的运营</strong>，就是后期的维护。这个你是要养团队的，而且这是一个持续花钱的事。所以它一定是它的业务量、本身内部对于算力的需求达到他们觉得这个账是算得过来的时候，才会去自建。」（103:46–104:21）</blockquote>
+<p><strong>成本结构</strong>（105:42–106:11）：伊凡举了一个 <strong>200 亿投入</strong>的项目，其中最大一块是<strong>计算</strong>（芯片），而<strong>电的成本大约只占 10%</strong>。</p>
+<p>伊凡由此提出一个很好的反问：&quot;既然电只占 10%，那&#x27;因为有电价优势所以可以做 token 出海&#x27;这个说法还成立吗？&quot;</p>
+<p>王志总的回答把它拆成三层（106:11–107:37）：</p>
+<blockquote>「（token 出海）不仅仅是电价……我的总体成本，我的算力中心大量的是（贡献的），这里面还有在目前的阶段还有不少这种<strong>显性或者隐性的补贴</strong>。这是一方面。你包括比如说（土地）——你的土地成本相对也是便宜的；你的整个的包括房租等等，这些配套都是比较便宜的。」（106:11–107:07）</blockquote>
+<blockquote>「另外一方面，我觉得这个电为什么重要呢？其实它更多强调的是——<strong>我能马上就能供得上</strong>，这可能是我们最大的一个（优势）。而在美国，它的成本……我仅仅从这个供配电的角度来讲，就是它需要扩容的时候，<strong>它来不及扩</strong>：显卡有了、机柜立起来了，然后我这个供配电跟不上。我可能得去——按照他们的说法叫 <strong>off-meter</strong>，自己去建电力，得去搞燃气轮机，燃气轮机（建设）这个（周期）也很长。所以整个来说，它面临最大的问题是我有需求了，我扩容跟不上、扩容可能要两年以后，那我就供需不匹配。」（107:07–107:37）</blockquote>
+<figure class="fig"><img src="../figs/aidc-revenue-1041.jpg" alt="图｜智算中心的三类收入：智算集成 57.0 亿元（39.0%）、GenAI IaaS 52.0 亿元（35.6%）、Non-GenAI IaaS 37.1 亿元（25.4%），合计 146.1 亿元" loading="lazy"><figcaption>图｜智算中心的三类收入：智算集成 57.0 亿元（39.0%）、GenAI IaaS 52.0 亿元（35.6%）、Non-GenAI IaaS 37.1 亿元（25.4%），合计 146.1 亿元</figcaption></figure>
+<figure class="fig"><img src="../figs/aidc-25-budget-200.jpg" alt="图｜一个 100MW 项目的预算测算：总投资约 200 亿元，芯片等 IT 设备占大头，供电约 20%，制冷约 10%（数据来源：行业公开测算）" loading="lazy"><figcaption>图｜一个 100MW 项目的预算测算：总投资约 200 亿元，芯片等 IT 设备占大头，供电约 20%，制冷约 10%（数据来源：行业公开测算）</figcaption></figure>
+<h3 id="05-aidc-23">3.19 &quot;50% 算力中心在赔钱&quot;这个说法（109:08–112:56）★</h3>
+<p>伊凡提出一个流传的说法：&quot;中国现在大概有 50% 的（算力）中心都在赔钱。&quot;王志总的回应是<strong>先拆定义，再给量级</strong>：</p>
+<blockquote>「这个应该没有经过统计吧。首先因为你这个<strong>赔钱怎么去定义</strong>啊？」（109:08）</blockquote>
+<blockquote>「中国的算力中心由于有大量的地方国资、地方政府的参与，就是非市场主体的参与，<strong>重建设、轻（运营）</strong>的……建完以后能不能拿到客户，那你和运营主体有非常大的关系：你能不能拿到大的云厂的<strong>长期订单</strong>，而不是这种零散的订单，又是一个很大的问题。这个其实算力中心你从某种角度来讲，就和餐馆一样，你的<strong>翻台率高不高</strong>——你如果是长期的、几个大公司每年把你包了，实际上你的收入是有保证的；但我都要靠散客，那是不行的。」（109:40–110:29）</blockquote>
+<blockquote>「那么他的规划可能就是没有考虑到在一定时间能找到（足够）的客户。另外一方面，你要看你多长时间去算<strong>折旧</strong>。你说中国 50% 的（算力）中心都在赔钱，那你（要知道）很少有说你这么大的重资产投进去，你在第一年或者第二年就开始盈利了。这个（账）怎么去算呢？是<strong>经营现金流</strong>已经为正，还是说我从<strong>利润表</strong>为正？所以我觉得这个赔钱这个说法呢，<strong>太笼统了</strong>。」（111:00–111:58）</blockquote>
+<p><strong>他的替代估计</strong>：</p>
+<blockquote>「但是我觉得应该说是<strong>有相当一部分的算力中心可能自始至终都不可能把投资成本收回来</strong>。」（111:58）</blockquote>
+<blockquote>「（非市场化导向建设的比例）我想我们应该有<strong>三分之一到一半</strong>吧，可能三分之一肯定是有的，那么这里面就有相当大的比例是——建完以后，长期来讲就是没法收回成本。所以 50%（这个数），你从这个角度来讲，我如果是<strong>全生命周期没法收回投资成本</strong>作为赔钱的一个标准，可能我觉得按 <strong>20% 到 25%</strong> 去估算是更合理的。」（111:58–112:56）</blockquote>
+<h3 id="05-aidc-24">3.20 绿电直连：原则、卡点与边界（113:54–121:57）★</h3>
+<p><strong>为什么现在讲绿电直连</strong>（114:31–115:21）：一是对绿电的需求与要求，二是<strong>新能源就地消纳</strong>的问题——&quot;像乌兰察布其实算是一个典型&quot;。</p>
+<p><strong>王志总给的第一条原则</strong>（115:50–117:22）：</p>
+<blockquote>「绿电最大的问题是什么？就是它的<strong>相对的不稳定性</strong>——风光本身的间歇性，它有波峰、有波谷，波动性很高，这是一个很大的问题。所以你做绿电直连的时候，<strong>你不能去影响主体也就是算力中心本身的运行效率、运行的性能，这是一个前提</strong>。」（115:50–116:22）</blockquote>
+<blockquote>「所以基本上<strong>不建议去做（孤网式的绿电）</strong>——比如说我一个算力中心全部用绿电、我不去做并网，这种。」（116:22–117:22）</blockquote>
+<p><strong>第二条原则：看业务类型</strong>（117:22–118:23）：</p>
+<blockquote>「比如跑训练——非实时的任务、不是 mission critical 的——那我可能绿电可以用得更多一点。也就是说，即使这一次我的网络的稳定性不够、电网波动造成我的任务训练完成得不好，<strong>我可以再跑一遍</strong>。这种形态的业务，我可以更多地使用绿电。因为绿电本身、它的调度和储能的配合也是不断地提高的，所以它的波动会越来越小。」（117:22–117:53）</blockquote>
+<blockquote>「那么对于这种<strong>推理类</strong>的业务，那你可能就不适合大规模（直连）了。而且推理类的业务我们刚才说大量地在东部，而东部本身的风光资源就相对少很多，所以它更多的不是用直连，而是通过市场化地去采购绿电——我从西部直接市场化地<strong>跨区采购</strong>绿电，来解决我电力使用中绿电比例的要求。」（117:53–118:23）</blockquote>
+<p><strong>最容易被误解的一点</strong>（120:59–121:28）：</p>
+<blockquote>「这是一个<strong>真实物理的绿电</strong>（概念），而不是说我因为使用了绿电就天然等于用了低成本的用电。不是简单的从一个低成本的角度去考虑的，因为实际上它也不可能简单地就是低成本——由于你在管控这种高波动性的电的场景下，你<strong>需要有相当的管理成本</strong>。所以绿电的比例一定是要结合业务属性去搭配出（能做柔性调度）的，你不能盲目地在短期里面就追求一个非常高的绿电比例。」（120:59–121:28）</blockquote>
+<blockquote>「国家给出一个总体的方向，但是它需要<strong>因地制宜</strong>、根据不同的场景、不同的地域去（取舍），我觉得是实事求是的——因为你的目标是为了在满足（算力）中心性能需求的前提下，尽可能地提升绿电的指标。这些绿电指标一部分是通过直连提供的，一部分是通过跨区域去采购绿电的方式间接地提升。」（120:00–120:29）</blockquote>
+<h3 id="05-aidc-25">3.21 储能：从成本项变成收益项（121:57–125:02）★</h3>
+<blockquote>「储能在（AIDC）时代和传统 IDC 时代（不一样）。首先储能本身的技术也发生了演进：在传统 IDC 时代建设储能，它大部分是以一个<strong>备用电源</strong>的作用存在的……但是到了（AI）时代，因为现在储能本身的技术、能源的来源也变得多样化了——之前的储能你储的可能就是电网发电的，我要留一部分在那儿去做备用；那现在来自很多是<strong>绿电</strong>的。那么这就使得它的角色从原来的故障备用（电源），开始要去<strong>参与电网的调峰，就是它开始要并网</strong>。之前 IDC 的储能是没有并网的。」（122:31–123:33）</blockquote>
+<blockquote>「你现在是要并网的，参与并网意味着你实际上可以去赚取这个<strong>波峰波谷的价差</strong>——如果你有多余的时候，你就可以把它卖出去，就是我们所谓的<strong>弹性电力</strong>。」（123:33–124:04）</blockquote>
+<blockquote>「以前的储能可能是一个<strong>纯粹成本</strong>，就备在那，一旦出现应急问题我就切上去；那我现在这个储能是个<strong>动态</strong>的：我不仅仅是个成本，我在低价的时候拿到绿电、在波谷的时候拿到低价电（存起来），到高峰期的时候，我发现暂时我用不了，那我就可以把它给调节出去、赚取这个差价，等低谷的时候再进来。所以这个里面的价值在于——它从一个纯粹的成本项，<strong>变成了有可能在里面还能创造收益</strong>。」（124:04–124:34）</blockquote>
+<p><strong>工期</strong>（124:34–126:34）：伊凡举阿里云的说法——一座 AIDC 投产约 <strong>100 天</strong>（对比 200 亿投资额）。王志总确认这是<strong>缩短</strong>了，原因两条：</p>
+<blockquote>「很大程度上是<strong>预制化</strong>了，就是（模组）全部预制化。工期的缩短，很大程度上来自于技术本身的进步……另一方面也是因为<strong>需求非常的旺盛</strong>。为了能够缩短工期、尽快地创造收益，那就倒逼了——其实还是由于有收益预期，才会倒逼相应的供应商加大技术上的投入、找出新的方法。」（125:33–126:34）</blockquote>
+<h3 id="05-aidc-26">3.22 会不会重蹈光伏：三条硬差异（127:02–134:53）★</h3>
+<p><strong>伊凡列的对比维度</strong>（127:02）：产品与服务、区域与电力约束、软件适配、改造升级。</p>
+<p><strong>王志总先承认相似</strong>：</p>
+<blockquote>「相似的地方是在于整个这样一个建设、扩张周期、扩张的<strong>机制</strong>是很类似的。特别在中国，就是政策一鼓励以后，全国都在想这个东西，这是中国的<strong>一窝蜂</strong>的问题，很容易出现这种低端的产能……号称 50% 的（算力）中心都是亏损的，但其实这个里面是因为大量非市场化的建设主体，它的行为产生这个问题。严格讲你可以理解就是一种<strong>低端产能</strong>，因为它不是很清晰地<strong>面向需求</strong>去建设。那么这一点上我觉得是比较类似的。」（128:05–128:34）</blockquote>
+<p><strong>然后给三条不同</strong>：</p>
+<p><strong>① 管控更严了</strong>（129:02–129:33）：</p>
+<blockquote>「有了光伏和锂电的、包括新能源车的前车之鉴以后，目前从（防过剩）这种管控的角度，我觉得是明显的比之前<strong>管控要更严</strong>的……你包括前不久的机器人，那其实你看相关部（委）也很快就说，要避免这种无序的、重复性的建设。因为我们在中国已经多次出现了这样的一窝蜂，造成产能严重过剩的这么一个情况。」（129:02–129:33）</blockquote>
+<p><strong>② 地方财政的约束变了</strong>（129:33–130:57）：</p>
+<blockquote>「环境也不完全一样：在光伏、锂电那个时代，整个的（地方）财政经济还没有（收紧）……因为你的主体是地方政府，扩张的推动实际上是受到很多的政策、地方政府的配套资金以及补贴政策驱动的。所以这些东西的<strong>前提发生了变化</strong>，然后中央政府的监管部门更加理性，这两个方面来讲都会造成它的扩张会比之前的光伏和锂电（更收敛）。」（130:01–130:57）</blockquote>
+<p><strong>③ 资产在地性——最关键的一条</strong>（131:24–134:23）：</p>
+<blockquote>「光伏的太阳能板或者锂电（电池），我造出来以后是<strong>相对标准化</strong>的，我拿到哪都能用，这就意味着它可以<strong>通货</strong>——产能过剩以后我其实可以放到别处。但是算力中心这个事情，它是<strong>非常本地化</strong>的：我这（里建）好了，我的算力……你要解决跨区域流动，实际上你还要有一个国家的（顶层）统筹和调度，通过国家方面的一些举措去解决这个问题。否则，它可能是一个<strong>本地的行为</strong>——本地建算力中心、本地用。」（131:24–132:23）</blockquote>
+<blockquote>「打个比方：东部地区建算力中心，它可能就更多地面向客户，因为它离客户很近；西部（建）算力中心是因为东部地区需要——比如刚才说的对成本敏感、对能源敏感的，训练也好、或者说（离线）的这种相对来讲非实时的这一部分，其实它最终的用户可能大量也是在东南（沿海）。但这些东西有它的业务特点，它是可以往西部去的、更有成本优势的。换句话说，如果是一个西部地区，他说我要去建<strong>推理</strong>，那他（得想）他客户在哪儿。」（132:23–132:50）</blockquote>
+<blockquote>「这是天然的、它受到<strong>物理（条件）的限制</strong>。不像光伏和锂电，我是可以造出来、可以（卖）到任何地方去。这个就是它的<strong>资产结构是不一样的</strong>，所以这样去倒逼着这个资产的建设者，要去考虑<strong>我的用户（在哪）</strong>。」（133:21）</blockquote>
+<p><strong>④ 交付门槛</strong>（133:52–134:23）：</p>
+<blockquote>「它是<strong>结构性短缺</strong>的，就是你有没有能力……它的整个建设门槛要远远高于光伏（组件）。我刚才说，你买到卡、你买到通信网络、你买到存储的东西都买完了，<strong>你有能力把东西拼在一起、很好地集成起来、调试好、能够有效地（并且）有成本、有性价比地去输出稳定的（算力）</strong>——这个也不是每一个建设主体（都能做到），这个对建设主体的要求也是偏高的。」（133:52–134:23）</blockquote>
+<blockquote>「所以总体从这些角度来看，它的<strong>资产结构的差异性</strong>和<strong>更多的在地性</strong>，以及它本身<strong>交付的复杂性</strong>，都会使这种内卷不太会像光伏、锂电那样到一个很不理想的状态。」（134:23）</blockquote>
+<h3 id="05-aidc-27">3.23 三个过剩的先行信号（134:53–138:10）★</h3>
+<p>伊凡问&quot;有什么信号能提前嗅到过度投资&quot;，王志总给了三个可观测指标：</p>
+<blockquote>「如果从我们的角度，我们可能会去看这个<strong>国产芯片</strong>的这几家厂商——（看）这芯片是不是已经过剩，这是一个，因为其实你大致上算得出那个需求量的。」（135:22–136:05）</blockquote>
+<blockquote>「最直接的是<strong>如果他们卖不动了，那一定是这个需求没有了</strong>。就连他们都卖不动了，一定是这个需求没有了。」（136:05）</blockquote>
+<blockquote>「另外一方面，肯定要回到我们刚才看的那些指标——你的<strong>上架率</strong>，特别是按照<strong>功率</strong>去算的这种使用率。上架率变低了，有可能它的投资开始出现过剩。」（136:05–136:40）</blockquote>
+<blockquote>「还有中国（的云厂商）相对来讲是比较保守的，他们不太那么愿意为了所谓的梦想去花钱，他还是要看到<strong>实际需求</strong>才愿意去花钱，或者说看到更短期的需求才愿意去花钱。所以我觉得如果你看到（中国的云厂商）开始在<strong>放慢自己的算力 capex 开支</strong>的时候，这实际上是从市场化的主体的角度给出的一个信号——就是他们看到的需求开始不足了。所以这个时候就可能（出现）明显的过剩。」（137:10–138:10）</blockquote>
+<figure class="fig"><img src="../figs/aidc-shortage-signal.jpg" alt="图｜全面过剩还是结构性短缺：一边是高端紧缺，一边是低端过剩——讲者的答案是「结构性分化」" loading="lazy"><figcaption>图｜全面过剩还是结构性短缺：一边是高端紧缺，一边是低端过剩——讲者的答案是「结构性分化」</figcaption></figure>
+<h3 id="05-aidc-28">3.24 短缺还要持续几年（138:37–142:30）★</h3>
+<p>这是全讲最后、也是王志总最&quot;慢&quot;的一个回答——他先把前提摆出来：</p>
+<blockquote>「我认为这里面可能会有一个前提要去考虑，就是说<strong>这一波大模型带来的人工智能的能力，最终达到了现在业界预期的能力</strong>——因为这个所谓的达到，我认为首先会在<strong>美国</strong>先达到，这是跟产业结构有关系，也就是他们最终能够在社会（层面实现）真正的<strong>劳动力替代</strong>。」（139:08–139:42）</blockquote>
+<blockquote>「如果这个前提是成立的，那么就意味着中国的这个短缺，会是一个<strong>相对来讲比较长的过程</strong>。原因是什么？因为我们现在两个方面：一方面我们的经济结构、整个经济的进程，在某种意义上是比美国要慢的，肯定是美国那边大量地先（实现）对于人力的（替代）；另一方面，中国又是一个要<strong>维持社会的稳定</strong>（的国家），我们是一个社会主义国家。」（139:42–140:29）</blockquote>
+<blockquote>「我们要更多地保证（社会稳定）……美国资本主义更激进一点，硅谷右派就是（这样）——当然他也没有找到好的方法，他可能只是口号说搞所谓的 <strong>UBI</strong>、每个人都发钱，这个事情也不知道能不能对社会（有好处），即使发了钱对社会可能也是一个冲击。那他不管这个问题，因为他的博弈是多方博弈。」（141:00–141:29）</blockquote>
+<blockquote>「那它一定是要把这个过程<strong>尽量地放长、维持这个平缓的过程，人为地放缓</strong>。这样一个放缓的过程中，我的算力的提供（和）建设到位的周期，肯定也会变得更长。那这意味着它的<strong>短缺周期可能是比美国要更长</strong>的。」（142:00–142:30）</blockquote>
+<p>伊凡的收束（142:30–144:03）也很准确：</p>
+<blockquote>「中国现在做到了一个什么样的程度、中国和美国还有多大的差距、有哪些差距我们可以通过系统工程去弥补、有哪些可能中国很难去弥补……然后包括我们后面也去讲到一个比较关键的问题——中国的 AIDC 的这一波建设会不会重蹈光伏的内卷覆辙。我们最后的结论其实还是<strong>比较乐观</strong>的。」</blockquote>
+<hr>
+<h2 id="05-aidc-29">四、术语订正与关键数据</h2>
+<div class="tw"><table><thead><tr><th>转写</th><th>应为／说明</th></tr></thead><tbody><tr><td>夜冷</td><td><strong>液冷</strong></td></tr><tr><td>自算中心 / 资算中心 / 自传中心</td><td><strong>智算中心</strong>（AIDC）</td></tr><tr><td>通算中心 / 超传中心</td><td><strong>通算中心 / 超算中心</strong>（IDC）</td></tr><tr><td>扭边效应</td><td><strong>牛鞭效应</strong>（bullwhip effect）</td></tr><tr><td>二阶岛</td><td><strong>二阶导</strong></td></tr><tr><td>实务期权</td><td><strong>实物期权</strong>（real option）</td></tr><tr><td>interpol</td><td><strong>interposer（中介层）</strong></td></tr><tr><td>字谱 / binmax / S-Tropic</td><td><strong>智谱</strong> / <strong>MiniMax</strong> / <strong>Anthropic</strong></td></tr><tr><td>HuggingBase</td><td><strong>Hugging Face</strong></td></tr><tr><td>海力士</td><td><strong>SK 海力士</strong></td></tr><tr><td>深藤 910C</td><td><strong>昇腾 910C</strong></td></tr><tr><td>华为 CMX384 / CM384</td><td><strong>CloudMatrix 384（CM384）</strong>，对标英伟达 <strong>NVL72</strong></td></tr><tr><td>谷歌 NPU / TPU</td><td>讲者两处混用，实为 <strong>TPU</strong></td></tr><tr><td>TAO 定律</td><td><strong>τ（Tau）定律</strong>（华为提出的互连/系统级扩展定律）</td></tr><tr><td>乌兰茶铺</td><td><strong>乌兰察布</strong>（内蒙古）</td></tr><tr><td>绿电直联 / 绿电直电</td><td><strong>绿电直连</strong></td></tr><tr><td>公配电</td><td><strong>供配电</strong></td></tr><tr><td>算益租赁</td><td><strong>算力租赁</strong></td></tr><tr><td>中数系上 / 东数细算</td><td><strong>东数西算</strong></td></tr><tr><td>国家需求册</td><td><strong>国家数据局</strong></td></tr><tr><td>爱里云</td><td><strong>阿里云</strong></td></tr><tr><td>林德时代</td><td><strong>宁德时代</strong></td></tr><tr><td>光复 / 理电</td><td><strong>光伏 / 锂电</strong></td></tr><tr><td>职业的比例</td><td><strong>绿电的比例</strong></td></tr><tr><td>宠物性的建设</td><td><strong>重复性建设</strong></td></tr><tr><td>领埠 / 市河</td><td><strong>禀赋 / 适合</strong></td></tr><tr><td>金华英</td><td>不可辨（语境为存储与光通信之间的环节），未采用</td></tr><tr><td>宏观经济、政策解读…… / 中文课程……</td><td>转写器与片头循环音幻听，已剔除</td></tr></tbody></table></div>
+<p><strong>关键数字，一页记住</strong>：</p>
+<div class="tw"><table><thead><tr><th>项</th><th>数</th></tr></thead><tbody><tr><td>全球数据中心 capex 增速</td><td>2024 <strong>+51%</strong>、2025 <strong>+57%</strong></td></tr><tr><td>2030 年全球 capex</td><td><strong>&gt; 3 万亿美元</strong></td></tr><tr><td>九大云厂商 2026 年 capex</td><td><strong>8300 亿美元（+79%）</strong></td></tr><tr><td>全球 AIDC 累计算力</td><td>2023 <strong>15.7 万</strong> → 2025 <strong>487.7 万</strong> → 2028 <strong>1000 多万</strong> H100 当量</td></tr><tr><td>英伟达超节点机柜</td><td>72 张 GPU，<strong>120 kW</strong>（传统机柜 6 kW）</td></tr><tr><td>光通信短期需求扩张</td><td><strong>10 倍</strong></td></tr><tr><td>麦肯锡算力需求预测（25→30）</td><td><strong>+350%</strong></td></tr><tr><td>capex 成色</td><td><strong>60–70%</strong> 已签约，<strong>30–40%</strong> 提前布局</td></tr><tr><td>中国上架率</td><td>约 <strong>60%</strong>（美国高一个量级）</td></tr><tr><td>旧 IDC 改造成本</td><td>承重 <strong>+50–100%</strong>、供电 <strong>≥3 倍</strong></td></tr><tr><td>中国三张网</td><td>算力 4 万亿 + 通信 ~6 万亿 + 电力 ≈ <strong>13–15 万亿</strong></td></tr><tr><td>美国在建/规划</td><td>≈ <strong>17 万亿人民币（2.2–2.4 万亿美元）</strong></td></tr><tr><td>讲者判定实际差距</td><td><strong>2–2.5 倍</strong></td></tr><tr><td>单站点算力第一</td><td><strong>xAI</strong>（前 10 占样本 <strong>42%</strong>）</td></tr><tr><td>总算力第一</td><td><strong>Google</strong></td></tr><tr><td>中国排序</td><td><strong>字节 &gt; 华为 &gt; 阿里</strong>（无站点进全球前 20）</td></tr><tr><td>电在 AIDC 成本占比</td><td>约 <strong>10%</strong>（200 亿项目口径）</td></tr><tr><td>英伟达价值占比</td><td>约 <strong>90%</strong>，向下传导加价 <strong>15%</strong></td></tr><tr><td>全生命周期收不回成本的比例</td><td><strong>20–25%</strong>（非市场化主体的 1/3–1/2 中）</td></tr><tr><td>阿里 AIDC 投产周期</td><td>约 <strong>100 天</strong></td></tr><tr><td>芯片份额转折</td><td>约 <strong>5 年后</strong>英伟达云端份额或降至 <strong>50% 以下</strong></td></tr></tbody></table></div>
+<hr>
+<h2 id="05-aidc-30">五、讲者的判断与预测</h2>
+<div class="tw"><table><thead><tr><th>议题</th><th>判断</th></tr></thead><tbody><tr><td>全球建设潮的性质</td><td>需求、供给短缺、预期三者<strong>正反馈共振</strong>，不是单点拉动</td></tr><tr><td>capex 是否有水分</td><td>六四开偏乐观（<strong>六到七成是真实订单</strong>，可见度 18 个月–2 年）</td></tr><tr><td>这一轮扩张的形态</td><td>靠<strong>算力密度提升</strong>，不是靠站点数量扩张</td></tr><tr><td>中国的位置</td><td>全球视角下&quot;<strong>远远不够</strong>&quot;；但差距是<strong>2–2.5 倍</strong>而非表面的 4 倍</td></tr><tr><td>中国建设节奏</td><td><strong>量入为出、适当超前</strong>（芯片性能还在爬坡，不宜超前太多）</td></tr><tr><td>旧通算中心改造</td><td><strong>基本不可能</strong>（承重、供电、液冷三重硬约束）</td></tr><tr><td>政策最该改的</td><td><strong>能耗指标全国统筹、算力跨区调度、绿电跨区交易</strong></td></tr><tr><td>算力券</td><td>已完成&quot;市场早期教育&quot;的历史任务，<strong>该退场</strong></td></tr><tr><td>地方考核</td><td>从&quot;建设规模&quot;转向&quot;<strong>上架率 / 按功率算的使用率</strong>&quot;</td></tr><tr><td>东数西算</td><td><strong>仍有价值</strong>；训练去西部，推理靠东部；模型参数可&quot;拷硬盘&quot;搬</td></tr><tr><td>绿电直连</td><td>不可孤网、不可盲目追高比例；<strong>训练可多用，推理靠跨区采购</strong></td></tr><tr><td>储能</td><td>从备用电源 → <strong>并网调峰、弹性电力</strong>，从成本项变收益项</td></tr><tr><td>英伟达独大</td><td>3–5 年内不会快速结束；<strong>约 5 年后</strong>云端份额或降至 50% 以下</td></tr><tr><td>&quot;50% 算力中心赔钱&quot;</td><td>定义不清；按&quot;全生命周期收不回成本&quot;口径约 <strong>20–25%</strong></td></tr><tr><td>会不会变光伏</td><td><strong>不会</strong>——资产在地性、交付复杂度、管控前置三条硬差异</td></tr><tr><td>过剩的先行信号</td><td>①国产芯片卖不动 ②上架率（按功率）下降 ③中国云厂商放慢 capex</td></tr><tr><td>短缺持续时间</td><td>比美国<strong>更长</strong>（美国先实现劳动力替代；中国会人为放缓）</td></tr></tbody></table></div>
+<hr>
+<h2 id="05-aidc-31">六、未展开与留白</h2>
+<ol><li><strong>&quot;1 kW 能产出多少 token&quot;这个换算没有给出</strong>。伊凡在 92:44 提到&quot;一个 token 的成本大概需要耗多少电价，这边有一个公式&quot;，但转写没有捕获公式本身，之后话题转向了东数西算。这是&quot;电力优势→token 优势&quot;链条上最关键的一环，缺失。</li><li><strong>PUE 的具体数值没有给</strong>。只给了定性&quot;差了一个量级&quot;&quot;美国一定更高&quot;，没有中美各自的数字区间。</li><li><strong>&quot;上架率 60%&quot;的来源与口径未交代</strong>。是机柜数口径还是功率口径？全国平均还是抽样？王志总只说&quot;基本上是一个 60% 吧&quot;。</li><li><strong>&quot;国产芯片卖不动&quot;作为过剩信号，逻辑上是滞后指标</strong>。芯片厂商的订单本身受政策牵引，卖得动不等于用得上——这一点与他自己讲的&quot;使用了但没通电&quot;形成张力，讲者没有处理。</li><li><strong>中美&quot;2–2.5 倍&quot;这个结论是估算</strong>。它建立在&quot;三张网 13–15 万亿中相当一部分为算力服务&quot;这个假设上，而&quot;相当一部分&quot;是多少没有量化。</li><li><strong>&quot;为什么美国 AI 替代更激进&quot;只给了产业结构一个原因</strong>，没有讨论劳动力市场制度、工会、社保差异，也没有讨论&quot;UBI 是否可行&quot;这个他自己抛出的话题——&quot;他也没有找到好的方法&quot;。</li><li><strong>太空算力只提了一句</strong>（95:09、96:21），&quot;在目前以陆地作为主要承载&quot;的判断之后就没有展开。这是一个明显被跳过的分支。</li><li><strong>光伏对比中的&quot;管控更严&quot;缺少证据</strong>。&quot;前不久的机器人（产业）相关部委很快就说&quot;是一个口头例证，没有文件、没有时间。</li><li><strong>&quot;新加坡数据中心用老挝发电&quot;是一个孤例</strong>。用来&quot;证明东数西算仍有价值&quot;稍微勉强——它证明的是&quot;跨境电力可行&quot;，不是&quot;西部算力东送可行&quot;。</li><li><strong>全程没有讨论&quot;谁买单&quot;</strong>。8000 亿、4 万亿、13–15 万亿这些数字，对应的电价、算力价格、最终由谁付费（企业、政府、还是居民电价交叉补贴），没有涉及。</li></ol>
+<hr>
+<h2 id="05-aidc-32">七、与其他讲次的接点</h2>
+<ul><li><strong>↔ 04《十万平米 WAIC 背后》</strong>：那一讲看的是&quot;应用与模型的进化&quot;，这一讲看的是&quot;支撑它的混凝土与铜&quot;。两讲合起来才是完整的产业链——<strong>展厅里那一层，靠机房里这一层撑着。</strong></li><li><strong>↔ 02《重建与引领：半导体》</strong>：那一讲讲的是制程、封装、HBM、光通信的国产化路径；这一讲把这些器件放进机柜，告诉你<strong>它们的瓶颈如何以&quot;PUE 高、上架率低&quot;的形式变成财务问题</strong>。王志总的&quot;单卡不足、系统来补、代价是功耗&quot;，是那一条半导体线的收官句。</li><li><strong>↔ 03《商业航天：雄心与软肋》</strong>：王志总在 81:56 直接点了这个接点——液冷、供配电的 know-how&quot;有可能是在商业航天上用到了，也可能在储能上用到了，这些技术在算力中心建设的时候会有效地迁移过来&quot;。<strong>这就是&quot;工业门类齐全&quot;的具体含义。</strong></li><li><strong>↔ 01《AI 进化论》</strong>：伊凡在第一讲讲的是模型形态的演进；这一讲给出了它的物理成本表——每一次形态跃迁，最终都要落到&quot;多少张卡、多少千瓦、多少吨水&quot;。</li><li><strong>↔ 宏观与市场 05《讲讲通胀》</strong>：陈鹏说&quot;供给端成了房间里撞人的灰犀牛&quot;；这一讲是那只灰犀牛的一张具体面孔——<strong>光通信短期需求扩 10 倍、电网扩容要等两年</strong>。同一件事，一个从货币看，一个从机柜看。</li><li><strong>↔ 政策与理论 04《有为＋有效市场（一）》</strong>：张子彤讲&quot;有为政府要补偿先行者的正外部性、要供给基础设施（电）&quot;；这一讲就是那个命题的当代案例集：<strong>东数西算＝基础设施供给，绿电直连＝新型基础设施，能耗指标分割＝政府失灵的具体形态</strong>。而王志总那句&quot;需要中央做顶层规划来统筹&quot;，正是&quot;有为&quot;两个字的操作定义。</li><li><strong>↔ 投资行为学（陈晓丹）</strong>：这一讲提供了一个极好的&quot;叙事 vs 事实&quot;样本——&quot;50% 算力中心赔钱&quot;这个说法传播很广，但连&quot;赔钱&quot;如何定义都没人说清。<strong>先拆定义，再谈量级</strong>，这正是陈晓丹反复训练的动作。</li></ul>
+<hr>
+<h2 id="05-aidc-33">八、一句话记住这一讲</h2>
+<blockquote><strong>这一轮 AIDC 不是&quot;更大的机房&quot;，是把一个机柜从 6 千瓦推到 120 千瓦——于是供电、液冷、互联成了主角，算力密度取代站点数量成为扩张方式。中国的短板不在钱（10 万亿对 2.2 万亿美元，实际差距 2–2.5 倍），而在&quot;分散&quot;与&quot;上架率&quot;：合建模式让算力散在各地，能耗指标按省分割让供需对不上。但它不会变成光伏——因为算力不能像组件一样全国通货，买齐了零件也不等于集成得出，而这三个约束恰好是它不被内卷吞掉的护城河。</strong></blockquote>
+</main>
+<footer>
+  本页为讲座笔记整理，记录讲者观点与论证结构，不代表整理者立场。<br>
+  时间戳为视频播放时间，可用于回看核对；转写存在同音异形误差，详见总纲「来源与可信度说明」。
+</footer>
+</body>
+</html>
