@@ -349,7 +349,7 @@ article.doc blockquote{
 }
 article.doc blockquote p:last-child{margin-bottom:0}
 article.doc figure.fig{margin:26px 0 30px;max-width:100%}
-article.doc figure.fig img{display:block;width:100%;max-width:100%;height:auto;
+article.doc figure.fig img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;
   border:1px solid var(--line);border-radius:4px;background:var(--paper);
   box-shadow:0 1px 2px rgba(0,0,0,.05)}
 article.doc figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;

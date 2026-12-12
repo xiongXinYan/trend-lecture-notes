@@ -40,7 +40,7 @@ blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3
   border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
 hr{display:none}
 figure.fig{margin:26px 0 30px}
-figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+figure.fig img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;border:1px solid var(--line);
   border-radius:3px;background:#fff}
 figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
 ul,ol{margin:0 0 20px;padding-left:26px}
@@ -115,7 +115,7 @@ footer a{color:var(--dim)}
 <p><strong>铁律</strong>：算法突破牵引 → 算力与数据新需求 → 三者共同推动 → 受制于场景应用；场景打不开 → 熄火。</p>
 <div class="tw"><table><thead><tr><th>浪潮</th><th>年代</th><th>路线</th><th>标志</th><th>死因</th></tr></thead><tbody><tr><td>第一次</td><td>1950s–70s</td><td>符号主义：把逻辑规则写成代码</td><td>图灵测试、达特茅斯、<strong>1958 年感知机（5 吨重、占满一间房）</strong></td><td>理论局限 + 算力不足，政府削减资助 → 第一次寒冬</td></tr><tr><td>第二次</td><td>1980s</td><td>专家系统：把专家知识一条条写进去</td><td>化学分析专家系统；Hinton 反向传播、LeCun 卷积神经网络</td><td>规则一多就互相冲突、维护成本指数上升、只能用于特定场景、技术复利低 → 1987 第二次寒冬，低迷几十年</td></tr><tr><td>第三次</td><td>2012–2016</td><td>深度学习：让机器自己找规律</td><td>李飞飞 ImageNet；Hinton 团队用 GPU 训练 AlexNet，<strong>比 CPU 快 1000 倍</strong>；2016 AlphaGo 胜李世石</td><td><strong>场景拓展有限</strong>：只落在人脸识别、安防、推荐算法</td></tr></tbody></table></div>
 <p>第三次浪潮的教训被讲者讲得很具体：<strong>CV 四小龙</strong>（依图、旷视、商汤、云从）当年是&quot;当红炸子鸡&quot;；2016 年他采访依图时，公司已有 700 多人，极度信仰技术创新。但联合创始人后来复盘：<strong>&quot;十年做了很多技术创新，始终没解决规模化商业的问题&quot;</strong>——四小龙都没解决。依图 2021 年 IPO 撤回，随后现金流危机。</p>
-<figure class="fig"><img src="../figs/t01-three-waves.jpg" alt="图｜AI 浪潮的铁律：算法 → 算力 → 数据 → 场景应用" loading="lazy"><figcaption>图｜AI 浪潮的铁律：算法 → 算力 → 数据 → 场景应用</figcaption></figure>
+<figure class="fig"><img src="../figs/t01-three-waves.jpg" alt="图｜前三次浪潮都止步于场景应用；第四次打破铁律，形成「算法—算力+数据—产业发展」闭环" loading="lazy"><figcaption>图｜前三次浪潮都止步于场景应用；第四次打破铁律，形成「算法—算力+数据—产业发展」闭环</figcaption></figure>
 <h3 id="01-ai-evolution-8">3.4 第四次为什么不一样：Transformer（00:26–00:32）★</h3>
 <ul><li><strong>传统算法像流水线</strong>：第一道工序没走完，不能同时生产另一个产品。</li><li><strong>Transformer 像同时开一千条生产线</strong>：可并行处理不同任务，这就是它&quot;特别不一样&quot;的地方。</li><li>一个具体对照：依图 2019 年做 AI 医疗，投入大团队、长时间才达到<strong>初级医生水平</strong>；ChatGPT 出来之后&quot;全部洗牌，原来的技术不成立&quot;。同类任务今天&quot;一天就可以解决&quot;。</li><li><strong>生产力范式变革</strong>：编程、医疗、法律、客服、教育——&quot;几乎所有封装知识的工作，AI 都可以改造和参与&quot;。</li><li><strong>红杉 2026 年大会的洞察</strong>（讲者很认同）：过去 60 年的技术浪潮都是<strong>通信革命</strong>（半导体、计算机、互联网、移动互联网，本质是&quot;信息如何分发&quot;，基础设施相对稳定、路线确定后可按部就班）；<strong>第四次是计算革命</strong>（&quot;信息如何被处理&quot;），技术以更快速度前进，创业者和投资者&quot;必须时刻调整姿态，否则很容易摔倒&quot;。</li><li>一个侧写：他跟一些 AI 投资人聊，大家共同的感受是&quot;看不清未来&quot;——<strong>&quot;所以很多投资机构开始做媒体，通过媒体告诉大众他们投的东西可能是未来。&quot;</strong></li></ul>
 <figure class="fig"><img src="../figs/t01-transformer.jpg" alt="图｜第四次浪潮为何不同？Transformer 改变生产力" loading="lazy"><figcaption>图｜第四次浪潮为何不同？Transformer 改变生产力</figcaption></figure>
@@ -131,7 +131,7 @@ footer a{color:var(--dim)}
 <div class="tw"><table><thead><tr><th>层</th><th>内容</th><th>讲者的观察</th></tr></thead><tbody><tr><td>① 能源</td><td>电力、可控核聚变</td><td>去年起聚变领域多次巨额融资；业内认为商业化或可提前到 2027–2030；国内新环聚能、新奥在扩融</td></tr><tr><td>② 芯片</td><td>电芯片、<strong>光计算</strong>、量子</td><td>光计算在港股暴涨（&quot;为未来买单&quot;：速度更快、功耗更低）；量子计算两年前&quot;快融不到钱、被说是骗子&quot;，如今估值极高</td></tr><tr><td>③ 基础设施</td><td>数据中心、云、光模块、光互联、异构计算</td><td>光模块去年起暴涨；异构计算跑出创业公司；中美技术差距最小的一层</td></tr><tr><td>④ 模型</td><td>Anthropic（1.2 万亿，超 OpenAI）、国内头部、世界模型、视频生成</td><td>头部已分野，竞争极激烈</td></tr><tr><td>⑤ 应用</td><td>垂类、AI for Science、具身智能</td><td>创业公司机会最大的一层</td></tr></tbody></table></div>
 <p><strong>英伟达为什么是&quot;算力时代的苹果&quot;</strong>：</p>
 <ul><li>不只卖 GPU，还有 <strong>CUDA 生态</strong>（&quot;在 CUDA 生态下你只能用中文写作，换语言迁移成本极高&quot;）、软件库、开发工具、算力与云服务；</li><li>讲者的说法：<strong>&quot;英伟达正在封装世界&quot;</strong>，封装越深，护城河越宽；</li><li>挑战者：Google TPU、华为（&quot;跟地缘政治有一定关系&quot;）；&quot;只要 AI 需求在、浪潮不熄火，英伟达还会往前&quot;。</li></ul>
-<figure class="fig"><img src="../figs/t01-five-layer.jpg" alt="图｜AI 时代的完整价值链（黄仁勋五层蛋糕）" loading="lazy"><figcaption>图｜AI 时代的完整价值链（黄仁勋五层蛋糕）</figcaption></figure>
+<figure class="fig"><img src="../figs/t01-five-layer.jpg" alt="图｜AI 时代的完整价值链（黄仁勋五层蛋糕，上到应用层、下到能源层）" loading="lazy"><figcaption>图｜AI 时代的完整价值链（黄仁勋五层蛋糕，上到应用层、下到能源层）</figcaption></figure>
 <h3 id="01-ai-evolution-13">3.9 应用层的钱与五个样本（00:59–01:09）</h3>
 <ul><li><strong>垂类顺序</strong>：销售最先被改造 → 医疗 → 法律 → 人力招聘；<strong>AI for Science 在 2025 下半年起火</strong>，因为&quot;应用层效果有限，而 AI for Science 是 AI 复利最大的领域&quot;（聚变实验模拟、制药、化学材料、蛋白质）。</li><li><strong>YC demo day 的方向变化</strong>（23 冬、23 春、25 冬、25 春）：AI 公司逐渐往<strong>垂类</strong>靠——&quot;水平通用 AI（如 Manus、豆包）最后是大厂的游戏，深度垂类场景大厂不太会碰&quot;。</li><li>美国垂类分得更细：给牙医诊所做诊前分析、给建筑行业做 AI 工具。</li><li>五个样本：</li></ul>
 <div class="tw"><table><thead><tr><th>公司</th><th>做的事</th><th>数据</th></tr></thead><tbody><tr><td>Turing</td><td>从程序员招聘转为<strong>卖数据/标注</strong></td><td>估值 22 亿美元，已盈利</td></tr><tr><td>Mercer</td><td>AI 招聘与 AI 面试官</td><td>创始人辍学创业，估值 100 亿美元</td></tr><tr><td>Body AI</td><td><strong>agent-to-agent 创投对接</strong>（先与投资人聊 15 分钟生成分身，再让两个 agent 谈）</td><td>有投资人反馈&quot;它对项目的理解比我还深&quot;</td></tr><tr><td>Cruley</td><td>会议助手，实时在屏幕上给你答案提示</td><td>哥大辍学生，被当&quot;作弊工具&quot;，仍拿到 2000 多万美元</td></tr><tr><td>一家智能床垫公司</td><td>AI 原生硬件</td><td>讲者写的分析文&quot;爆了&quot;</td></tr></tbody></table></div>

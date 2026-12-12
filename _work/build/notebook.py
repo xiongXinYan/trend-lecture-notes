@@ -158,7 +158,7 @@ blockquote{margin:22px 0;padding:18px 22px;background:var(--quote);border-left:3
   border-radius:0 3px 3px 0;color:#3c444f;font-size:15.5px;line-height:1.9}
 hr{display:none}
 figure.fig{margin:26px 0 30px}
-figure.fig img{display:block;width:100%;height:auto;border:1px solid var(--line);
+figure.fig img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;border:1px solid var(--line);
   border-radius:3px;background:#fff}
 figure.fig figcaption{margin-top:9px;font-size:12.5px;line-height:1.7;color:var(--faint);text-align:center}
 ul,ol{margin:0 0 20px;padding-left:26px}
