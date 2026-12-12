@@ -252,13 +252,20 @@ body{
 
 /* ---------------- sidebar ---------------- */
 .side{
+  position:relative;
   flex:0 0 288px;width:288px;background:var(--side);border-right:1px solid var(--line);
   display:flex;flex-direction:column;min-height:0;
+}
+/* 大纲右上角的收起按钮（窄屏用抽屉，不显示） */
+.sidefold{
+  display:none;
+  position:absolute;right:10px;top:10px;z-index:3;
+  width:26px;height:26px;min-width:0;padding:0;font-size:12px;border-radius:6px;
 }
 .side-head{padding:16px 18px 12px;border-bottom:1px solid var(--line2)}
 .side-head h2{
   font-size:14.5px;margin:0 0 4px;font-weight:700;letter-spacing:.01em;
-  display:flex;align-items:center;gap:7px;
+  display:flex;align-items:center;gap:7px;padding-right:34px;
 }
 .side-head h2 .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 auto}
 .side-head p{margin:0;font-size:11.5px;color:var(--faint);line-height:1.6}
@@ -313,11 +320,11 @@ html[data-theme="dark"] .content::-webkit-scrollbar-thumb{background:#3d434e;bac
 }
 .progress{position:sticky;top:0;left:0;height:2px;z-index:25;background:transparent}
 .progress i{display:block;height:2px;width:0;background:var(--accent);transition:width .12s linear}
-.doc-wrap{max-width:840px;margin:0 auto;padding:34px 26px 90px}
+.doc-wrap{max-width:1040px;margin:0 auto;padding:34px 32px 90px}
 article.doc{
   background:var(--paper);border:1px solid var(--line);border-radius:4px;
-  padding:52px 58px 64px;box-shadow:var(--shadow);
-  font-size:var(--read);line-height:1.95;color:var(--ink);
+  padding:54px 62px 66px;box-shadow:var(--shadow);
+  font-size:var(--read);line-height:1.88;color:var(--ink);
   animation:fadeIn .28s ease;
 }
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
@@ -380,7 +387,7 @@ article.doc tr:last-child td{border-bottom:0}
 article.doc th:last-child,article.doc td:last-child{border-right:0}
 
 /* doc pager */
-.pager{max-width:840px;margin:22px auto 0;padding:0 26px;display:flex;gap:12px}
+.pager{max-width:1040px;margin:22px auto 0;padding:0 32px;display:flex;gap:12px}
 .pager a{
   flex:1 1 0;display:flex;flex-direction:column;gap:4px;padding:13px 16px;
   background:var(--paper);border:1px solid var(--line);border-radius:4px;
@@ -409,7 +416,26 @@ article.doc th:last-child,article.doc td:last-child{border-right:0}
 .totop:hover{color:var(--accent);border-color:var(--accent)}
 
 .navbtn{display:none}
+.sideopen{display:none}
 .scrim{display:none;position:fixed;inset:58px 0 0 0;background:rgba(20,24,30,.38);z-index:34}
+
+/* 侧栏折叠（桌面）：用负外边距整体滑出视口，宽度不变、内容不重排 */
+@media (min-width:781px){
+  .sidefold{display:inline-flex}
+  .side{transition:margin-left .28s cubic-bezier(.4,0,.2,1)}
+  body.side-off .side{margin-left:-288px}
+  body.side-off .side-head,body.side-off .tree,body.side-off .sidefold{opacity:0;transition:opacity .12s linear}
+  /* 收起后浮在左上角的展开把手 */
+  .sideopen{
+    display:inline-flex;position:fixed;left:10px;top:68px;z-index:26;
+    width:28px;height:28px;min-width:0;padding:0;font-size:12px;border-radius:7px;
+    box-shadow:0 1px 3px rgba(0,0,0,.10);
+  }
+  body:not(.side-off) .sideopen{display:none}
+}
+@media (min-width:781px) and (max-width:1000px){
+  body.side-off .side{margin-left:-250px}
+}
 
 /* ---------------- 首页（封面） ---------------- */
 .home{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;overflow-x:hidden;display:none}
@@ -883,12 +909,43 @@ JS = r"""
     fsz=Math.min(200,fsz+5); applyFs(); localStorage.setItem('tc-fs',fsz);
   });
 
-  /* ---------------- mobile drawer ---------------- */
-  var navbtn = document.getElementById('navbtn');
-  var scrim  = document.getElementById('scrim');
-  function closeNav(){ document.body.classList.remove('nav-open'); }
-  if(navbtn) navbtn.addEventListener('click', function(){ document.body.classList.toggle('nav-open'); });
+  /* ---------------- 大纲收起 / 展开 ---------------- */
+  var navbtn  = document.getElementById('navbtn');   // 窄屏抽屉
+  var foldBtn = document.getElementById('sidefold');  // 大纲右上角「«」
+  var openBtn = document.getElementById('sideopen');  // 收起后左上角「»」
+  var scrim   = document.getElementById('scrim');
+  var wideMQ = window.matchMedia('(min-width:781px)');
+  function isWide(){ return wideMQ.matches; }
+  function sideOff(){ return document.body.classList.contains('side-off'); }
+  function syncNavBtn(){
+    if(foldBtn) foldBtn.setAttribute('aria-expanded', sideOff() ? 'false' : 'true');
+    if(navbtn){
+      navbtn.title = '目录';
+      navbtn.setAttribute('aria-expanded',
+        document.body.classList.contains('nav-open') ? 'true' : 'false');
+    }
+  }
+  function setSide(off){
+    document.body.classList.toggle('side-off', !!off);
+    try{ localStorage.setItem('tc-side', off ? 'off' : 'on'); }catch(e){}
+    syncNavBtn();
+  }
+  // 恢复上次的折叠状态（只影响桌面）
+  try{ if(localStorage.getItem('tc-side')==='off') document.body.classList.add('side-off'); }catch(e){}
+  syncNavBtn();
+  function closeNav(){ document.body.classList.remove('nav-open'); syncNavBtn(); }
+  if(foldBtn) foldBtn.addEventListener('click', function(){ setSide(true); });
+  if(openBtn) openBtn.addEventListener('click', function(){ setSide(false); });
+  if(navbtn) navbtn.addEventListener('click', function(){
+    document.body.classList.toggle('nav-open');
+    syncNavBtn();
+  });
   if(scrim)  scrim.addEventListener('click', closeNav);
+  window.addEventListener('resize', syncNavBtn);
+  // 折叠状态下按 Esc 可展开
+  document.addEventListener('keydown', function(e){
+    if(e.key==='Escape' && isWide() && sideOff()) setSide(false);
+  });
   treeEl.addEventListener('click', function(e){
     if(e.target.closest('[data-go]')) return;      // 点小节只滚动，不收起
     if(e.target.closest('[data-open],[data-sopen]')) closeNav();
@@ -1102,6 +1159,7 @@ def build():
 
   <div class="wrap">
     <aside class="side">
+      <button class="iconbtn sidefold" id="sidefold" title="收起大纲" aria-label="收起大纲">«</button>
       <div class="side-head" id="sidehead"></div>
       <div class="tree" id="tree"></div>
     </aside>
@@ -1124,6 +1182,7 @@ def build():
   <div class="hwrap" id="hwrap"></div>
 </div>
 <div class="scrim" id="scrim"></div>
+<button class="iconbtn sideopen" id="sideopen" title="展开大纲" aria-label="展开大纲">»</button>
 <button class="totop" id="totop" title="回到顶部">↑</button>
 __TEMPLATES__
 <script>window.__DATA__ = /*__DATAJSON__*/null;</script>
