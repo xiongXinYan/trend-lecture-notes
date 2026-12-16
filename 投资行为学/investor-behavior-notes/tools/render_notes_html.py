@@ -19,6 +19,7 @@ NOTES = [
     ("l18", "18-知易行难-四类心理偏好.md", "04｜四类心理偏好"),
     ("l23", "23-那些非理性时刻-市场异象与因子模型.md", "05｜市场异象与因子"),
     ("l28", "28-神奇的日历效应-市场的时间密码.md", "06｜日历效应"),
+    ("l33", "33-指数化投资的逻辑-从选股到资产配置.md", "07｜指数化投资"),
     ("actions", "行动清单-汇总.md", "行动清单"),
     ("coverage", "来源覆盖报告.md", "覆盖与证据"),
 ]
@@ -132,8 +133,17 @@ def render(md, anchor_prefix):
                 i += 1
             out.append("<ol>" + "".join(f"<li>{inline(x)}</li>" for x in items) + "</ol>")
             continue
+        m = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)$", s)
+        if m:
+            alt, src = m.group(1), m.group(2)
+            out.append(
+                '<figure><img src="%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>'
+                % (html.escape(src), html.escape(alt), inline(alt))
+            )
+            i += 1
+            continue
         buf = []
-        while i < len(lines) and lines[i].strip() and not re.match(r"^(#{1,4}\s|\||>|```|[-*+]\s|\d+[.、)]\s)", lines[i].strip()):
+        while i < len(lines) and lines[i].strip() and not re.match(r"^(#{1,4}\s|\||>|```|[-*+]\s|\d+[.、)]\s|!\[)", lines[i].strip()):
             buf.append(lines[i].strip())
             i += 1
         out.append("<p>" + inline(" ".join(buf)) + "</p>")
@@ -185,6 +195,9 @@ border-radius:0 8px 8px 0;font-size:14px;color:#2b3a55}
 blockquote p{margin:0}
 hr{border:0;border-top:1px solid var(--line);margin:26px 0}
 .tw{overflow-x:auto;margin:14px 0}
+figure{margin:20px 0;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;margin:0 auto}
+figcaption{margin-top:8px;font-size:12.5px;color:var(--txt3);line-height:1.6;padding:0 12px}
 table{border-collapse:collapse;width:100%;min-width:620px;font-size:13.6px;table-layout:auto}
 th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top;line-height:1.62}
 th{background:var(--sur);font-weight:600;white-space:nowrap}
@@ -223,17 +236,17 @@ def main():
     out = f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>投资行为学 · 六讲学习笔记</title>
+<title>投资行为学 · 七讲学习笔记</title>
 <style>{CSS}</style></head>
 <body><div class="layout">
-<aside><div class="brand">投资行为学 · 六讲笔记
-<small>趋势知识圈儿 2026｜陈小丹 讲授<br>整理：小浣熊肖恩 ｜ v1.0 ｜ MIT-0</small></div>
+<aside><div class="brand">投资行为学 · 七讲笔记
+<small>趋势知识圈儿 2026｜陈小丹 讲授<br>本地离线转写 ｜ 图片取自视频幻灯片</small></div>
 <nav>{''.join(nav)}</nav></aside>
 <main>
-<div class="hero"><h1>投资行为学 · 六讲学习笔记</h1>
-<p>从 A 股市场结构到个体心理偏差与偏好，再到市场异象与因子模型、日历效应，构成一条完整的"看懂市场 → 看懂自己 → 看懂群体"的链条。</p>
-<span class="pill">6 讲 · 11.9 小时</span><span class="pill">本地离线转写</span>
-<span class="pill">88 条证据锚点</span><span class="pill">时间码可核验</span></div>
+<div class="hero"><h1>投资行为学 · 七讲学习笔记</h1>
+<p>从 A 股市场结构到个体心理偏差与偏好，再到市场异象与因子模型、日历效应，最后落到指数化投资与资产配置，构成一条完整的"看懂市场 → 看懂自己 → 看懂群体 → 看懂工具"的链条。</p>
+<span class="pill">7 讲 · 13.8 小时</span><span class="pill">本地离线转写</span>
+<span class="pill">100 条证据锚点</span><span class="pill">时间码可核验</span></div>
 {''.join(parts)}
 </main></div>
 <button class="top" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">↑</button>

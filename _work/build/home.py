@@ -25,7 +25,7 @@ BOOK_LINK = {
 }
 BOOK_LINK_TEXT = {
     "history": "七讲总图",
-    "behavior": "六讲行动清单（汇总版）",
+    "behavior": "七讲笔记 · 汇总版",
     "policy": "六讲总图",
     "tech": "六讲总图",
     "macro": "七讲总图",
@@ -248,6 +248,19 @@ def stat_cards(books):
     return lectures, minutes, first, last
 
 
+def count_docs_imgs(books):
+    """文档数 = BOOKS 全部条目；配图数 = 各 md 里的本地图片引用（与总集内嵌一致）。"""
+    docs, imgs = 0, 0
+    for b in books:
+        for it in b["items"]:
+            docs += 1
+            p = os.path.join(onebook.ROOT, it["path"]) if not os.path.isabs(it["path"]) else it["path"]
+            if os.path.exists(p):
+                md = open(p, encoding="utf-8").read()
+                imgs += len(re.findall(r"!\[[^\]]*\]\((?!#)", md))
+    return docs, imgs
+
+
 def book_card(i, b, wide=False):
     items = [it for it in b["items"] if it.get("num")]
     rows = []
@@ -304,6 +317,7 @@ def note_card():
 def build():
     books = onebook.BOOKS
     lectures, minutes, first, last = stat_cards(books)
+    docs, imgs = count_docs_imgs(books)
     hours = minutes / 60.0
 
     cards = "\n".join(book_card(i, b) for i, b in enumerate(books))
@@ -331,7 +345,7 @@ def build():
   <div class="stats">
     <div class="stat"><span class="n">%d<small>讲</small></span><span class="k">讲座场次</span></div>
     <div class="stat"><span class="n">5<small>册</small></span><span class="k">专题分册</span></div>
-    <div class="stat"><span class="n">113<small>张</small></span><span class="k">幻灯片配图</span></div>
+    <div class="stat"><span class="n">%d<small>张</small></span><span class="k">幻灯片配图</span></div>
     <div class="stat"><span class="n">%.0f<small>小时</small></span><span class="k">原始时长</span></div>
     <div class="stat"><span class="n" style="font-size:22px">%s – %s</span><span class="k">时间跨度</span></div>
   </div>
@@ -340,7 +354,7 @@ def build():
     <span class="ic">▤</span>
     <span class="tx">
       <span class="tt">打开总集 · 单文件阅读器</span>
-      <span class="st">五册 %d 篇全文 + 113 张配图内嵌在一个 HTML 里，左栏大纲、顶部切换专题，离线可读</span>
+      <span class="st">五册 %d 篇全文 + %d 张配图内嵌在一个 HTML 里，左栏大纲、顶部切换专题，离线可读</span>
     </span>
     <span class="go">直接进入 →</span>
   </a>
@@ -378,9 +392,11 @@ def build():
 """ % (
         CSS, lectures,
         lectures,
+        imgs,
         hours,
         first[:7].replace("-", "."), last[:7].replace("-", "."),
-        40,
+        docs,
+        imgs,
         cards,
     )
 

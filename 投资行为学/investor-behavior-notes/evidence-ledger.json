@@ -1,6 +1,6 @@
 {
  "session_id": "invest-behavior-20261115",
- "course": "投资行为学（趋势知识圈儿，6 讲）",
+ "course": "投资行为学（趋势知识圈儿，7 讲）",
  "source": "本地视频离线 ASR（faster-whisper large-v3），未上传音视频",
  "quote_policy": "timecode 与 quote 均取自转写原文段落，逐字可核验",
  "nodes": [
@@ -1059,24 +1059,168 @@
     "quote": "功能,什么东西是不变的?这个我们这个市场不变的就两个东西,第一个,其实任何一个国家的股市不变的就是这两个东西,任何一个国家的股市都是政策式,我相信到现在大家不会,尤其是咱们听这课的老朋友,你们不会对这东西有意义了吧,之前"
    },
    "confidence": 0.9
+  },
+  {
+   "id": "N89",
+   "title": "指数化投资：本讲的定位与背景",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:02:16",
+    "quote": "就是今天的这堂课呢,我们聊一个大家都很关心的话题,指数化投资。在之前的课里面呢,我给大家讲过行为金融学,那么中间加这个课的背景呢,是我们学院当时有两个研究生的队伍,参加那个上交所备的ETF大赛,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N90",
+   "title": "课程主线六步",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:05:29",
+    "quote": "那我们是不是应该先搞清楚究竟是什么在决定我们的收益?这就是今天要讲的,我们这个课的题目叫指数化投资的逻辑,从选股到资产配置。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N91",
+   "title": "巴菲特 10 年赌约：主动基金挑 5 只跑输标普 500",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:31:27",
+    "quote": "巴菲特说了一句很重的话,就是没有人接受我的挑战,那么我一定是对的。巴菲特在2016年致股东的信里面直接点破这件事,他说我期待他们蜂拥而来为自己的职业进行辩护,随之而来的是寂静之声,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N92",
+   "title": "赌约结果：表现最好的基金 10 年落后 38 个百分点",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:32:53",
+    "quote": "表现最好的那支10年也落后了38个百分点。其实在这个赌局运行的第一年,2008年赶上了美国金融危机,那一年的标普500指数基金跌了37%,那么5G主动基金跌的都比它少。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N93",
+   "title": "退市常态化：2024 年 52 家、2025 年约 29 家",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:41:47",
+    "quote": "最开始是在东方财富的那个古巴里发的,就特别凄惨,新ST同达就出乎意料的退市了,应退净退。那么2024年一年是退市最多的一年,有52家公司退市,2025年回到了29家左右,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N94",
+   "title": "IOPV：盘中每 15 秒更新一次的参考净值",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:46:41",
+    "quote": "还有一个叫IOPV,是盘中参考净值,它不是那个盘后的净值,盘中参考净值,实时的每15秒钟算一次,用来判断这一刻买卖的是贵了还是便宜了。"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N95",
+   "title": "折溢价如何被套利拉回",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:47:09",
+    "quote": "那溢价和折价是怎么被拉回来的呢?溢价就是市价高于净值,套利者买入一篮子股票,申购成份额,然后再到二级市场上去卖出,供给增加,价格就被压回到净值了。"
+   },
+   "confidence": 0.88
+  },
+  {
+   "id": "N96",
+   "title": "纳指科技 ETF 溢价 40%：QDII 套利链条不畅通",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "00:48:06",
+    "quote": "纳指科技ETF的溢价现在已经达到了40%。主要原因是这套机制在QDII合格的境内投资者"
+   },
+   "confidence": 0.88
+  },
+  {
+   "id": "N97",
+   "title": "股债平衡与再平衡的目的",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "01:00:00",
+    "quote": "其他组合也叫股债平衡组合,其实我经常在一些文章里面看到,也就是全球股票和全球债券各占一半,它是省心型的,那么平衡一旦被打破到一定的幅度,就做再平衡,通过再平衡把偏离的比例调回到目标附近,"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N98",
+   "title": "定投能弱化择时，但消除不了下跌风险",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "01:08:30",
+    "quote": "即使是被动工具,也要考虑估值水平、配置比例和再平衡的纪律,不能闭着眼睛买入。第四个误区是,定投能平滑成本,弱化择时,但是消除不了市场下跌的风险。"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "N99",
+   "title": "再平衡两种做法：日历法与阈值法",
+   "evidence_source": "source_text",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "01:08:48",
+    "quote": "波动依然是要长期承受的,总之可以纪律化,收益不能被承诺,任何工具都要放回目标、期限和风险承受能力里面进行评估。执行层面有两个工具,第一个叫再平衡,再平衡有两种做法,第一个是日历法,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "N100",
+   "title": "全天候在国内：更多是一个营销名词",
+   "evidence_source": "derived",
+   "evidence_locator": {
+    "type": "timecode",
+    "file": "33.【趋势知识圈儿】 2026年12月15日 课.mp4",
+    "timecode": "01:01:51",
+    "quote": "同时还要承认国内我们是缺乏通胀保值债券的商品工具也不足,所以极端的行情下资产也会统叠,它是一个压迫动求长期稳健的这么一个底层组合。"
+   },
+   "confidence": 0.82
   }
  ],
  "coverage": 1.0,
  "counts": {
-  "source_text": 82,
-  "derived": 6,
+  "source_text": 91,
+  "derived": 9,
   "inference": 0
  },
  "totals": {
-  "videos": 6,
-  "minutes": 711.96,
-  "raw_segments": 1522,
-  "kept_segments": 1322,
-  "chars": 150157,
+  "videos": 7,
+  "minutes": 826.54,
+  "raw_segments": 1766,
+  "kept_segments": 1566,
+  "chars": 175802,
   "audio_all_offline": true
  },
  "self_check": {
-  "evidence_locators": "pass: 88/88 节点含 file+timecode+quote",
+  "evidence_locators": "pass: 100/100 节点含 file+timecode+quote",
   "quote_length_limit": "pass: max 110 chars <= 150",
   "gap_honesty": "pass: 各讲笔记均含「证据与缺口」章节并标注缺失区间",
   "compliance": "pass: 不含逐字稿全文、无凭据、未上传素材",
